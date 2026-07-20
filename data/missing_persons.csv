@@ -1,0 +1,301 @@
+missing_id,name,age,gender,last_seen,district,police_station,missing_date,status
+MP0001,Harish Nair,39,Male,Near Government High School in Ramayampet,Medak,Ramayampet PS,2026-07-06,Missing
+MP0002,Satish Bhat,67,Female,Near Government High School in Bodhan,Nizamabad,Bodhan PS,2026-03-24,Missing
+MP0003,Arjun Kumar,75,Female,Near Government High School in Jangaon Town,Jangaon,Jangaon Town PS,2026-04-06,Missing
+MP0004,Satish Gupta,74,Female,Near Railway Station in Jangaon Town,Jangaon,Jangaon Town PS,2025-12-10,Found
+MP0005,Mohan Venkat,37,Female,Near Hanuman Temple in Station Ghanpur,Jangaon,Station Ghanpur PS,2025-06-21,Missing
+MP0006,Shankar Mudiraj,31,Male,Near Bus Stand in Kodad,Suryapet,Kodad PS,2026-05-05,Found
+MP0007,Ramesh Babu,23,Male,Near Metro Pillar 59 in Bhupalpally,Jayashankar Bhupalpally,Bhupalpally PS,2025-08-16,Missing
+MP0008,Prasad Karan,73,Male,Near Government High School in Huzurnagar,Suryapet,Huzurnagar PS,2026-02-20,Missing
+MP0009,Mohan Gupta,22,Female,Near Metro Pillar 85 in Venkatapuram,Mulugu,Venkatapuram PS,2025-05-29,Found
+MP0010,Laxman Saini,23,Female,Near Hanuman Temple in Dharur,Jogulamba Gadwal,Dharur PS,2025-11-17,Missing
+MP0011,Harish Mudiraj,31,Male,Near Hanuman Temple in Jadcherla,Mahabubnagar,Jadcherla PS,2026-06-25,Missing
+MP0012,Ravi Naidu,55,Female,Near Railway Station in Khanapur,Nirmal,Khanapur PS,2025-12-26,Missing
+MP0013,Sunil Khan,46,Male,Near Railway Station in Sircilla Town,Rajanna Sircilla,Sircilla Town PS,2026-03-29,Found
+MP0014,Anitha Verma,20,Male,Near Government High School in Ramagundam,Peddapalli,Ramagundam PS,2025-10-31,Found
+MP0015,Radhika Choudhary,37,Male,Near Government High School in Khammam Town,Khammam,Khammam Town PS,2025-07-12,Missing
+MP0016,Arjun Raju,7,Male,Near Bus Stand in Narsapur,Medak,Narsapur PS,2025-11-09,Missing
+MP0017,Radhika Chary,27,Female,Near Metro Pillar 84 in Korutla,Jagtial,Korutla PS,2025-04-30,Found
+MP0018,Sudhakar Pillai,60,Female,Near Bus Stand in Kosgi,Narayanpet,Kosgi PS,2026-04-05,Missing
+MP0019,Satish Mudiraj,19,Male,Near Railway Station in Jadcherla,Mahabubnagar,Jadcherla PS,2025-03-03,Missing
+MP0020,Lakshmi Babu,31,Female,Near Hanuman Temple in Bhupalpally,Jayashankar Bhupalpally,Bhupalpally PS,2025-08-16,Found
+MP0021,Jagan Reddem,38,Male,Near Bus Stand in Alair,Yadadri Bhuvanagiri,Alair PS,2025-09-24,Missing
+MP0022,Mohan Gupta,8,Female,Near Government High School in Nizamabad Town,Nizamabad,Nizamabad Town PS,2026-05-08,Found
+MP0023,Rama Venkat,29,Female,Near Hanuman Temple in Armoor,Nizamabad,Armoor PS,2026-05-04,Missing
+MP0024,Satish Dutt,55,Male,Near Metro Pillar 104 in Kalwakurthy,Nagarkurnool,Kalwakurthy PS,2026-05-30,Missing
+MP0025,Kondal Singh,12,Female,Near Hanuman Temple in Vikarabad Town,Vikarabad,Vikarabad Town PS,2025-05-12,Missing
+MP0026,Venkatesh Chary,65,Male,Near Bus Stand in Yellandu,Bhadradri Kothagudem,Yellandu PS,2025-10-13,Found
+MP0027,Rajesh Somisetty,33,Female,Near Bus Stand in Metpally,Jagtial,Metpally PS,2026-03-15,Missing
+MP0028,Shankar Babu,10,Male,Near Metro Pillar 121 in Mulugu Town,Mulugu,Mulugu Town PS,2025-05-09,Missing
+MP0029,Mahesh Singh,74,Female,Near Government High School in Sirpur,Kumuram Bheem Asifabad,Sirpur PS,2026-01-06,Missing
+MP0030,Srinivas Saini,53,Male,Near Hanuman Temple in Mills Colony,Warangal,Mills Colony PS,2026-02-18,Found
+MP0031,Swapna Prabhakar,75,Female,Near Government High School in Dharur,Jogulamba Gadwal,Dharur PS,2026-05-28,Found
+MP0032,Kiran Goud,66,Female,Near Hanuman Temple in Station Ghanpur,Jangaon,Station Ghanpur PS,2025-12-30,Found
+MP0033,Sudhakar Singh,59,Female,Near Bus Stand in Vemulawada,Rajanna Sircilla,Vemulawada PS,2026-01-28,Found
+MP0034,Bharathi Verma,10,Female,Near Government High School in Mamnoor,Warangal,Mamnoor PS,2026-03-29,Found
+MP0035,Krishna Raju,30,Male,Near Hanuman Temple in Banjara Hills,Hyderabad,Banjara Hills PS,2026-05-05,Found
+MP0036,Lakshmi Joshi,36,Male,Near Railway Station in Ramagundam,Peddapalli,Ramagundam PS,2026-02-25,Found
+MP0037,Satish Kiran,42,Male,Near Hanuman Temple in Khammam Town,Khammam,Khammam Town PS,2026-01-15,Missing
+MP0038,Preethi Joshi,13,Female,Near Bus Stand in Khammam Town,Khammam,Khammam Town PS,2025-10-18,Found
+MP0039,Anil Choudhary,11,Male,Near Bus Stand in Balanagar,Medchal-Malkajgiri,Balanagar PS,2025-05-12,Missing
+MP0040,Sunil Venkat,40,Male,Near Railway Station in Dornakal,Mahabubabad,Dornakal PS,2026-02-24,Missing
+MP0041,Sai Saini,49,Male,Near Railway Station in Gadwal Town,Jogulamba Gadwal,Gadwal Town PS,2025-10-12,Found
+MP0042,Sekhar Patel,11,Male,Near Bus Stand in Kodad,Suryapet,Kodad PS,2025-12-19,Missing
+MP0043,Raghav Reddem,72,Female,Near Bus Stand in Metpally,Jagtial,Metpally PS,2025-07-29,Found
+MP0044,Konda Kiran,38,Female,Near Government High School in Pargi,Vikarabad,Pargi PS,2026-02-10,Missing
+MP0045,Vijay Choudhary,13,Female,Near Bus Stand in Mills Colony,Warangal,Mills Colony PS,2025-11-30,Found
+MP0046,Bhaskar Raju,52,Male,Near Railway Station in Bhainsa,Nirmal,Bhainsa PS,2025-11-26,Missing
+MP0047,Harish Verma,38,Female,Near Government High School in Devarkadra,Mahabubnagar,Devarkadra PS,2026-04-08,Missing
+MP0048,Srinivas Joshi,61,Male,Near Bus Stand in Karimnagar I Town,Karimnagar,Karimnagar I Town PS,2026-06-21,Found
+MP0049,Sudhakar Mudiraj,74,Male,Near Bus Stand in Nizamabad Town,Nizamabad,Nizamabad Town PS,2025-06-12,Found
+MP0050,Satish Verma,63,Male,Near Railway Station in Balanagar,Medchal-Malkajgiri,Balanagar PS,2025-12-05,Missing
+MP0051,Sharada Somisetty,72,Male,Near Government High School in Vemulawada,Rajanna Sircilla,Vemulawada PS,2026-05-06,Missing
+MP0052,Raghav Khan,66,Male,Near Metro Pillar 109 in Gajwel,Siddipet,Gajwel PS,2025-05-19,Found
+MP0053,Rama Mudiraj,71,Female,Near Bus Stand in Tandur,Vikarabad,Tandur PS,2025-11-28,Found
+MP0054,Vijay Nair,28,Male,Near Hanuman Temple in Balanagar,Medchal-Malkajgiri,Balanagar PS,2025-11-12,Found
+MP0055,Harish Venkat,60,Female,Near Hanuman Temple in Kothakota,Wanaparthy,Kothakota PS,2026-04-09,Missing
+MP0056,Sudhakar Kalyani,13,Female,Near Metro Pillar 113 in Karimnagar I Town,Karimnagar,Karimnagar I Town PS,2025-04-06,Found
+MP0057,Anitha Kalyani,19,Female,Near Bus Stand in Sangareddy Town,Sangareddy,Sangareddy Town PS,2025-04-01,Missing
+MP0058,Suresh Choudhary,26,Male,Near Metro Pillar 100 in Kataram,Jayashankar Bhupalpally,Kataram PS,2026-02-06,Found
+MP0059,Jafar Reddy,20,Male,Near Bus Stand in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2025-08-21,Found
+MP0060,Chandra Khan,48,Male,Near Bus Stand in Bhupalpally,Jayashankar Bhupalpally,Bhupalpally PS,2026-03-23,Found
+MP0061,Suresh Prabhakar,25,Male,Near Hanuman Temple in Kamareddy Town,Kamareddy,Kamareddy Town PS,2026-04-05,Found
+MP0062,Laxman Choudhary,49,Female,Near Bus Stand in Bhongir,Yadadri Bhuvanagiri,Bhongir PS,2025-05-28,Found
+MP0063,Krishna Verma,75,Male,Near Railway Station in Palakurthy,Jangaon,Palakurthy PS,2025-02-08,Missing
+MP0064,Vikram Kumar,35,Female,Near Railway Station in Sangareddy Town,Sangareddy,Sangareddy Town PS,2025-05-05,Missing
+MP0065,Sunil Singh,11,Male,Near Hanuman Temple in Armoor,Nizamabad,Armoor PS,2025-05-15,Found
+MP0066,Shankar Chary,20,Male,Near Metro Pillar 149 in Eturnagaram,Mulugu,Eturnagaram PS,2025-04-11,Found
+MP0067,Radhika Kumar,74,Female,Near Hanuman Temple in Vikarabad Town,Vikarabad,Vikarabad Town PS,2025-08-11,Found
+MP0068,Sunil Kalyani,33,Female,Near Government High School in Kazipet,Hanamkonda,Kazipet PS,2025-04-24,Found
+MP0069,Jagan Karan,44,Male,Near Government High School in Kamareddy Town,Kamareddy,Kamareddy Town PS,2025-01-26,Missing
+MP0070,Radhika Verma,20,Female,Near Metro Pillar 57 in Kazipet,Hanamkonda,Kazipet PS,2026-03-11,Missing
+MP0071,Prasad Somisetty,42,Female,Near Railway Station in Wyra,Khammam,Wyra PS,2025-12-16,Found
+MP0072,Kartik Laxmi,63,Male,Near Government High School in Khanapur,Nirmal,Khanapur PS,2025-04-05,Found
+MP0073,Vamshi Babu,52,Male,Near Government High School in Wanaparthy Town,Wanaparthy,Wanaparthy Town PS,2026-06-24,Missing
+MP0074,Konda Reddem,50,Female,Near Railway Station in Devarkadra,Mahabubnagar,Devarkadra PS,2026-02-09,Found
+MP0075,Sandhya Yadav,51,Male,Near Railway Station in Sathupally,Khammam,Sathupally PS,2025-12-23,Missing
+MP0076,Prasad Patel,41,Male,Near Metro Pillar 172 in Kollapur,Nagarkurnool,Kollapur PS,2025-12-31,Found
+MP0077,Shankar Goud,40,Female,Near Hanuman Temple in Sircilla Town,Rajanna Sircilla,Sircilla Town PS,2026-02-18,Missing
+MP0078,Sai Reddy,59,Male,Near Metro Pillar 65 in Mahadevpur,Jayashankar Bhupalpally,Mahadevpur PS,2025-03-04,Found
+MP0079,Harish Chary,71,Male,Near Bus Stand in Kazipet,Hanamkonda,Kazipet PS,2025-01-10,Found
+MP0080,Jagan Sharma,27,Male,Near Metro Pillar 46 in Mamnoor,Warangal,Mamnoor PS,2025-08-10,Found
+MP0081,Jafar Chary,50,Female,Near Metro Pillar 38 in Kollapur,Nagarkurnool,Kollapur PS,2025-02-15,Missing
+MP0082,Mahesh Prabhakar,63,Male,Near Government High School in Kothagudem,Bhadradri Kothagudem,Kothagudem PS,2025-09-04,Found
+MP0083,Jafar Kuruma,40,Female,Near Bus Stand in Sherilingampally,Rangareddy,Sherilingampally PS,2025-01-30,Found
+MP0084,Laxman Kumar,10,Female,Near Metro Pillar 131 in Devarkadra,Mahabubnagar,Devarkadra PS,2026-07-13,Found
+MP0085,Anitha Dutt,48,Female,Near Hanuman Temple in Miryalaguda,Nalgonda,Miryalaguda PS,2025-04-09,Found
+MP0086,Sandeep Verma,64,Female,Near Metro Pillar 145 in Kothakota,Wanaparthy,Kothakota PS,2025-10-03,Found
+MP0087,Madhavi Choudhary,38,Male,Near Metro Pillar 179 in Gadwal Town,Jogulamba Gadwal,Gadwal Town PS,2025-02-26,Found
+MP0088,Shankar Sharma,42,Male,Near Railway Station in Bhainsa,Nirmal,Bhainsa PS,2026-04-13,Found
+MP0089,Praveen Prabhakar,37,Male,Near Government High School in Makthal,Narayanpet,Makthal PS,2025-02-17,Found
+MP0090,Bharathi Karan,63,Male,Near Metro Pillar 93 in Mulugu Town,Mulugu,Mulugu Town PS,2026-04-21,Missing
+MP0091,Sai Dutt,71,Female,Near Hanuman Temple in Kosgi,Narayanpet,Kosgi PS,2025-08-01,Missing
+MP0092,Raghav Reddem,50,Male,Near Hanuman Temple in Nagarkurnool Town,Nagarkurnool,Nagarkurnool Town PS,2025-11-11,Found
+MP0093,Sekhar Rao,38,Female,Near Government High School in Narayanpet Town,Narayanpet,Narayanpet Town PS,2025-02-23,Found
+MP0094,Krishna Bhat,5,Male,Near Metro Pillar 80 in Kosgi,Narayanpet,Kosgi PS,2025-04-13,Found
+MP0095,Sudhakar Somisetty,67,Female,Near Railway Station in Wanaparthy Town,Wanaparthy,Wanaparthy Town PS,2025-12-27,Missing
+MP0096,Ramesh Sharma,22,Male,Near Bus Stand in Mustabad,Rajanna Sircilla,Mustabad PS,2026-06-22,Missing
+MP0097,Preethi Venkat,5,Female,Near Bus Stand in Choutuppal,Yadadri Bhuvanagiri,Choutuppal PS,2025-07-26,Missing
+MP0098,Vamshi Choudhary,69,Male,Near Railway Station in Khanapur,Nirmal,Khanapur PS,2025-08-02,Missing
+MP0099,Satish Patel,42,Male,Near Metro Pillar 63 in Khanapur,Nirmal,Khanapur PS,2026-04-02,Found
+MP0100,Kondal Somisetty,5,Male,Near Government High School in Rajendranagar,Rangareddy,Rajendranagar PS,2025-01-08,Missing
+MP0101,Bhaskar Khan,7,Female,Near Bus Stand in Kataram,Jayashankar Bhupalpally,Kataram PS,2026-07-14,Found
+MP0102,Vikram Joshi,6,Female,Near Railway Station in Zaheerabad,Sangareddy,Zaheerabad PS,2025-08-28,Missing
+MP0103,Preethi Karan,42,Female,Near Hanuman Temple in Balanagar,Medchal-Malkajgiri,Balanagar PS,2025-11-14,Found
+MP0104,Sudhakar Chary,52,Male,Near Bus Stand in Jagtial Town,Jagtial,Jagtial Town PS,2025-06-16,Found
+MP0105,Sunil Reddy,73,Female,Near Hanuman Temple in Patancheru,Sangareddy,Patancheru PS,2026-05-11,Missing
+MP0106,Anil Dutt,73,Female,Near Hanuman Temple in Mustabad,Rajanna Sircilla,Mustabad PS,2026-01-10,Missing
+MP0107,Sandeep Venkat,59,Female,Near Railway Station in Peddapalli Town,Peddapalli,Peddapalli Town PS,2025-08-27,Found
+MP0108,Vinay Venkat,47,Female,Near Railway Station in Pebbair,Wanaparthy,Pebbair PS,2025-10-23,Found
+MP0109,Kondal Babu,40,Female,Near Railway Station in Miryalaguda,Nalgonda,Miryalaguda PS,2026-04-03,Found
+MP0110,Vamshi Saini,11,Male,Near Bus Stand in Malkajgiri,Medchal-Malkajgiri,Malkajgiri PS,2025-08-18,Found
+MP0111,Madhavi Reddy,40,Male,Near Bus Stand in Bela,Adilabad,Bela PS,2025-08-28,Missing
+MP0112,Krishna Mudiraj,57,Female,Near Metro Pillar 194 in Karimnagar I Town,Karimnagar,Karimnagar I Town PS,2025-08-20,Missing
+MP0113,Raghav Reddy,22,Female,Near Railway Station in Mamnoor,Warangal,Mamnoor PS,2025-04-28,Missing
+MP0114,Kondal Nair,59,Male,Near Hanuman Temple in Jubilee Hills,Hyderabad,Jubilee Hills PS,2025-04-28,Missing
+MP0115,Naveen Somisetty,53,Male,Near Railway Station in Pebbair,Wanaparthy,Pebbair PS,2026-05-14,Found
+MP0116,Raghav Venkat,37,Male,Near Railway Station in Khanapur,Nirmal,Khanapur PS,2025-09-10,Found
+MP0117,Preethi Patel,48,Male,Near Metro Pillar 52 in Adilabad Town,Adilabad,Adilabad Town PS,2026-01-19,Missing
+MP0118,Arjun Babu,69,Female,Near Government High School in Mamnoor,Warangal,Mamnoor PS,2026-04-21,Found
+MP0119,Bhaskar Kumar,50,Female,Near Metro Pillar 24 in Mahabubnagar Town,Mahabubnagar,Mahabubnagar Town PS,2025-07-26,Found
+MP0120,Kondal Joshi,50,Female,Near Hanuman Temple in Wanaparthy Town,Wanaparthy,Wanaparthy Town PS,2025-01-20,Found
+MP0121,Konda Saini,69,Female,Near Hanuman Temple in Mancherial Town,Mancherial,Mancherial Town PS,2025-06-16,Missing
+MP0122,Jagan Babu,73,Male,Near Hanuman Temple in Metpally,Jagtial,Metpally PS,2025-04-22,Missing
+MP0123,Kartik Prabhakar,26,Male,Near Hanuman Temple in Devarakonda,Nalgonda,Devarakonda PS,2025-09-13,Found
+MP0124,Laxman Patel,24,Male,Near Hanuman Temple in Alair,Yadadri Bhuvanagiri,Alair PS,2025-02-21,Found
+MP0125,Pradeep Somisetty,36,Female,Near Bus Stand in Kosgi,Narayanpet,Kosgi PS,2025-01-01,Found
+MP0126,Vamshi Pillai,49,Male,Near Bus Stand in Kataram,Jayashankar Bhupalpally,Kataram PS,2025-08-09,Missing
+MP0127,Bhaskar Karan,67,Female,Near Hanuman Temple in Adilabad Town,Adilabad,Adilabad Town PS,2026-04-07,Missing
+MP0128,Radhika Bhat,75,Female,Near Hanuman Temple in Kataram,Jayashankar Bhupalpally,Kataram PS,2025-01-11,Missing
+MP0129,Suresh Dutt,34,Female,Near Government High School in Mills Colony,Warangal,Mills Colony PS,2025-08-01,Missing
+MP0130,Lakshmi Kiran,27,Male,Near Government High School in Korutla,Jagtial,Korutla PS,2025-10-26,Found
+MP0131,Suresh Kalyani,63,Male,Near Metro Pillar 156 in Venkatapuram,Mulugu,Venkatapuram PS,2025-04-20,Missing
+MP0132,Srinivas Mudiraj,7,Female,Near Railway Station in Pebbair,Wanaparthy,Pebbair PS,2025-05-03,Found
+MP0133,Gopal Kalyani,42,Female,Near Railway Station in Sirpur,Kumuram Bheem Asifabad,Sirpur PS,2025-10-16,Missing
+MP0134,Anil Prabhakar,37,Female,Near Metro Pillar 32 in Nizamabad Town,Nizamabad,Nizamabad Town PS,2026-02-28,Found
+MP0135,Arjun Kalyani,4,Male,Near Government High School in Asifabad,Kumuram Bheem Asifabad,Asifabad PS,2025-03-17,Missing
+MP0136,Mohan Chary,47,Female,Near Government High School in Choppadandi,Karimnagar,Choppadandi PS,2026-04-13,Missing
+MP0137,Bharathi Choudhary,66,Female,Near Hanuman Temple in Adilabad Town,Adilabad,Adilabad Town PS,2025-09-19,Missing
+MP0138,Sekhar Pillai,57,Female,Near Hanuman Temple in Eturnagaram,Mulugu,Eturnagaram PS,2025-09-30,Found
+MP0139,Mahesh Naidu,14,Female,Near Bus Stand in Banjara Hills,Hyderabad,Banjara Hills PS,2025-02-01,Missing
+MP0140,Kondal Chary,17,Male,Near Railway Station in Jadcherla,Mahabubnagar,Jadcherla PS,2025-06-29,Missing
+MP0141,Lakshmi Reddy,60,Male,Near Metro Pillar 182 in Dornakal,Mahabubabad,Dornakal PS,2025-11-24,Found
+MP0142,Sunil Verma,28,Male,Near Metro Pillar 41 in Mahadevpur,Jayashankar Bhupalpally,Mahadevpur PS,2026-07-04,Found
+MP0143,Anitha Patel,63,Female,Near Government High School in Patancheru,Sangareddy,Patancheru PS,2025-02-10,Missing
+MP0144,Krishna Kiran,6,Female,Near Railway Station in Mamnoor,Warangal,Mamnoor PS,2025-11-03,Found
+MP0145,Sai Khan,58,Male,Near Railway Station in Khanapur,Nirmal,Khanapur PS,2025-10-20,Missing
+MP0146,Rajesh Yadav,31,Female,Near Metro Pillar 49 in Metpally,Jagtial,Metpally PS,2026-07-01,Found
+MP0147,Harish Karan,63,Female,Near Bus Stand in Bhupalpally,Jayashankar Bhupalpally,Bhupalpally PS,2025-04-23,Missing
+MP0148,Sunil Goud,41,Female,Near Government High School in Bhupalpally,Jayashankar Bhupalpally,Bhupalpally PS,2026-02-11,Missing
+MP0149,Prasad Somisetty,44,Female,Near Metro Pillar 196 in Station Ghanpur,Jangaon,Station Ghanpur PS,2025-08-24,Found
+MP0150,Kondal Kiran,71,Female,Near Government High School in Manthani,Peddapalli,Manthani PS,2025-01-17,Missing
+MP0151,Arjun Reddy,25,Male,Near Hanuman Temple in Vikarabad Town,Vikarabad,Vikarabad Town PS,2026-05-22,Found
+MP0152,Bhaskar Saini,54,Female,Near Bus Stand in Rajendranagar,Rangareddy,Rajendranagar PS,2026-04-07,Missing
+MP0153,Ramesh Reddem,63,Female,Near Hanuman Temple in Kuravi,Mahabubabad,Kuravi PS,2026-02-07,Missing
+MP0154,Srinivas Singh,15,Male,Near Metro Pillar 161 in Kollapur,Nagarkurnool,Kollapur PS,2025-11-24,Missing
+MP0155,Jagan Naidu,23,Male,Near Bus Stand in Suryapet Town,Suryapet,Suryapet Town PS,2025-05-29,Found
+MP0156,Prasad Babu,66,Male,Near Metro Pillar 151 in Kazipet,Hanamkonda,Kazipet PS,2025-09-02,Missing
+MP0157,Suresh Kiran,39,Male,Near Metro Pillar 164 in Devarakonda,Nalgonda,Devarakonda PS,2026-01-15,Missing
+MP0158,Vijay Gupta,43,Male,Near Bus Stand in Metpally,Jagtial,Metpally PS,2026-06-22,Missing
+MP0159,Anitha Bhat,31,Male,Near Metro Pillar 109 in Devarakonda,Nalgonda,Devarakonda PS,2026-03-21,Missing
+MP0160,Anil Babu,6,Male,Near Bus Stand in Palakurthy,Jangaon,Palakurthy PS,2026-04-27,Found
+MP0161,Ramesh Verma,64,Female,Near Hanuman Temple in Karimnagar I Town,Karimnagar,Karimnagar I Town PS,2025-02-05,Found
+MP0162,Sekhar Raju,67,Female,Near Railway Station in Vemulawada,Rajanna Sircilla,Vemulawada PS,2025-06-07,Found
+MP0163,Preethi Laxmi,64,Female,Near Government High School in Patancheru,Sangareddy,Patancheru PS,2025-04-27,Missing
+MP0164,Chandra Babu,58,Female,Near Railway Station in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2025-06-01,Found
+MP0165,Raghav Babu,41,Male,Near Metro Pillar 51 in Vikarabad Town,Vikarabad,Vikarabad Town PS,2025-09-11,Found
+MP0166,Chandra Chary,18,Male,Near Metro Pillar 146 in Wyra,Khammam,Wyra PS,2025-03-26,Found
+MP0167,Kartik Karan,47,Male,Near Bus Stand in Siddipet Town,Siddipet,Siddipet Town PS,2025-04-26,Missing
+MP0168,Swapna Yadav,8,Female,Near Metro Pillar 143 in Metpally,Jagtial,Metpally PS,2026-03-30,Missing
+MP0169,Sandeep Babu,18,Male,Near Government High School in Patancheru,Sangareddy,Patancheru PS,2026-03-04,Missing
+MP0170,Vamshi Kuruma,31,Female,Near Hanuman Temple in Bhongir,Yadadri Bhuvanagiri,Bhongir PS,2025-11-29,Found
+MP0171,Naveen Reddem,54,Male,Near Railway Station in Balanagar,Medchal-Malkajgiri,Balanagar PS,2025-12-25,Missing
+MP0172,Krishna Joshi,64,Female,Near Railway Station in Armoor,Nizamabad,Armoor PS,2026-01-14,Found
+MP0173,Praveen Nair,54,Male,Near Metro Pillar 104 in Kothagudem,Bhadradri Kothagudem,Kothagudem PS,2026-03-02,Missing
+MP0174,Chandra Bhat,19,Female,Near Government High School in Kollapur,Nagarkurnool,Kollapur PS,2025-03-09,Missing
+MP0175,Konda Choudhary,4,Male,Near Railway Station in Eturnagaram,Mulugu,Eturnagaram PS,2025-11-14,Found
+MP0176,Krishna Kiran,37,Male,Near Railway Station in Asifabad,Kumuram Bheem Asifabad,Asifabad PS,2025-03-04,Missing
+MP0177,Jafar Singh,22,Male,Near Government High School in Gachibowli,Rangareddy,Gachibowli PS,2025-12-15,Missing
+MP0178,Arjun Bhat,49,Male,Near Metro Pillar 191 in Kagaznagar,Kumuram Bheem Asifabad,Kagaznagar PS,2026-06-03,Found
+MP0179,Satish Naidu,9,Female,Near Hanuman Temple in Dharur,Jogulamba Gadwal,Dharur PS,2026-04-12,Missing
+MP0180,Mohan Karan,12,Female,Near Government High School in Narayanpet Town,Narayanpet,Narayanpet Town PS,2026-05-07,Missing
+MP0181,Sekhar Gupta,32,Male,Near Metro Pillar 67 in Kosgi,Narayanpet,Kosgi PS,2026-07-13,Missing
+MP0182,Venkatesh Verma,47,Male,Near Government High School in Pargi,Vikarabad,Pargi PS,2025-12-12,Missing
+MP0183,Madhavi Reddy,54,Female,Near Government High School in Yellandu,Bhadradri Kothagudem,Yellandu PS,2025-03-01,Missing
+MP0184,Sandhya Gupta,46,Female,Near Hanuman Temple in Station Ghanpur,Jangaon,Station Ghanpur PS,2026-05-31,Found
+MP0185,Pradeep Babu,23,Female,Near Hanuman Temple in Subedari,Warangal,Subedari PS,2025-06-20,Missing
+MP0186,Gopal Gupta,23,Male,Near Metro Pillar 127 in Pebbair,Wanaparthy,Pebbair PS,2025-07-03,Missing
+MP0187,Sudhakar Rao,18,Female,Near Railway Station in Ramagundam,Peddapalli,Ramagundam PS,2026-02-16,Missing
+MP0188,Bharathi Bhat,57,Male,Near Hanuman Temple in Asifabad,Kumuram Bheem Asifabad,Asifabad PS,2026-01-19,Missing
+MP0189,Satish Kuruma,69,Female,Near Government High School in Devarkadra,Mahabubnagar,Devarkadra PS,2025-12-08,Found
+MP0190,Harish Gupta,21,Female,Near Hanuman Temple in Devarakonda,Nalgonda,Devarakonda PS,2026-06-12,Found
+MP0191,Kartik Reddy,49,Male,Near Bus Stand in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2026-03-08,Missing
+MP0192,Sudhakar Gupta,70,Male,Near Railway Station in Mills Colony,Warangal,Mills Colony PS,2026-02-14,Found
+MP0193,Kartik Nair,33,Male,Near Hanuman Temple in Choutuppal,Yadadri Bhuvanagiri,Choutuppal PS,2025-05-23,Found
+MP0194,Vikram Gupta,49,Male,Near Railway Station in Zaheerabad,Sangareddy,Zaheerabad PS,2026-04-15,Missing
+MP0195,Naveen Sharma,57,Male,Near Bus Stand in Ramagundam,Peddapalli,Ramagundam PS,2025-10-24,Missing
+MP0196,Madhavi Goud,49,Male,Near Hanuman Temple in Bela,Adilabad,Bela PS,2025-06-19,Missing
+MP0197,Rama Prabhakar,42,Female,Near Government High School in Utnoor,Adilabad,Utnoor PS,2025-07-25,Found
+MP0198,Vikram Saini,52,Male,Near Government High School in Kataram,Jayashankar Bhupalpally,Kataram PS,2026-04-10,Found
+MP0199,Sekhar Naidu,19,Male,Near Metro Pillar 28 in Sangareddy Town,Sangareddy,Sangareddy Town PS,2025-08-25,Found
+MP0200,Raghav Mudiraj,5,Male,Near Bus Stand in Kothakota,Wanaparthy,Kothakota PS,2025-02-17,Found
+MP0201,Shankar Gupta,43,Female,Near Government High School in Bela,Adilabad,Bela PS,2025-09-25,Missing
+MP0202,Kartik Dutt,20,Male,Near Railway Station in Mamnoor,Warangal,Mamnoor PS,2025-03-29,Found
+MP0203,Kalyan Babu,33,Female,Near Bus Stand in Pargi,Vikarabad,Pargi PS,2025-10-01,Missing
+MP0204,Mahesh Karan,74,Male,Near Metro Pillar 164 in Kamareddy Town,Kamareddy,Kamareddy Town PS,2026-01-01,Missing
+MP0205,Vijay Somisetty,6,Female,Near Hanuman Temple in Palakurthy,Jangaon,Palakurthy PS,2025-09-25,Found
+MP0206,Bhaskar Saini,58,Male,Near Bus Stand in Alwal,Medchal-Malkajgiri,Alwal PS,2025-03-07,Found
+MP0207,Anil Dutt,40,Male,Near Metro Pillar 100 in Kazipet,Hanamkonda,Kazipet PS,2026-02-17,Missing
+MP0208,Vinay Somisetty,37,Female,Near Bus Stand in Narayanpet Town,Narayanpet,Narayanpet Town PS,2026-06-26,Found
+MP0209,Ramesh Yadav,56,Male,Near Government High School in Asifabad,Kumuram Bheem Asifabad,Asifabad PS,2026-05-10,Missing
+MP0210,Sandhya Prabhakar,46,Male,Near Hanuman Temple in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2026-01-13,Missing
+MP0211,Sudhakar Kuruma,34,Female,Near Government High School in Intezargunj,Warangal,Intezargunj PS,2026-04-06,Missing
+MP0212,Vinay Babu,57,Female,Near Bus Stand in Charminar,Hyderabad,Charminar PS,2025-07-10,Found
+MP0213,Bhaskar Laxmi,60,Male,Near Bus Stand in Suryapet Town,Suryapet,Suryapet Town PS,2025-10-16,Found
+MP0214,Madhavi Raju,70,Female,Near Government High School in Kazipet,Hanamkonda,Kazipet PS,2025-05-27,Missing
+MP0215,Jagan Chary,4,Female,Near Railway Station in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2025-06-07,Found
+MP0216,Konda Babu,73,Female,Near Railway Station in Nagarkurnool Town,Nagarkurnool,Nagarkurnool Town PS,2025-02-13,Missing
+MP0217,Madhavi Babu,58,Male,Near Bus Stand in Pargi,Vikarabad,Pargi PS,2025-03-26,Found
+MP0218,Laxman Babu,30,Female,Near Railway Station in Charminar,Hyderabad,Charminar PS,2025-03-01,Missing
+MP0219,Bhaskar Kalyani,69,Male,Near Hanuman Temple in Karimnagar I Town,Karimnagar,Karimnagar I Town PS,2025-05-05,Missing
+MP0220,Mohan Naidu,28,Female,Near Metro Pillar 62 in Manthani,Peddapalli,Manthani PS,2025-11-20,Found
+MP0221,Harish Dutt,26,Male,Near Government High School in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2025-03-20,Missing
+MP0222,Anil Chary,9,Male,Near Metro Pillar 141 in Kazipet,Hanamkonda,Kazipet PS,2025-10-14,Missing
+MP0223,Mahesh Venkat,21,Male,Near Hanuman Temple in Bhadrachalam,Bhadradri Kothagudem,Bhadrachalam PS,2025-01-26,Found
+MP0224,Chandra Dutt,35,Female,Near Government High School in Subedari,Warangal,Subedari PS,2025-07-11,Missing
+MP0225,Jagan Somisetty,8,Male,Near Metro Pillar 65 in Husnabad,Siddipet,Husnabad PS,2025-03-29,Found
+MP0226,Sekhar Venkat,69,Female,Near Hanuman Temple in Mulugu Town,Mulugu,Mulugu Town PS,2026-02-15,Found
+MP0227,Chandra Singh,43,Female,Near Metro Pillar 165 in Mustabad,Rajanna Sircilla,Mustabad PS,2025-07-28,Missing
+MP0228,Pradeep Pillai,61,Female,Near Hanuman Temple in Jangaon Town,Jangaon,Jangaon Town PS,2025-08-26,Found
+MP0229,Bharathi Babu,9,Female,Near Railway Station in Narayanpet Town,Narayanpet,Narayanpet Town PS,2025-03-17,Missing
+MP0230,Arjun Venkat,64,Male,Near Metro Pillar 179 in Wanaparthy Town,Wanaparthy,Wanaparthy Town PS,2026-07-13,Found
+MP0231,Raghav Goud,47,Male,Near Metro Pillar 25 in Kalwakurthy,Nagarkurnool,Kalwakurthy PS,2026-06-22,Missing
+MP0232,Srinivas Goud,53,Male,Near Railway Station in Armoor,Nizamabad,Armoor PS,2025-09-11,Found
+MP0233,Mahesh Patel,8,Male,Near Government High School in Miryalaguda,Nalgonda,Miryalaguda PS,2025-02-15,Missing
+MP0234,Kondal Kalyani,63,Male,Near Metro Pillar 199 in Chennur,Mancherial,Chennur PS,2025-09-05,Found
+MP0235,Bharathi Kalyani,56,Male,Near Hanuman Temple in Suryapet Town,Suryapet,Suryapet Town PS,2026-05-15,Missing
+MP0236,Jafar Choudhary,56,Female,Near Metro Pillar 104 in Mahadevpur,Jayashankar Bhupalpally,Mahadevpur PS,2025-08-27,Found
+MP0237,Praveen Verma,38,Male,Near Hanuman Temple in Khammam Town,Khammam,Khammam Town PS,2025-05-27,Missing
+MP0238,Naveen Prabhakar,27,Female,Near Hanuman Temple in Jubilee Hills,Hyderabad,Jubilee Hills PS,2025-08-10,Missing
+MP0239,Jagan Bhat,65,Male,Near Metro Pillar 135 in Gopalapuram,Hanamkonda,Gopalapuram PS,2025-01-10,Missing
+MP0240,Kondal Somisetty,35,Female,Near Bus Stand in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2026-02-11,Missing
+MP0241,Jagan Kalyani,57,Female,Near Bus Stand in Husnabad,Siddipet,Husnabad PS,2025-06-21,Missing
+MP0242,Vamshi Sharma,74,Female,Near Government High School in Jadcherla,Mahabubnagar,Jadcherla PS,2025-01-01,Found
+MP0243,Sandhya Rao,9,Female,Near Metro Pillar 32 in Peddapalli Town,Peddapalli,Peddapalli Town PS,2025-08-17,Missing
+MP0244,Srinivas Reddem,19,Female,Near Railway Station in Kagaznagar,Kumuram Bheem Asifabad,Kagaznagar PS,2026-04-20,Missing
+MP0245,Anitha Patel,17,Male,Near Bus Stand in Vemulawada,Rajanna Sircilla,Vemulawada PS,2025-10-28,Missing
+MP0246,Sai Gupta,26,Male,Near Railway Station in Suryapet Town,Suryapet,Suryapet Town PS,2026-05-11,Found
+MP0247,Mahesh Verma,49,Male,Near Hanuman Temple in Eturnagaram,Mulugu,Eturnagaram PS,2026-06-06,Missing
+MP0248,Arjun Rao,27,Female,Near Government High School in Kollapur,Nagarkurnool,Kollapur PS,2026-05-05,Found
+MP0249,Harish Naidu,26,Female,Near Bus Stand in Bhadrachalam,Bhadradri Kothagudem,Bhadrachalam PS,2026-02-21,Missing
+MP0250,Jafar Singh,74,Male,Near Metro Pillar 93 in Hanamkonda,Hanamkonda,Hanamkonda PS,2025-10-21,Found
+MP0251,Krishna Babu,48,Female,Near Metro Pillar 177 in Mamnoor,Warangal,Mamnoor PS,2026-04-13,Missing
+MP0252,Jagan Reddy,10,Male,Near Railway Station in Metpally,Jagtial,Metpally PS,2025-11-23,Found
+MP0253,Sandeep Babu,70,Male,Near Bus Stand in Siddipet Town,Siddipet,Siddipet Town PS,2026-04-08,Found
+MP0254,Konda Kumar,27,Male,Near Government High School in Patancheru,Sangareddy,Patancheru PS,2025-11-04,Found
+MP0255,Suresh Raju,22,Female,Near Railway Station in Peddapalli Town,Peddapalli,Peddapalli Town PS,2025-02-17,Found
+MP0256,Bharathi Karan,59,Female,Near Railway Station in Malkajgiri,Medchal-Malkajgiri,Malkajgiri PS,2025-11-19,Missing
+MP0257,Chandra Rao,20,Male,Near Government High School in Sirpur,Kumuram Bheem Asifabad,Sirpur PS,2025-06-12,Missing
+MP0258,Kiran Sharma,17,Male,Near Bus Stand in Dharur,Jogulamba Gadwal,Dharur PS,2025-02-24,Found
+MP0259,Sai Chary,71,Male,Near Government High School in Adilabad Town,Adilabad,Adilabad Town PS,2026-03-20,Found
+MP0260,Praveen Babu,28,Male,Near Government High School in Siddipet Town,Siddipet,Siddipet Town PS,2025-03-30,Found
+MP0261,Prasad Gupta,48,Female,Near Hanuman Temple in Miryalaguda,Nalgonda,Miryalaguda PS,2025-08-18,Found
+MP0262,Sharada Reddem,18,Female,Near Railway Station in Alampur,Jogulamba Gadwal,Alampur PS,2025-09-30,Found
+MP0263,Konda Kalyani,25,Male,Near Metro Pillar 132 in Alampur,Jogulamba Gadwal,Alampur PS,2025-04-07,Found
+MP0264,Bharathi Laxmi,63,Male,Near Bus Stand in Suryapet Town,Suryapet,Suryapet Town PS,2026-05-12,Found
+MP0265,Gopal Joshi,17,Female,Near Hanuman Temple in Nagarkurnool Town,Nagarkurnool,Nagarkurnool Town PS,2025-07-23,Missing
+MP0266,Bharathi Dutt,51,Female,Near Government High School in Balanagar,Medchal-Malkajgiri,Balanagar PS,2025-12-06,Missing
+MP0267,Sunil Venkat,33,Female,Near Railway Station in Eturnagaram,Mulugu,Eturnagaram PS,2025-05-28,Found
+MP0268,Shankar Babu,63,Male,Near Hanuman Temple in Pebbair,Wanaparthy,Pebbair PS,2026-07-02,Missing
+MP0269,Kalyan Kumar,52,Female,Near Bus Stand in Sathupally,Khammam,Sathupally PS,2026-07-11,Missing
+MP0270,Prasad Reddem,17,Male,Near Metro Pillar 124 in Chennur,Mancherial,Chennur PS,2025-01-08,Found
+MP0271,Mahesh Pillai,68,Female,Near Hanuman Temple in Kosgi,Narayanpet,Kosgi PS,2025-07-22,Missing
+MP0272,Sekhar Goud,47,Female,Near Bus Stand in Malkajgiri,Medchal-Malkajgiri,Malkajgiri PS,2026-02-27,Missing
+MP0273,Anitha Joshi,54,Female,Near Hanuman Temple in Intezargunj,Warangal,Intezargunj PS,2026-07-08,Found
+MP0274,Chandra Somisetty,56,Male,Near Railway Station in Kataram,Jayashankar Bhupalpally,Kataram PS,2026-02-14,Found
+MP0275,Prasad Patel,69,Female,Near Bus Stand in Palakurthy,Jangaon,Palakurthy PS,2025-10-02,Missing
+MP0276,Anitha Patel,69,Female,Near Hanuman Temple in Bhadrachalam,Bhadradri Kothagudem,Bhadrachalam PS,2026-05-15,Missing
+MP0277,Venkatesh Saini,74,Male,Near Bus Stand in Station Ghanpur,Jangaon,Station Ghanpur PS,2026-04-20,Missing
+MP0278,Konda Babu,53,Male,Near Government High School in Yellandu,Bhadradri Kothagudem,Yellandu PS,2026-03-15,Found
+MP0279,Srinivas Reddem,29,Female,Near Railway Station in Utnoor,Adilabad,Utnoor PS,2025-12-24,Found
+MP0280,Anil Gupta,32,Male,Near Bus Stand in Jadcherla,Mahabubnagar,Jadcherla PS,2025-11-18,Found
+MP0281,Suresh Goud,4,Male,Near Metro Pillar 170 in Wanaparthy Town,Wanaparthy,Wanaparthy Town PS,2025-09-14,Found
+MP0282,Chandra Laxmi,59,Male,Near Government High School in Punjagutta,Hyderabad,Punjagutta PS,2025-10-31,Found
+MP0283,Radhika Singh,40,Female,Near Hanuman Temple in Rajendranagar,Rangareddy,Rajendranagar PS,2025-08-06,Missing
+MP0284,Vamshi Mudiraj,61,Male,Near Railway Station in Venkatapuram,Mulugu,Venkatapuram PS,2025-10-02,Found
+MP0285,Harish Dutt,64,Female,Near Bus Stand in Mamnoor,Warangal,Mamnoor PS,2025-07-26,Found
+MP0286,Satish Venkat,41,Male,Near Metro Pillar 191 in Mamnoor,Warangal,Mamnoor PS,2025-03-12,Found
+MP0287,Anitha Verma,29,Female,Near Bus Stand in Gopalapuram,Hanamkonda,Gopalapuram PS,2025-01-29,Missing
+MP0288,Jafar Prabhakar,37,Female,Near Metro Pillar 109 in Pargi,Vikarabad,Pargi PS,2025-09-02,Missing
+MP0289,Sai Naidu,14,Female,Near Bus Stand in Bodhan,Nizamabad,Bodhan PS,2025-03-24,Found
+MP0290,Kiran Babu,8,Male,Near Government High School in Nagarkurnool Town,Nagarkurnool,Nagarkurnool Town PS,2025-06-28,Found
+MP0291,Vijay Kumar,18,Male,Near Metro Pillar 60 in Gadwal Town,Jogulamba Gadwal,Gadwal Town PS,2026-05-16,Missing
+MP0292,Raghav Joshi,4,Male,Near Government High School in Ramagundam,Peddapalli,Ramagundam PS,2025-04-07,Found
+MP0293,Radhika Bhat,27,Male,Near Metro Pillar 65 in Vemulawada,Rajanna Sircilla,Vemulawada PS,2026-03-17,Found
+MP0294,Anitha Verma,30,Male,Near Government High School in Bhainsa,Nirmal,Bhainsa PS,2025-10-21,Missing
+MP0295,Kartik Patel,58,Male,Near Bus Stand in Peddapalli Town,Peddapalli,Peddapalli Town PS,2026-04-14,Missing
+MP0296,Sandhya Karan,60,Male,Near Railway Station in Khanapur,Nirmal,Khanapur PS,2025-02-16,Missing
+MP0297,Chandra Goud,73,Male,Near Metro Pillar 87 in Banjara Hills,Hyderabad,Banjara Hills PS,2025-04-24,Missing
+MP0298,Srinivas Venkat,64,Male,Near Hanuman Temple in Kuravi,Mahabubabad,Kuravi PS,2025-12-05,Found
+MP0299,Krishna Kalyani,39,Male,Near Government High School in Mahabubabad Town,Mahabubabad,Mahabubabad Town PS,2025-04-10,Found
+MP0300,Bhaskar Gupta,59,Female,Near Hanuman Temple in Wanaparthy Town,Wanaparthy,Wanaparthy Town PS,2026-05-21,Found

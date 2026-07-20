@@ -1,0 +1,103 @@
+station_id,police_station,district,zone,phone
+PS001,Adilabad Town PS,Adilabad,Adilabad Zone,087020001
+PS002,Utnoor PS,Adilabad,Adilabad Zone,087020002
+PS003,Bela PS,Adilabad,Adilabad Zone,087020003
+PS004,Kothagudem PS,Bhadradri Kothagudem,Bhadradri Kothagudem Zone,087020004
+PS005,Bhadrachalam PS,Bhadradri Kothagudem,Bhadradri Kothagudem Zone,087020005
+PS006,Yellandu PS,Bhadradri Kothagudem,Bhadradri Kothagudem Zone,087020006
+PS007,Hanamkonda PS,Hanamkonda,Warangal Commissionerate Zone-2,087020007
+PS008,Kazipet PS,Hanamkonda,Warangal Commissionerate Zone-2,087020008
+PS009,Gopalapuram PS,Hanamkonda,Warangal Commissionerate Zone-1,087020009
+PS010,Banjara Hills PS,Hyderabad,Cyberabad Zone-2,040200010
+PS011,Punjagutta PS,Hyderabad,Cyberabad Zone-1,040200011
+PS012,Charminar PS,Hyderabad,Cyberabad Zone-1,040200012
+PS013,Jubilee Hills PS,Hyderabad,Cyberabad Zone-3,040200013
+PS014,Jagtial Town PS,Jagtial,Jagtial Zone,087020014
+PS015,Korutla PS,Jagtial,Jagtial Zone,087020015
+PS016,Metpally PS,Jagtial,Jagtial Zone,087020016
+PS017,Jangaon Town PS,Jangaon,Jangaon Zone,087020017
+PS018,Station Ghanpur PS,Jangaon,Jangaon Zone,087020018
+PS019,Palakurthy PS,Jangaon,Jangaon Zone,087020019
+PS020,Bhupalpally PS,Jayashankar Bhupalpally,Jayashankar Bhupalpally Zone,087020020
+PS021,Kataram PS,Jayashankar Bhupalpally,Jayashankar Bhupalpally Zone,087020021
+PS022,Mahadevpur PS,Jayashankar Bhupalpally,Jayashankar Bhupalpally Zone,087020022
+PS023,Gadwal Town PS,Jogulamba Gadwal,Jogulamba Gadwal Zone,087020023
+PS024,Alampur PS,Jogulamba Gadwal,Jogulamba Gadwal Zone,087020024
+PS025,Dharur PS,Jogulamba Gadwal,Jogulamba Gadwal Zone,087020025
+PS026,Kamareddy Town PS,Kamareddy,Kamareddy Zone,087020026
+PS027,Banswada PS,Kamareddy,Kamareddy Zone,087020027
+PS028,Yellareddy PS,Kamareddy,Kamareddy Zone,087020028
+PS029,Karimnagar I Town PS,Karimnagar,Karimnagar Zone,087020029
+PS030,Karimnagar II Town PS,Karimnagar,Karimnagar Zone,087020030
+PS031,Karimnagar III Town PS,Karimnagar,Karimnagar Zone,087020031
+PS032,Choppadandi PS,Karimnagar,Karimnagar Zone,087020032
+PS033,Khammam Town PS,Khammam,Khammam Zone,087020033
+PS034,Wyra PS,Khammam,Khammam Zone,087020034
+PS035,Sathupally PS,Khammam,Khammam Zone,087020035
+PS036,Asifabad PS,Kumuram Bheem Asifabad,Kumuram Bheem Asifabad Zone,087020036
+PS037,Kagaznagar PS,Kumuram Bheem Asifabad,Kumuram Bheem Asifabad Zone,087020037
+PS038,Sirpur PS,Kumuram Bheem Asifabad,Kumuram Bheem Asifabad Zone,087020038
+PS039,Mahabubabad Town PS,Mahabubabad,Mahabubabad Zone,087020039
+PS040,Dornakal PS,Mahabubabad,Mahabubabad Zone,087020040
+PS041,Kuravi PS,Mahabubabad,Mahabubabad Zone,087020041
+PS042,Mahabubnagar Town PS,Mahabubnagar,Mahabubnagar Zone,087020042
+PS043,Jadcherla PS,Mahabubnagar,Mahabubnagar Zone,087020043
+PS044,Devarkadra PS,Mahabubnagar,Mahabubnagar Zone,087020044
+PS045,Mancherial Town PS,Mancherial,Mancherial Zone,087020045
+PS046,Bellampally PS,Mancherial,Mancherial Zone,087020046
+PS047,Chennur PS,Mancherial,Mancherial Zone,087020047
+PS048,Medak Town PS,Medak,Medak Zone,087020048
+PS049,Narsapur PS,Medak,Medak Zone,087020049
+PS050,Ramayampet PS,Medak,Medak Zone,087020050
+PS051,Balanagar PS,Medchal-Malkajgiri,Cyberabad Zone-3,087020051
+PS052,Malkajgiri PS,Medchal-Malkajgiri,Cyberabad Zone-3,087020052
+PS053,Alwal PS,Medchal-Malkajgiri,Cyberabad Zone-1,087020053
+PS054,Mulugu Town PS,Mulugu,Mulugu Zone,087020054
+PS055,Eturnagaram PS,Mulugu,Mulugu Zone,087020055
+PS056,Venkatapuram PS,Mulugu,Mulugu Zone,087020056
+PS057,Nagarkurnool Town PS,Nagarkurnool,Nagarkurnool Zone,087020057
+PS058,Kalwakurthy PS,Nagarkurnool,Nagarkurnool Zone,087020058
+PS059,Kollapur PS,Nagarkurnool,Nagarkurnool Zone,087020059
+PS060,Nalgonda Town PS,Nalgonda,Nalgonda Zone,087020060
+PS061,Miryalaguda PS,Nalgonda,Nalgonda Zone,087020061
+PS062,Devarakonda PS,Nalgonda,Nalgonda Zone,087020062
+PS063,Narayanpet Town PS,Narayanpet,Narayanpet Zone,087020063
+PS064,Kosgi PS,Narayanpet,Narayanpet Zone,087020064
+PS065,Makthal PS,Narayanpet,Narayanpet Zone,087020065
+PS066,Nirmal Town PS,Nirmal,Nirmal Zone,087020066
+PS067,Bhainsa PS,Nirmal,Nirmal Zone,087020067
+PS068,Khanapur PS,Nirmal,Nirmal Zone,087020068
+PS069,Nizamabad Town PS,Nizamabad,Nizamabad Zone,087020069
+PS070,Armoor PS,Nizamabad,Nizamabad Zone,087020070
+PS071,Bodhan PS,Nizamabad,Nizamabad Zone,087020071
+PS072,Peddapalli Town PS,Peddapalli,Peddapalli Zone,087020072
+PS073,Ramagundam PS,Peddapalli,Peddapalli Zone,087020073
+PS074,Manthani PS,Peddapalli,Peddapalli Zone,087020074
+PS075,Sircilla Town PS,Rajanna Sircilla,Rajanna Sircilla Zone,087020075
+PS076,Vemulawada PS,Rajanna Sircilla,Rajanna Sircilla Zone,087020076
+PS077,Mustabad PS,Rajanna Sircilla,Rajanna Sircilla Zone,087020077
+PS078,Rajendranagar PS,Rangareddy,Cyberabad Zone-3,087020078
+PS079,Gachibowli PS,Rangareddy,Cyberabad Zone-3,087020079
+PS080,Sherilingampally PS,Rangareddy,Cyberabad Zone-3,087020080
+PS081,Sangareddy Town PS,Sangareddy,Sangareddy Zone,087020081
+PS082,Patancheru PS,Sangareddy,Sangareddy Zone,087020082
+PS083,Zaheerabad PS,Sangareddy,Sangareddy Zone,087020083
+PS084,Siddipet Town PS,Siddipet,Siddipet Zone,087020084
+PS085,Gajwel PS,Siddipet,Siddipet Zone,087020085
+PS086,Husnabad PS,Siddipet,Siddipet Zone,087020086
+PS087,Suryapet Town PS,Suryapet,Suryapet Zone,087020087
+PS088,Kodad PS,Suryapet,Suryapet Zone,087020088
+PS089,Huzurnagar PS,Suryapet,Suryapet Zone,087020089
+PS090,Vikarabad Town PS,Vikarabad,Vikarabad Zone,087020090
+PS091,Tandur PS,Vikarabad,Vikarabad Zone,087020091
+PS092,Pargi PS,Vikarabad,Vikarabad Zone,087020092
+PS093,Wanaparthy Town PS,Wanaparthy,Wanaparthy Zone,087020093
+PS094,Pebbair PS,Wanaparthy,Wanaparthy Zone,087020094
+PS095,Kothakota PS,Wanaparthy,Wanaparthy Zone,087020095
+PS096,Intezargunj PS,Warangal,Warangal Commissionerate Zone-1,087020096
+PS097,Mills Colony PS,Warangal,Warangal Commissionerate Zone-2,087020097
+PS098,Mamnoor PS,Warangal,Warangal Commissionerate Zone-1,087020098
+PS099,Subedari PS,Warangal,Warangal Commissionerate Zone-1,087020099
+PS100,Bhongir PS,Yadadri Bhuvanagiri,Yadadri Bhuvanagiri Zone,087020100
+PS101,Alair PS,Yadadri Bhuvanagiri,Yadadri Bhuvanagiri Zone,087020101
+PS102,Choutuppal PS,Yadadri Bhuvanagiri,Yadadri Bhuvanagiri Zone,087020102

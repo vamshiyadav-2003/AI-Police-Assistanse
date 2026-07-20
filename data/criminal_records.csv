@@ -1,0 +1,501 @@
+criminal_id,name,age,gender,aadhaar,phone,address,district,previous_firs,arrest_history,status
+CR0001,Chandra Joshi alias 'Silent Shiva',19,Male,XXXX XXXX 1785,8838607325,"H.No 34-28, Main Market road, Hanamkonda",Hanamkonda,1,No,In Custody
+CR0002,Praveen Reddem,63,Male,XXXX XXXX 5292,7094080243,"H.No 68-66, Main Market road, Suryapet",Suryapet,7,Yes,Rehabilitated
+CR0003,Swapna Kalyani alias 'Bullet Chandra',54,Male,XXXX XXXX 3746,9370107149,"H.No 53-98, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,9,Yes,Active
+CR0004,Bharathi Dutt alias 'Cable Raju',49,Male,XXXX XXXX 6953,8323110131,"H.No 35-83, Main Market road, Hyderabad",Hyderabad,4,Yes,Absconding
+CR0005,Laxman Kalyani alias 'Blade Prasad',28,Male,XXXX XXXX 4354,9921799993,"H.No 90-62, Main Market road, Adilabad",Adilabad,3,Yes,Rehabilitated
+CR0006,Ramesh Yadav,34,Male,XXXX XXXX 4618,9698902798,"H.No 37-90, Main Market road, Peddapalli",Peddapalli,5,Yes,Absconding
+CR0007,Prasad Kiran,58,Male,XXXX XXXX 7862,8005275808,"H.No 71-55, Main Market road, Warangal",Warangal,2,No,Rehabilitated
+CR0008,Prasad Babu alias 'Wicket Rahman',36,Female,XXXX XXXX 8857,7177759591,"H.No 19-46, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,10,Yes,Rehabilitated
+CR0009,Praveen Kumar alias 'Cable Raju',32,Female,XXXX XXXX 9156,7368039101,"H.No 85-77, Main Market road, Mahabubnagar",Mahabubnagar,1,No,Active
+CR0010,Kondal Goud,56,Male,XXXX XXXX 7766,7387992940,"H.No 57-65, Main Market road, Wanaparthy",Wanaparthy,5,Yes,Active
+CR0011,Bharathi Joshi,37,Male,XXXX XXXX 4625,9818172828,"H.No 59-37, Main Market road, Mahabubabad",Mahabubabad,7,Yes,In Custody
+CR0012,Swapna Somisetty alias 'Blade Prasad',29,Male,XXXX XXXX 9195,7921617931,"H.No 47-63, Main Market road, Nizamabad",Nizamabad,10,Yes,Absconding
+CR0013,Anitha Venkat alias 'Katta Srinu',48,Male,XXXX XXXX 9378,7011313494,"H.No 54-78, Main Market road, Rajanna Sircilla",Rajanna Sircilla,1,No,Rehabilitated
+CR0014,Praveen Khan,23,Male,XXXX XXXX 3721,7867118530,"H.No 90-24, Main Market road, Nalgonda",Nalgonda,7,Yes,Rehabilitated
+CR0015,Narendra Karan alias 'Katta Srinu',59,Male,XXXX XXXX 8067,9165159342,"H.No 75-9, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,6,Yes,In Custody
+CR0016,Swapna Kalyani,32,Male,XXXX XXXX 7798,7258224995,"H.No 51-64, Main Market road, Medak",Medak,6,Yes,In Custody
+CR0017,Prasad Mudiraj alias 'Silent Shiva',32,Male,XXXX XXXX 1415,9514448566,"H.No 68-4, Main Market road, Mahabubnagar",Mahabubnagar,8,Yes,In Custody
+CR0018,Suresh Bhat,42,Male,XXXX XXXX 6721,7602098904,"H.No 30-8, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,4,Yes,In Custody
+CR0019,Konda Kumar,55,Male,XXXX XXXX 9839,7098991697,"H.No 85-99, Main Market road, Adilabad",Adilabad,1,No,Rehabilitated
+CR0020,Mahesh Chary,28,Male,XXXX XXXX 9311,9346621495,"H.No 49-17, Main Market road, Hanamkonda",Hanamkonda,4,Yes,Active
+CR0021,Anitha Mudiraj alias 'Bullet Chandra',56,Male,XXXX XXXX 1304,8267776901,"H.No 26-3, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,6,Yes,Rehabilitated
+CR0022,Srinivas Dutt alias 'Double Goud',26,Female,XXXX XXXX 1354,8852230598,"H.No 90-87, Main Market road, Hanamkonda",Hanamkonda,4,Yes,Active
+CR0023,Kartik Naidu,57,Male,XXXX XXXX 7879,8287521596,"H.No 40-48, Main Market road, Jangaon",Jangaon,11,Yes,In Custody
+CR0024,Venkatesh Goud alias 'Blade Prasad',24,Male,XXXX XXXX 4662,9233762488,"H.No 76-19, Main Market road, Rangareddy",Rangareddy,5,Yes,Rehabilitated
+CR0025,Kartik Kiran alias 'Blade Prasad',28,Male,XXXX XXXX 4574,8660887896,"H.No 38-90, Main Market road, Rajanna Sircilla",Rajanna Sircilla,2,No,Active
+CR0026,Sai Sharma alias 'Bullet Chandra',19,Male,XXXX XXXX 3818,7186023614,"H.No 18-22, Main Market road, Siddipet",Siddipet,12,Yes,Absconding
+CR0027,Sekhar Rao alias 'Double Goud',46,Male,XXXX XXXX 6683,7776118167,"H.No 21-88, Main Market road, Narayanpet",Narayanpet,5,Yes,Active
+CR0028,Bhaskar Rao alias 'Double Goud',46,Male,XXXX XXXX 4292,7610562712,"H.No 28-7, Main Market road, Khammam",Khammam,4,Yes,Absconding
+CR0029,Lakshmi Yadav,32,Male,XXXX XXXX 3832,9882045550,"H.No 24-92, Main Market road, Mancherial",Mancherial,5,Yes,Absconding
+CR0030,Gopal Kiran alias 'Bullet Chandra',30,Male,XXXX XXXX 5401,7466589388,"H.No 79-67, Main Market road, Wanaparthy",Wanaparthy,4,Yes,Rehabilitated
+CR0031,Chandra Chary alias 'Silent Shiva',55,Male,XXXX XXXX 9797,8944357385,"H.No 5-31, Main Market road, Rangareddy",Rangareddy,10,Yes,In Custody
+CR0032,Madhavi Kalyani alias 'Bullet Chandra',36,Male,XXXX XXXX 8178,9514832741,"H.No 22-78, Main Market road, Medak",Medak,10,Yes,In Custody
+CR0033,Sunil Dutt alias 'Blade Prasad',40,Male,XXXX XXXX 4671,8005783235,"H.No 67-44, Main Market road, Warangal",Warangal,5,Yes,Absconding
+CR0034,Satish Somisetty alias 'Wicket Rahman',20,Male,XXXX XXXX 8581,7471505046,"H.No 21-57, Main Market road, Karimnagar",Karimnagar,7,Yes,Active
+CR0035,Gopal Mudiraj alias 'Bullet Chandra',23,Male,XXXX XXXX 5619,9530616220,"H.No 44-93, Main Market road, Nagarkurnool",Nagarkurnool,3,Yes,Absconding
+CR0036,Swapna Dutt alias 'Cable Raju',23,Male,XXXX XXXX 3251,7228216676,"H.No 29-27, Main Market road, Nagarkurnool",Nagarkurnool,10,Yes,Active
+CR0037,Sekhar Singh alias 'Bullet Chandra',29,Male,XXXX XXXX 6036,7584707050,"H.No 11-50, Main Market road, Karimnagar",Karimnagar,5,Yes,Active
+CR0038,Jagan Goud,21,Male,XXXX XXXX 5790,8419661158,"H.No 14-77, Main Market road, Vikarabad",Vikarabad,11,Yes,Rehabilitated
+CR0039,Arjun Saini alias 'Bullet Chandra',30,Male,XXXX XXXX 9618,9236675786,"H.No 42-25, Main Market road, Nalgonda",Nalgonda,8,Yes,In Custody
+CR0040,Ramesh Dutt alias 'Wicket Rahman',44,Male,XXXX XXXX 6760,9292800840,"H.No 84-47, Main Market road, Rangareddy",Rangareddy,7,Yes,Rehabilitated
+CR0041,Rajesh Somisetty,30,Male,XXXX XXXX 7157,9183013026,"H.No 2-83, Main Market road, Jangaon",Jangaon,6,Yes,In Custody
+CR0042,Venkatesh Verma alias 'Katta Srinu',63,Male,XXXX XXXX 2857,9316045920,"H.No 82-30, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,9,Yes,Absconding
+CR0043,Kiran Naidu alias 'Silent Shiva',65,Male,XXXX XXXX 8417,7940282433,"H.No 45-53, Main Market road, Mahabubabad",Mahabubabad,4,Yes,Active
+CR0044,Ravi Babu alias 'Silent Shiva',37,Female,XXXX XXXX 7432,7726741514,"H.No 34-38, Main Market road, Jagtial",Jagtial,9,Yes,Active
+CR0045,Bharathi Kumar,53,Male,XXXX XXXX 5059,9405078010,"H.No 73-55, Main Market road, Nirmal",Nirmal,6,Yes,Absconding
+CR0046,Kiran Prabhakar alias 'Bullet Chandra',37,Male,XXXX XXXX 3058,7110608201,"H.No 3-83, Main Market road, Sangareddy",Sangareddy,2,No,Active
+CR0047,Suresh Kumar alias 'Silent Shiva',41,Male,XXXX XXXX 1024,9969975161,"H.No 81-100, Main Market road, Siddipet",Siddipet,9,Yes,Absconding
+CR0048,Prasad Somisetty,44,Male,XXXX XXXX 2125,8219600947,"H.No 98-79, Main Market road, Peddapalli",Peddapalli,11,Yes,Rehabilitated
+CR0049,Krishna Gupta,45,Male,XXXX XXXX 2661,7326858850,"H.No 91-43, Main Market road, Mahabubabad",Mahabubabad,10,Yes,In Custody
+CR0050,Konda Raju,23,Male,XXXX XXXX 8744,7831099577,"H.No 16-94, Main Market road, Narayanpet",Narayanpet,7,Yes,Active
+CR0051,Narendra Laxmi alias 'Wicket Rahman',42,Male,XXXX XXXX 6815,8539361597,"H.No 77-66, Main Market road, Sangareddy",Sangareddy,12,Yes,In Custody
+CR0052,Vikram Goud alias 'Silent Shiva',43,Male,XXXX XXXX 1045,9985283099,"H.No 48-67, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,11,Yes,Active
+CR0053,Mahesh Singh alias 'Double Goud',23,Male,XXXX XXXX 5401,7061952165,"H.No 62-16, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,10,Yes,In Custody
+CR0054,Sekhar Kuruma,61,Male,XXXX XXXX 1118,7102952482,"H.No 59-54, Main Market road, Nirmal",Nirmal,6,Yes,Rehabilitated
+CR0055,Swapna Kiran,24,Male,XXXX XXXX 3066,9179255340,"H.No 15-60, Main Market road, Vikarabad",Vikarabad,1,No,In Custody
+CR0056,Anil Chary alias 'Silent Shiva',60,Female,XXXX XXXX 9479,8747183439,"H.No 28-6, Main Market road, Nagarkurnool",Nagarkurnool,7,Yes,Active
+CR0057,Mahesh Choudhary alias 'Cable Raju',35,Male,XXXX XXXX 8307,8323421344,"H.No 91-45, Main Market road, Jagtial",Jagtial,11,Yes,Absconding
+CR0058,Jagan Prabhakar,27,Male,XXXX XXXX 4402,7640651192,"H.No 39-79, Main Market road, Mulugu",Mulugu,12,Yes,Absconding
+CR0059,Lakshmi Singh,33,Male,XXXX XXXX 3356,8803320222,"H.No 88-24, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,6,Yes,Absconding
+CR0060,Krishna Venkat,30,Male,XXXX XXXX 1472,9697506741,"H.No 4-59, Main Market road, Medak",Medak,8,Yes,Rehabilitated
+CR0061,Sekhar Chary alias 'Bullet Chandra',59,Male,XXXX XXXX 9455,8783507086,"H.No 13-61, Main Market road, Karimnagar",Karimnagar,5,Yes,Active
+CR0062,Sekhar Kumar alias 'Double Goud',44,Male,XXXX XXXX 6068,8226522531,"H.No 21-86, Main Market road, Jagtial",Jagtial,1,No,Active
+CR0063,Sandeep Kalyani alias 'Katta Srinu',32,Male,XXXX XXXX 4464,9633202739,"H.No 100-100, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,1,No,In Custody
+CR0064,Ramesh Rao,60,Male,XXXX XXXX 6630,7867676050,"H.No 17-72, Main Market road, Jangaon",Jangaon,2,No,Rehabilitated
+CR0065,Kondal Joshi alias 'Double Goud',48,Male,XXXX XXXX 8127,9438106191,"H.No 14-87, Main Market road, Rajanna Sircilla",Rajanna Sircilla,10,Yes,In Custody
+CR0066,Ravi Reddem alias 'Cable Raju',51,Male,XXXX XXXX 6097,7899554005,"H.No 35-81, Main Market road, Hanamkonda",Hanamkonda,4,Yes,Absconding
+CR0067,Sandhya Reddem alias 'Silent Shiva',45,Male,XXXX XXXX 8183,7236585234,"H.No 28-87, Main Market road, Jagtial",Jagtial,1,No,Rehabilitated
+CR0068,Venkatesh Saini,42,Male,XXXX XXXX 9381,8273515744,"H.No 66-44, Main Market road, Medak",Medak,8,Yes,In Custody
+CR0069,Ravi Naidu,32,Male,XXXX XXXX 2608,7376306142,"H.No 62-47, Main Market road, Jangaon",Jangaon,11,Yes,Active
+CR0070,Gopal Kiran,52,Male,XXXX XXXX 8722,9835394916,"H.No 15-66, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,5,Yes,Absconding
+CR0071,Kondal Karan alias 'Blade Prasad',59,Male,XXXX XXXX 6495,9367017405,"H.No 38-54, Main Market road, Vikarabad",Vikarabad,12,Yes,Absconding
+CR0072,Shankar Venkat,41,Male,XXXX XXXX 3132,8790780985,"H.No 36-51, Main Market road, Wanaparthy",Wanaparthy,10,Yes,Absconding
+CR0073,Praveen Pillai alias 'Blade Prasad',62,Male,XXXX XXXX 3845,7218411030,"H.No 11-40, Main Market road, Sangareddy",Sangareddy,1,No,Active
+CR0074,Sudhakar Raju alias 'Blade Prasad',39,Male,XXXX XXXX 6364,7735381947,"H.No 46-18, Main Market road, Rangareddy",Rangareddy,8,Yes,Rehabilitated
+CR0075,Rajesh Raju alias 'Silent Shiva',36,Male,XXXX XXXX 8278,8906951210,"H.No 37-81, Main Market road, Siddipet",Siddipet,8,Yes,Active
+CR0076,Swapna Goud alias 'Blade Prasad',24,Male,XXXX XXXX 4823,7430165042,"H.No 89-50, Main Market road, Wanaparthy",Wanaparthy,5,Yes,Absconding
+CR0077,Ramesh Kiran alias 'Katta Srinu',21,Male,XXXX XXXX 8001,7598997920,"H.No 39-74, Main Market road, Mulugu",Mulugu,1,No,Active
+CR0078,Vikram Nair alias 'Silent Shiva',45,Male,XXXX XXXX 1441,7544391049,"H.No 3-41, Main Market road, Khammam",Khammam,8,Yes,Active
+CR0079,Mahesh Raju,48,Male,XXXX XXXX 2031,7835978270,"H.No 41-13, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,8,Yes,Absconding
+CR0080,Kartik Mudiraj,37,Male,XXXX XXXX 8931,7741089863,"H.No 85-40, Main Market road, Wanaparthy",Wanaparthy,6,Yes,Active
+CR0081,Harish Yadav,62,Male,XXXX XXXX 2559,9055596000,"H.No 68-94, Main Market road, Nalgonda",Nalgonda,6,Yes,In Custody
+CR0082,Chandra Reddem alias 'Cable Raju',34,Male,XXXX XXXX 1594,9515848860,"H.No 14-99, Main Market road, Medak",Medak,1,No,Absconding
+CR0083,Satish Prabhakar alias 'Katta Srinu',19,Male,XXXX XXXX 7191,8913410762,"H.No 33-100, Main Market road, Nizamabad",Nizamabad,5,Yes,Absconding
+CR0084,Anil Mudiraj,30,Male,XXXX XXXX 5807,9684486958,"H.No 33-69, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,9,Yes,Rehabilitated
+CR0085,Laxman Verma alias 'Blade Prasad',59,Male,XXXX XXXX 2188,7254506473,"H.No 71-69, Main Market road, Jangaon",Jangaon,4,Yes,Rehabilitated
+CR0086,Sunil Babu,56,Male,XXXX XXXX 1188,7904836321,"H.No 17-27, Main Market road, Wanaparthy",Wanaparthy,9,Yes,Active
+CR0087,Ramesh Dutt,55,Male,XXXX XXXX 7832,8366153356,"H.No 72-79, Main Market road, Rajanna Sircilla",Rajanna Sircilla,1,No,Active
+CR0088,Vamshi Laxmi,41,Male,XXXX XXXX 2093,9913256546,"H.No 89-1, Main Market road, Warangal",Warangal,9,Yes,Rehabilitated
+CR0089,Jagan Saini alias 'Blade Prasad',27,Male,XXXX XXXX 5166,8235278577,"H.No 30-86, Main Market road, Rangareddy",Rangareddy,1,No,Absconding
+CR0090,Shankar Reddy alias 'Double Goud',51,Male,XXXX XXXX 8755,8416949835,"H.No 51-30, Main Market road, Narayanpet",Narayanpet,6,Yes,In Custody
+CR0091,Prasad Babu,29,Male,XXXX XXXX 2110,7757999964,"H.No 75-75, Main Market road, Khammam",Khammam,5,Yes,Rehabilitated
+CR0092,Prasad Prabhakar alias 'Katta Srinu',61,Male,XXXX XXXX 7800,7549624029,"H.No 50-78, Main Market road, Khammam",Khammam,7,Yes,In Custody
+CR0093,Harish Mudiraj,25,Male,XXXX XXXX 6445,7314442320,"H.No 77-98, Main Market road, Hanamkonda",Hanamkonda,5,Yes,Active
+CR0094,Mohan Prabhakar,28,Male,XXXX XXXX 5478,9124447490,"H.No 15-16, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,6,Yes,Absconding
+CR0095,Prasad Patel,25,Male,XXXX XXXX 5442,9493742556,"H.No 49-9, Main Market road, Wanaparthy",Wanaparthy,2,No,In Custody
+CR0096,Radhika Raju,20,Male,XXXX XXXX 9257,9786337455,"H.No 65-25, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,12,Yes,Active
+CR0097,Harish Dutt,29,Male,XXXX XXXX 8050,9858950647,"H.No 98-34, Main Market road, Wanaparthy",Wanaparthy,4,Yes,Rehabilitated
+CR0098,Konda Nair,40,Male,XXXX XXXX 4607,7709271734,"H.No 82-46, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,1,No,Rehabilitated
+CR0099,Rajesh Choudhary,26,Male,XXXX XXXX 1525,9093596610,"H.No 23-97, Main Market road, Nizamabad",Nizamabad,1,No,Absconding
+CR0100,Chandra Goud,57,Male,XXXX XXXX 4462,8859035270,"H.No 95-35, Main Market road, Narayanpet",Narayanpet,6,Yes,Active
+CR0101,Rajesh Nair,27,Male,XXXX XXXX 9817,7101544652,"H.No 14-17, Main Market road, Hanamkonda",Hanamkonda,3,Yes,Rehabilitated
+CR0102,Praveen Laxmi alias 'Cable Raju',19,Female,XXXX XXXX 2258,9103522817,"H.No 12-11, Main Market road, Mancherial",Mancherial,12,Yes,In Custody
+CR0103,Sudhakar Sharma alias 'Silent Shiva',26,Male,XXXX XXXX 1878,9421828081,"H.No 83-19, Main Market road, Nalgonda",Nalgonda,11,Yes,Absconding
+CR0104,Pradeep Yadav,28,Male,XXXX XXXX 2593,8889311053,"H.No 5-22, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,6,Yes,Active
+CR0105,Sudhakar Babu alias 'Silent Shiva',45,Male,XXXX XXXX 6202,9578701466,"H.No 23-97, Main Market road, Rajanna Sircilla",Rajanna Sircilla,1,No,Rehabilitated
+CR0106,Pradeep Choudhary alias 'Blade Prasad',25,Female,XXXX XXXX 5214,7822714399,"H.No 94-33, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,1,No,In Custody
+CR0107,Mohan Kiran alias 'Silent Shiva',39,Male,XXXX XXXX 4848,9939456485,"H.No 82-2, Main Market road, Hyderabad",Hyderabad,6,Yes,In Custody
+CR0108,Narendra Prabhakar,58,Male,XXXX XXXX 1494,9353325862,"H.No 62-77, Main Market road, Rangareddy",Rangareddy,12,Yes,In Custody
+CR0109,Kondal Pillai alias 'Cable Raju',19,Male,XXXX XXXX 1538,7057331696,"H.No 86-97, Main Market road, Jangaon",Jangaon,3,Yes,Active
+CR0110,Naveen Reddem alias 'Bullet Chandra',22,Male,XXXX XXXX 5965,8883771869,"H.No 3-89, Main Market road, Vikarabad",Vikarabad,11,Yes,In Custody
+CR0111,Ramesh Laxmi,37,Male,XXXX XXXX 3332,8486290757,"H.No 96-14, Main Market road, Sangareddy",Sangareddy,1,No,Active
+CR0112,Ramesh Venkat alias 'Cable Raju',27,Male,XXXX XXXX 3711,9318358102,"H.No 67-78, Main Market road, Medak",Medak,3,Yes,Rehabilitated
+CR0113,Swapna Sharma,22,Male,XXXX XXXX 1613,9014601150,"H.No 54-25, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,9,Yes,Absconding
+CR0114,Konda Singh alias 'Cable Raju',25,Male,XXXX XXXX 6511,9606292611,"H.No 44-52, Main Market road, Warangal",Warangal,2,No,Rehabilitated
+CR0115,Ramesh Kalyani alias 'Silent Shiva',53,Male,XXXX XXXX 7455,7146352939,"H.No 99-100, Main Market road, Hanamkonda",Hanamkonda,10,Yes,In Custody
+CR0116,Narendra Verma,25,Male,XXXX XXXX 8009,7393748476,"H.No 77-6, Main Market road, Karimnagar",Karimnagar,5,Yes,Rehabilitated
+CR0117,Sharada Singh alias 'Bullet Chandra',40,Female,XXXX XXXX 9506,7445299875,"H.No 83-53, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,7,Yes,Active
+CR0118,Suresh Sharma,65,Female,XXXX XXXX 2130,8673926694,"H.No 67-95, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,5,Yes,In Custody
+CR0119,Preethi Goud,49,Female,XXXX XXXX 3416,7535916503,"H.No 14-49, Main Market road, Nagarkurnool",Nagarkurnool,12,Yes,Active
+CR0120,Suresh Venkat,52,Male,XXXX XXXX 3775,7208078330,"H.No 57-50, Main Market road, Mahabubabad",Mahabubabad,11,Yes,In Custody
+CR0121,Lakshmi Babu alias 'Wicket Rahman',46,Male,XXXX XXXX 9444,9658089417,"H.No 10-98, Main Market road, Kamareddy",Kamareddy,12,Yes,In Custody
+CR0122,Kalyan Joshi alias 'Double Goud',31,Male,XXXX XXXX 8527,8791473220,"H.No 26-5, Main Market road, Vikarabad",Vikarabad,4,Yes,Rehabilitated
+CR0123,Lakshmi Chary alias 'Katta Srinu',57,Male,XXXX XXXX 5713,8345203985,"H.No 27-40, Main Market road, Adilabad",Adilabad,1,No,In Custody
+CR0124,Bhaskar Patel alias 'Double Goud',59,Male,XXXX XXXX 9830,9492196793,"H.No 65-35, Main Market road, Mahabubabad",Mahabubabad,1,No,Rehabilitated
+CR0125,Sekhar Reddem,43,Male,XXXX XXXX 1359,7482315466,"H.No 73-31, Main Market road, Vikarabad",Vikarabad,5,Yes,Rehabilitated
+CR0126,Praveen Patel alias 'Wicket Rahman',23,Male,XXXX XXXX 9490,9375399126,"H.No 44-33, Main Market road, Adilabad",Adilabad,11,Yes,Rehabilitated
+CR0127,Krishna Venkat,55,Male,XXXX XXXX 2648,7914462381,"H.No 100-28, Main Market road, Khammam",Khammam,2,No,Active
+CR0128,Harish Sharma alias 'Wicket Rahman',42,Male,XXXX XXXX 3956,7141413245,"H.No 40-22, Main Market road, Siddipet",Siddipet,9,Yes,Absconding
+CR0129,Satish Karan alias 'Katta Srinu',48,Male,XXXX XXXX 1782,9103858525,"H.No 90-38, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,9,Yes,Rehabilitated
+CR0130,Naveen Sharma alias 'Wicket Rahman',65,Female,XXXX XXXX 4696,9007875629,"H.No 97-52, Main Market road, Nizamabad",Nizamabad,1,No,Absconding
+CR0131,Venkatesh Karan,50,Male,XXXX XXXX 4894,7035006344,"H.No 60-59, Main Market road, Mahabubnagar",Mahabubnagar,10,Yes,Rehabilitated
+CR0132,Naveen Choudhary alias 'Bullet Chandra',41,Female,XXXX XXXX 1104,9029900832,"H.No 45-90, Main Market road, Warangal",Warangal,3,Yes,In Custody
+CR0133,Krishna Choudhary,20,Male,XXXX XXXX 6400,9037053636,"H.No 77-27, Main Market road, Hyderabad",Hyderabad,9,Yes,In Custody
+CR0134,Swapna Joshi,40,Male,XXXX XXXX 6180,7448556145,"H.No 29-50, Main Market road, Khammam",Khammam,4,Yes,Absconding
+CR0135,Kondal Nair alias 'Double Goud',29,Male,XXXX XXXX 3057,9775783240,"H.No 41-46, Main Market road, Jangaon",Jangaon,4,Yes,In Custody
+CR0136,Shankar Kumar alias 'Cable Raju',30,Female,XXXX XXXX 9897,9358610806,"H.No 38-43, Main Market road, Jangaon",Jangaon,5,Yes,Active
+CR0137,Bharathi Somisetty,42,Male,XXXX XXXX 9366,8445931636,"H.No 66-55, Main Market road, Mahabubnagar",Mahabubnagar,9,Yes,In Custody
+CR0138,Jafar Laxmi alias 'Blade Prasad',34,Male,XXXX XXXX 2811,8326720066,"H.No 51-10, Main Market road, Rajanna Sircilla",Rajanna Sircilla,3,Yes,Absconding
+CR0139,Chandra Verma alias 'Blade Prasad',33,Male,XXXX XXXX 4840,9091197822,"H.No 41-26, Main Market road, Sangareddy",Sangareddy,4,Yes,Active
+CR0140,Lakshmi Mudiraj alias 'Bullet Chandra',65,Male,XXXX XXXX 5829,8319615037,"H.No 67-55, Main Market road, Siddipet",Siddipet,2,No,In Custody
+CR0141,Pradeep Babu alias 'Katta Srinu',59,Male,XXXX XXXX 9552,9416884027,"H.No 57-96, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,9,Yes,Absconding
+CR0142,Harish Patel alias 'Bullet Chandra',39,Male,XXXX XXXX 9998,7040757061,"H.No 94-6, Main Market road, Nagarkurnool",Nagarkurnool,10,Yes,Rehabilitated
+CR0143,Sai Gupta,31,Male,XXXX XXXX 8552,9943265658,"H.No 70-83, Main Market road, Nirmal",Nirmal,9,Yes,Active
+CR0144,Rajesh Rao,52,Female,XXXX XXXX 3594,7425045659,"H.No 29-66, Main Market road, Jangaon",Jangaon,8,Yes,Absconding
+CR0145,Sudhakar Pillai,42,Male,XXXX XXXX 8883,7856469220,"H.No 67-66, Main Market road, Mulugu",Mulugu,11,Yes,Active
+CR0146,Shankar Prabhakar alias 'Wicket Rahman',19,Male,XXXX XXXX 8382,8004728940,"H.No 37-25, Main Market road, Karimnagar",Karimnagar,9,Yes,Rehabilitated
+CR0147,Vamshi Goud,55,Male,XXXX XXXX 9305,9417237347,"H.No 19-4, Main Market road, Jagtial",Jagtial,6,Yes,Rehabilitated
+CR0148,Jagan Reddem,42,Male,XXXX XXXX 6714,8650979453,"H.No 47-54, Main Market road, Hyderabad",Hyderabad,5,Yes,Active
+CR0149,Ravi Prabhakar,57,Male,XXXX XXXX 9313,7539417314,"H.No 25-43, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,8,Yes,In Custody
+CR0150,Pradeep Rao,61,Male,XXXX XXXX 4487,7103748185,"H.No 93-20, Main Market road, Nizamabad",Nizamabad,5,Yes,Absconding
+CR0151,Prasad Prabhakar,23,Male,XXXX XXXX 6138,8699370796,"H.No 32-17, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,3,Yes,In Custody
+CR0152,Prasad Kiran,40,Male,XXXX XXXX 7755,8832886237,"H.No 38-48, Main Market road, Mahabubabad",Mahabubabad,8,Yes,Active
+CR0153,Suresh Raju alias 'Blade Prasad',39,Male,XXXX XXXX 9209,7967857128,"H.No 3-66, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,6,Yes,Rehabilitated
+CR0154,Laxman Kumar,56,Male,XXXX XXXX 8155,7666598279,"H.No 34-27, Main Market road, Jagtial",Jagtial,6,Yes,Active
+CR0155,Swapna Naidu alias 'Wicket Rahman',29,Male,XXXX XXXX 5364,7711816383,"H.No 58-94, Main Market road, Hanamkonda",Hanamkonda,9,Yes,Active
+CR0156,Prasad Saini alias 'Bullet Chandra',36,Male,XXXX XXXX 3991,8527083241,"H.No 93-30, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,1,No,Absconding
+CR0157,Sai Goud,57,Male,XXXX XXXX 9077,9529159840,"H.No 97-59, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,2,No,Absconding
+CR0158,Preethi Sharma alias 'Wicket Rahman',38,Male,XXXX XXXX 1005,7868263601,"H.No 90-44, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,8,Yes,Rehabilitated
+CR0159,Sunil Mudiraj,62,Male,XXXX XXXX 9919,7116413938,"H.No 29-59, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,11,Yes,Rehabilitated
+CR0160,Pradeep Venkat alias 'Double Goud',21,Male,XXXX XXXX 7085,7450190294,"H.No 9-77, Main Market road, Vikarabad",Vikarabad,5,Yes,Active
+CR0161,Gopal Reddem alias 'Double Goud',39,Male,XXXX XXXX 6186,7560281020,"H.No 60-14, Main Market road, Adilabad",Adilabad,2,No,Active
+CR0162,Sudhakar Rao alias 'Katta Srinu',40,Male,XXXX XXXX 8593,8440642217,"H.No 49-68, Main Market road, Nalgonda",Nalgonda,1,No,Active
+CR0163,Satish Patel,62,Male,XXXX XXXX 4770,7526430943,"H.No 36-16, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,5,Yes,Rehabilitated
+CR0164,Sandeep Kiran,24,Female,XXXX XXXX 8371,8210565776,"H.No 30-1, Main Market road, Warangal",Warangal,4,Yes,In Custody
+CR0165,Suresh Bhat alias 'Katta Srinu',41,Male,XXXX XXXX 6984,9868079808,"H.No 34-79, Main Market road, Narayanpet",Narayanpet,9,Yes,Active
+CR0166,Kiran Chary alias 'Cable Raju',35,Male,XXXX XXXX 8709,7336256349,"H.No 52-87, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,11,Yes,Rehabilitated
+CR0167,Harish Kuruma,60,Male,XXXX XXXX 8009,7393507419,"H.No 71-76, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,11,Yes,In Custody
+CR0168,Kiran Babu alias 'Blade Prasad',46,Male,XXXX XXXX 2962,9087248449,"H.No 93-45, Main Market road, Mahabubabad",Mahabubabad,1,No,Rehabilitated
+CR0169,Vamshi Reddy,32,Male,XXXX XXXX 6687,8833415948,"H.No 37-100, Main Market road, Sangareddy",Sangareddy,3,Yes,Absconding
+CR0170,Sharada Kiran alias 'Cable Raju',60,Male,XXXX XXXX 9302,8345100836,"H.No 66-44, Main Market road, Rajanna Sircilla",Rajanna Sircilla,7,Yes,Active
+CR0171,Mahesh Kalyani alias 'Bullet Chandra',50,Male,XXXX XXXX 2211,9727486467,"H.No 69-66, Main Market road, Rangareddy",Rangareddy,10,Yes,Active
+CR0172,Rama Nair,37,Male,XXXX XXXX 4182,9206997857,"H.No 27-72, Main Market road, Kamareddy",Kamareddy,4,Yes,Rehabilitated
+CR0173,Narendra Khan,39,Female,XXXX XXXX 8036,7693507063,"H.No 56-100, Main Market road, Mahabubabad",Mahabubabad,11,Yes,In Custody
+CR0174,Sunil Babu alias 'Bullet Chandra',64,Male,XXXX XXXX 7972,9884885125,"H.No 92-33, Main Market road, Khammam",Khammam,5,Yes,Active
+CR0175,Chandra Kuruma,36,Male,XXXX XXXX 1684,7127884449,"H.No 30-10, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,6,Yes,Active
+CR0176,Sharada Karan,57,Male,XXXX XXXX 6398,9748425114,"H.No 46-12, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,12,Yes,In Custody
+CR0177,Vinay Kuruma alias 'Bullet Chandra',40,Male,XXXX XXXX 9315,8092446509,"H.No 48-86, Main Market road, Kamareddy",Kamareddy,6,Yes,Rehabilitated
+CR0178,Konda Kumar,64,Male,XXXX XXXX 9195,7801472585,"H.No 73-76, Main Market road, Nalgonda",Nalgonda,7,Yes,In Custody
+CR0179,Sudhakar Somisetty alias 'Wicket Rahman',54,Male,XXXX XXXX 2496,9833343032,"H.No 50-6, Main Market road, Suryapet",Suryapet,10,Yes,Rehabilitated
+CR0180,Pradeep Yadav alias 'Bullet Chandra',58,Male,XXXX XXXX 9804,8783821789,"H.No 89-11, Main Market road, Medak",Medak,7,Yes,Rehabilitated
+CR0181,Vinay Reddy,65,Male,XXXX XXXX 5135,8558539661,"H.No 73-69, Main Market road, Wanaparthy",Wanaparthy,1,No,Rehabilitated
+CR0182,Sandeep Verma,33,Male,XXXX XXXX 4483,7585424870,"H.No 4-8, Main Market road, Nizamabad",Nizamabad,10,Yes,Absconding
+CR0183,Sandeep Prabhakar alias 'Bullet Chandra',64,Male,XXXX XXXX 9035,8604511097,"H.No 54-46, Main Market road, Peddapalli",Peddapalli,12,Yes,Absconding
+CR0184,Vinay Dutt alias 'Wicket Rahman',57,Male,XXXX XXXX 3162,8779008553,"H.No 80-17, Main Market road, Narayanpet",Narayanpet,4,Yes,Active
+CR0185,Satish Joshi,40,Male,XXXX XXXX 4495,8997888567,"H.No 35-63, Main Market road, Hyderabad",Hyderabad,3,Yes,Active
+CR0186,Sandeep Chary,65,Female,XXXX XXXX 7675,7777035381,"H.No 47-2, Main Market road, Vikarabad",Vikarabad,12,Yes,In Custody
+CR0187,Satish Naidu alias 'Katta Srinu',42,Male,XXXX XXXX 3275,7314564429,"H.No 64-28, Main Market road, Hyderabad",Hyderabad,2,No,Absconding
+CR0188,Sekhar Saini,65,Male,XXXX XXXX 2891,8132891196,"H.No 23-13, Main Market road, Nizamabad",Nizamabad,4,Yes,Absconding
+CR0189,Sandeep Reddem alias 'Wicket Rahman',25,Male,XXXX XXXX 9270,8436422428,"H.No 61-96, Main Market road, Mahabubabad",Mahabubabad,9,Yes,Rehabilitated
+CR0190,Sandhya Saini,57,Female,XXXX XXXX 7063,7288331234,"H.No 21-12, Main Market road, Karimnagar",Karimnagar,6,Yes,Active
+CR0191,Bharathi Kuruma,60,Male,XXXX XXXX 7579,8213069169,"H.No 47-94, Main Market road, Nizamabad",Nizamabad,6,Yes,In Custody
+CR0192,Kalyan Reddy alias 'Wicket Rahman',28,Male,XXXX XXXX 6474,8897308688,"H.No 13-87, Main Market road, Nizamabad",Nizamabad,4,Yes,Active
+CR0193,Sharada Kuruma,49,Male,XXXX XXXX 5863,7414595276,"H.No 38-58, Main Market road, Jagtial",Jagtial,7,Yes,Rehabilitated
+CR0194,Rajesh Laxmi,41,Male,XXXX XXXX 9023,9453653470,"H.No 61-16, Main Market road, Sangareddy",Sangareddy,10,Yes,In Custody
+CR0195,Krishna Singh alias 'Silent Shiva',27,Male,XXXX XXXX 5781,7578467238,"H.No 36-33, Main Market road, Medak",Medak,7,Yes,In Custody
+CR0196,Jagan Babu alias 'Wicket Rahman',50,Male,XXXX XXXX 8345,8306541940,"H.No 70-92, Main Market road, Peddapalli",Peddapalli,9,Yes,In Custody
+CR0197,Suresh Kuruma,61,Male,XXXX XXXX 2928,8468404657,"H.No 63-13, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,5,Yes,Absconding
+CR0198,Venkatesh Pillai,30,Male,XXXX XXXX 9188,7229712714,"H.No 28-89, Main Market road, Jagtial",Jagtial,6,Yes,Rehabilitated
+CR0199,Sekhar Babu,65,Male,XXXX XXXX 6025,7338255730,"H.No 26-26, Main Market road, Vikarabad",Vikarabad,1,No,Rehabilitated
+CR0200,Jagan Yadav alias 'Katta Srinu',58,Male,XXXX XXXX 2602,9537433828,"H.No 93-14, Main Market road, Mahabubabad",Mahabubabad,10,Yes,Active
+CR0201,Suresh Kumar,55,Male,XXXX XXXX 7201,7479188071,"H.No 50-66, Main Market road, Mahabubnagar",Mahabubnagar,8,Yes,Rehabilitated
+CR0202,Kartik Joshi alias 'Cable Raju',60,Male,XXXX XXXX 5825,8218203825,"H.No 9-32, Main Market road, Mancherial",Mancherial,1,No,In Custody
+CR0203,Rajesh Kuruma,22,Male,XXXX XXXX 5815,8548576394,"H.No 54-24, Main Market road, Nizamabad",Nizamabad,9,Yes,Rehabilitated
+CR0204,Rajesh Mudiraj alias 'Katta Srinu',60,Male,XXXX XXXX 2408,7013916387,"H.No 14-76, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,12,Yes,Absconding
+CR0205,Prasad Reddy,32,Female,XXXX XXXX 1417,9302707637,"H.No 25-48, Main Market road, Mahabubabad",Mahabubabad,10,Yes,In Custody
+CR0206,Sudhakar Venkat alias 'Blade Prasad',23,Male,XXXX XXXX 5211,7053797177,"H.No 40-12, Main Market road, Jagtial",Jagtial,9,Yes,Active
+CR0207,Venkatesh Chary alias 'Silent Shiva',57,Male,XXXX XXXX 9989,7876523119,"H.No 18-37, Main Market road, Jangaon",Jangaon,2,No,Active
+CR0208,Sandeep Mudiraj alias 'Bullet Chandra',37,Male,XXXX XXXX 4806,8644503689,"H.No 8-95, Main Market road, Vikarabad",Vikarabad,11,Yes,In Custody
+CR0209,Suresh Rao alias 'Silent Shiva',46,Female,XXXX XXXX 9490,7958699379,"H.No 36-96, Main Market road, Nirmal",Nirmal,5,Yes,Rehabilitated
+CR0210,Bhaskar Goud alias 'Katta Srinu',34,Male,XXXX XXXX 2515,8822925720,"H.No 64-96, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,11,Yes,In Custody
+CR0211,Lakshmi Patel,58,Male,XXXX XXXX 6737,9214368176,"H.No 97-67, Main Market road, Sangareddy",Sangareddy,7,Yes,In Custody
+CR0212,Jafar Rao alias 'Silent Shiva',59,Male,XXXX XXXX 9069,7137931922,"H.No 8-40, Main Market road, Karimnagar",Karimnagar,4,Yes,Rehabilitated
+CR0213,Kiran Saini,48,Male,XXXX XXXX 6658,7363540845,"H.No 69-6, Main Market road, Karimnagar",Karimnagar,3,Yes,In Custody
+CR0214,Preethi Kiran,34,Male,XXXX XXXX 2355,7397780684,"H.No 87-92, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,10,Yes,Absconding
+CR0215,Mahesh Rao alias 'Silent Shiva',60,Male,XXXX XXXX 6507,9153734914,"H.No 69-64, Main Market road, Nagarkurnool",Nagarkurnool,1,No,In Custody
+CR0216,Sharada Kiran,41,Male,XXXX XXXX 1372,7899444834,"H.No 93-77, Main Market road, Kamareddy",Kamareddy,5,Yes,In Custody
+CR0217,Sharada Saini,59,Male,XXXX XXXX 8500,9672419374,"H.No 57-33, Main Market road, Vikarabad",Vikarabad,5,Yes,In Custody
+CR0218,Sudhakar Nair alias 'Double Goud',57,Male,XXXX XXXX 1528,8409699956,"H.No 71-24, Main Market road, Jangaon",Jangaon,9,Yes,Active
+CR0219,Gopal Khan,40,Male,XXXX XXXX 3037,9365737069,"H.No 86-17, Main Market road, Wanaparthy",Wanaparthy,9,Yes,In Custody
+CR0220,Mahesh Joshi alias 'Blade Prasad',48,Male,XXXX XXXX 7727,8036053421,"H.No 97-92, Main Market road, Vikarabad",Vikarabad,12,Yes,In Custody
+CR0221,Anitha Joshi alias 'Bullet Chandra',45,Male,XXXX XXXX 9109,7339952630,"H.No 75-85, Main Market road, Adilabad",Adilabad,8,Yes,Absconding
+CR0222,Satish Babu,58,Male,XXXX XXXX 9063,7436677732,"H.No 5-49, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,6,Yes,In Custody
+CR0223,Suresh Raju alias 'Silent Shiva',22,Male,XXXX XXXX 9465,7751133869,"H.No 97-59, Main Market road, Narayanpet",Narayanpet,3,Yes,In Custody
+CR0224,Raghav Babu,26,Male,XXXX XXXX 9972,9463152173,"H.No 38-65, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,7,Yes,Rehabilitated
+CR0225,Sharada Bhat alias 'Cable Raju',59,Male,XXXX XXXX 8139,9121369797,"H.No 68-49, Main Market road, Kamareddy",Kamareddy,3,Yes,Rehabilitated
+CR0226,Ravi Kiran alias 'Blade Prasad',64,Male,XXXX XXXX 3786,8563811534,"H.No 35-92, Main Market road, Rajanna Sircilla",Rajanna Sircilla,1,No,Rehabilitated
+CR0227,Jagan Gupta alias 'Wicket Rahman',46,Female,XXXX XXXX 4153,8432720829,"H.No 79-86, Main Market road, Mahabubnagar",Mahabubnagar,9,Yes,In Custody
+CR0228,Chandra Naidu alias 'Bullet Chandra',35,Male,XXXX XXXX 9807,8391583744,"H.No 71-27, Main Market road, Hanamkonda",Hanamkonda,9,Yes,In Custody
+CR0229,Sunil Reddy,51,Male,XXXX XXXX 2796,7712872519,"H.No 38-90, Main Market road, Mulugu",Mulugu,8,Yes,Rehabilitated
+CR0230,Bharathi Khan,54,Male,XXXX XXXX 3922,8272216114,"H.No 87-6, Main Market road, Suryapet",Suryapet,2,No,In Custody
+CR0231,Krishna Joshi alias 'Katta Srinu',60,Male,XXXX XXXX 7132,8259743587,"H.No 87-40, Main Market road, Nalgonda",Nalgonda,9,Yes,Absconding
+CR0232,Pradeep Choudhary,53,Male,XXXX XXXX 4742,8736094830,"H.No 50-44, Main Market road, Sangareddy",Sangareddy,1,No,In Custody
+CR0233,Sai Choudhary,31,Male,XXXX XXXX 6615,8815852835,"H.No 63-77, Main Market road, Nirmal",Nirmal,3,Yes,Absconding
+CR0234,Shankar Karan alias 'Bullet Chandra',58,Male,XXXX XXXX 9153,7741142071,"H.No 19-44, Main Market road, Khammam",Khammam,12,Yes,Rehabilitated
+CR0235,Ramesh Prabhakar alias 'Wicket Rahman',32,Male,XXXX XXXX 3677,9909544416,"H.No 83-87, Main Market road, Vikarabad",Vikarabad,9,Yes,Rehabilitated
+CR0236,Sandhya Kuruma alias 'Silent Shiva',24,Male,XXXX XXXX 8827,8475870621,"H.No 52-11, Main Market road, Mancherial",Mancherial,8,Yes,Absconding
+CR0237,Ramesh Babu alias 'Blade Prasad',64,Male,XXXX XXXX 5844,7741297817,"H.No 38-37, Main Market road, Khammam",Khammam,7,Yes,Active
+CR0238,Bhaskar Gupta,24,Male,XXXX XXXX 7989,9833050686,"H.No 80-70, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,3,Yes,Absconding
+CR0239,Raghav Mudiraj,58,Male,XXXX XXXX 7785,9902399294,"H.No 91-6, Main Market road, Siddipet",Siddipet,5,Yes,Absconding
+CR0240,Swapna Bhat alias 'Double Goud',64,Male,XXXX XXXX 5313,9535694022,"H.No 11-79, Main Market road, Mulugu",Mulugu,11,Yes,Rehabilitated
+CR0241,Srinivas Bhat alias 'Katta Srinu',30,Female,XXXX XXXX 9902,8278775955,"H.No 89-19, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,4,Yes,In Custody
+CR0242,Madhavi Kuruma alias 'Silent Shiva',49,Male,XXXX XXXX 9824,7663026178,"H.No 10-62, Main Market road, Mahabubnagar",Mahabubnagar,3,Yes,In Custody
+CR0243,Ramesh Reddem,32,Male,XXXX XXXX 5596,7511754877,"H.No 94-78, Main Market road, Warangal",Warangal,9,Yes,Absconding
+CR0244,Narendra Raju alias 'Double Goud',48,Male,XXXX XXXX 7139,8642222025,"H.No 34-59, Main Market road, Narayanpet",Narayanpet,8,Yes,Active
+CR0245,Kartik Goud,30,Male,XXXX XXXX 8022,7286794263,"H.No 17-76, Main Market road, Jangaon",Jangaon,8,Yes,Rehabilitated
+CR0246,Preethi Raju alias 'Bullet Chandra',49,Male,XXXX XXXX 2218,9048015885,"H.No 47-45, Main Market road, Kamareddy",Kamareddy,1,No,In Custody
+CR0247,Kondal Nair,21,Male,XXXX XXXX 8230,7816438387,"H.No 82-65, Main Market road, Suryapet",Suryapet,9,Yes,Active
+CR0248,Kiran Mudiraj,20,Male,XXXX XXXX 2290,9288329187,"H.No 32-47, Main Market road, Karimnagar",Karimnagar,11,Yes,Absconding
+CR0249,Lakshmi Kumar,62,Male,XXXX XXXX 3912,7925693911,"H.No 90-21, Main Market road, Hanamkonda",Hanamkonda,3,Yes,In Custody
+CR0250,Sudhakar Khan,62,Male,XXXX XXXX 2617,8344673320,"H.No 34-37, Main Market road, Hyderabad",Hyderabad,8,Yes,Absconding
+CR0251,Sai Raju,22,Male,XXXX XXXX 4195,8643915819,"H.No 26-62, Main Market road, Nirmal",Nirmal,12,Yes,In Custody
+CR0252,Naveen Venkat,63,Male,XXXX XXXX 5409,7166094379,"H.No 18-61, Main Market road, Nagarkurnool",Nagarkurnool,9,Yes,In Custody
+CR0253,Vijay Nair alias 'Double Goud',64,Male,XXXX XXXX 3555,8918240686,"H.No 68-2, Main Market road, Nirmal",Nirmal,2,No,Rehabilitated
+CR0254,Vamshi Laxmi,27,Male,XXXX XXXX 8812,8406064134,"H.No 70-15, Main Market road, Nagarkurnool",Nagarkurnool,10,Yes,Active
+CR0255,Sekhar Naidu,33,Male,XXXX XXXX 3218,9134635670,"H.No 54-17, Main Market road, Jangaon",Jangaon,11,Yes,In Custody
+CR0256,Konda Raju,50,Male,XXXX XXXX 9720,8572973153,"H.No 91-28, Main Market road, Warangal",Warangal,4,Yes,Active
+CR0257,Mahesh Sharma,58,Male,XXXX XXXX 9561,7463387666,"H.No 65-73, Main Market road, Nalgonda",Nalgonda,11,Yes,Absconding
+CR0258,Srinivas Chary,47,Male,XXXX XXXX 1089,7921742259,"H.No 14-14, Main Market road, Sangareddy",Sangareddy,8,Yes,Absconding
+CR0259,Vikram Naidu alias 'Blade Prasad',55,Male,XXXX XXXX 7387,9243653638,"H.No 81-69, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,1,No,In Custody
+CR0260,Jagan Yadav,29,Male,XXXX XXXX 3165,9262810123,"H.No 81-55, Main Market road, Khammam",Khammam,2,No,In Custody
+CR0261,Bhaskar Prabhakar alias 'Bullet Chandra',64,Male,XXXX XXXX 9695,8188976618,"H.No 86-29, Main Market road, Hanamkonda",Hanamkonda,12,Yes,Absconding
+CR0262,Madhavi Raju,63,Male,XXXX XXXX 3880,7763281884,"H.No 67-92, Main Market road, Mulugu",Mulugu,10,Yes,In Custody
+CR0263,Kiran Babu,24,Male,XXXX XXXX 2558,8854793255,"H.No 90-100, Main Market road, Warangal",Warangal,4,Yes,Active
+CR0264,Laxman Goud,62,Male,XXXX XXXX 2658,8789751723,"H.No 79-65, Main Market road, Warangal",Warangal,4,Yes,Active
+CR0265,Vinay Kumar,56,Male,XXXX XXXX 5432,9728443875,"H.No 56-64, Main Market road, Siddipet",Siddipet,8,Yes,Absconding
+CR0266,Kondal Choudhary,25,Male,XXXX XXXX 6435,7233248908,"H.No 61-17, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,6,Yes,In Custody
+CR0267,Kalyan Kumar,41,Male,XXXX XXXX 4094,8660518831,"H.No 48-22, Main Market road, Vikarabad",Vikarabad,7,Yes,Active
+CR0268,Shankar Saini alias 'Silent Shiva',38,Male,XXXX XXXX 6176,9403466662,"H.No 22-11, Main Market road, Karimnagar",Karimnagar,7,Yes,In Custody
+CR0269,Venkatesh Sharma alias 'Blade Prasad',45,Male,XXXX XXXX 6009,7666356330,"H.No 91-87, Main Market road, Adilabad",Adilabad,8,Yes,Rehabilitated
+CR0270,Gopal Raju,35,Male,XXXX XXXX 3040,9118674307,"H.No 78-86, Main Market road, Adilabad",Adilabad,12,Yes,In Custody
+CR0271,Mahesh Yadav,49,Male,XXXX XXXX 3111,8141588620,"H.No 79-57, Main Market road, Medak",Medak,1,No,In Custody
+CR0272,Sekhar Gupta,63,Male,XXXX XXXX 4651,7170773862,"H.No 49-100, Main Market road, Adilabad",Adilabad,11,Yes,Active
+CR0273,Kondal Raju,31,Male,XXXX XXXX 6414,7042200091,"H.No 20-46, Main Market road, Medak",Medak,3,Yes,In Custody
+CR0274,Venkatesh Rao alias 'Katta Srinu',22,Male,XXXX XXXX 6063,8225306818,"H.No 40-49, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,3,Yes,Rehabilitated
+CR0275,Swapna Verma,52,Male,XXXX XXXX 5666,8801295397,"H.No 89-12, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,5,Yes,In Custody
+CR0276,Shankar Raju alias 'Cable Raju',47,Male,XXXX XXXX 6017,8493042804,"H.No 3-34, Main Market road, Hyderabad",Hyderabad,1,No,Active
+CR0277,Satish Goud,61,Male,XXXX XXXX 7811,8696459521,"H.No 66-58, Main Market road, Kamareddy",Kamareddy,8,Yes,In Custody
+CR0278,Satish Mudiraj alias 'Bullet Chandra',42,Male,XXXX XXXX 2163,9586645960,"H.No 50-84, Main Market road, Warangal",Warangal,7,Yes,In Custody
+CR0279,Anitha Karan,32,Male,XXXX XXXX 9380,9622492978,"H.No 11-21, Main Market road, Mancherial",Mancherial,4,Yes,Rehabilitated
+CR0280,Mahesh Laxmi,43,Male,XXXX XXXX 5398,8777916104,"H.No 64-28, Main Market road, Warangal",Warangal,2,No,Rehabilitated
+CR0281,Narendra Gupta alias 'Wicket Rahman',24,Male,XXXX XXXX 7954,7443087427,"H.No 42-2, Main Market road, Rangareddy",Rangareddy,7,Yes,Absconding
+CR0282,Shankar Kalyani,42,Male,XXXX XXXX 8387,9438921007,"H.No 99-53, Main Market road, Mulugu",Mulugu,7,Yes,Absconding
+CR0283,Satish Bhat alias 'Katta Srinu',23,Male,XXXX XXXX 8366,9896251220,"H.No 38-34, Main Market road, Kamareddy",Kamareddy,7,Yes,Rehabilitated
+CR0284,Gopal Babu,44,Male,XXXX XXXX 8478,7541024238,"H.No 82-81, Main Market road, Rangareddy",Rangareddy,2,No,Active
+CR0285,Krishna Verma alias 'Wicket Rahman',45,Male,XXXX XXXX 1052,8179804332,"H.No 65-47, Main Market road, Wanaparthy",Wanaparthy,12,Yes,Absconding
+CR0286,Pradeep Laxmi,40,Male,XXXX XXXX 4823,9560189563,"H.No 70-31, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,10,Yes,Rehabilitated
+CR0287,Lakshmi Dutt,51,Female,XXXX XXXX 4362,8199172343,"H.No 89-20, Main Market road, Nizamabad",Nizamabad,1,No,Active
+CR0288,Lakshmi Dutt,63,Male,XXXX XXXX 5017,7903600915,"H.No 37-100, Main Market road, Jangaon",Jangaon,12,Yes,Active
+CR0289,Bharathi Naidu alias 'Cable Raju',59,Male,XXXX XXXX 3436,9636689293,"H.No 18-82, Main Market road, Jangaon",Jangaon,2,No,Active
+CR0290,Kondal Babu alias 'Wicket Rahman',46,Male,XXXX XXXX 1823,8171913222,"H.No 16-11, Main Market road, Mahabubnagar",Mahabubnagar,5,Yes,Rehabilitated
+CR0291,Jafar Singh alias 'Double Goud',49,Male,XXXX XXXX 2950,8865972999,"H.No 16-49, Main Market road, Warangal",Warangal,2,No,In Custody
+CR0292,Jagan Babu alias 'Wicket Rahman',33,Male,XXXX XXXX 7607,9303459959,"H.No 21-55, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,12,Yes,Rehabilitated
+CR0293,Narendra Bhat alias 'Bullet Chandra',58,Male,XXXX XXXX 7796,9446746426,"H.No 17-31, Main Market road, Rajanna Sircilla",Rajanna Sircilla,2,No,In Custody
+CR0294,Anitha Verma,29,Male,XXXX XXXX 3812,7307146456,"H.No 50-37, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,7,Yes,Absconding
+CR0295,Raghav Nair alias 'Silent Shiva',35,Male,XXXX XXXX 8791,9385129395,"H.No 6-8, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,12,Yes,Active
+CR0296,Swapna Babu,35,Male,XXXX XXXX 8137,9687513965,"H.No 69-52, Main Market road, Vikarabad",Vikarabad,3,Yes,Active
+CR0297,Kartik Yadav alias 'Blade Prasad',45,Male,XXXX XXXX 9413,7078051800,"H.No 28-82, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,5,Yes,Active
+CR0298,Jafar Naidu alias 'Katta Srinu',20,Female,XXXX XXXX 2641,7257082103,"H.No 26-93, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,2,No,In Custody
+CR0299,Kondal Somisetty,44,Male,XXXX XXXX 9466,9018600338,"H.No 97-26, Main Market road, Peddapalli",Peddapalli,2,No,In Custody
+CR0300,Arjun Verma alias 'Wicket Rahman',65,Male,XXXX XXXX 2949,9211051295,"H.No 81-52, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,6,Yes,Absconding
+CR0301,Sudhakar Kalyani,26,Male,XXXX XXXX 7410,8550608278,"H.No 13-11, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,8,Yes,Absconding
+CR0302,Lakshmi Kalyani,51,Female,XXXX XXXX 5786,8428683246,"H.No 12-86, Main Market road, Kamareddy",Kamareddy,7,Yes,Rehabilitated
+CR0303,Sunil Reddy,47,Male,XXXX XXXX 6857,9383224708,"H.No 34-65, Main Market road, Peddapalli",Peddapalli,4,Yes,Active
+CR0304,Sai Dutt alias 'Blade Prasad',51,Male,XXXX XXXX 3173,9610845484,"H.No 46-69, Main Market road, Nalgonda",Nalgonda,9,Yes,Active
+CR0305,Vamshi Pillai,26,Male,XXXX XXXX 8730,8479178255,"H.No 95-18, Main Market road, Wanaparthy",Wanaparthy,10,Yes,Absconding
+CR0306,Ramesh Verma alias 'Bullet Chandra',51,Male,XXXX XXXX 9562,7085635962,"H.No 66-63, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,3,Yes,In Custody
+CR0307,Vijay Nair alias 'Blade Prasad',61,Male,XXXX XXXX 8701,7410860330,"H.No 9-5, Main Market road, Kamareddy",Kamareddy,11,Yes,Rehabilitated
+CR0308,Madhavi Nair,28,Male,XXXX XXXX 5246,9174484589,"H.No 52-89, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,5,Yes,Absconding
+CR0309,Chandra Reddy alias 'Silent Shiva',41,Male,XXXX XXXX 4654,8555824041,"H.No 44-85, Main Market road, Hanamkonda",Hanamkonda,10,Yes,Rehabilitated
+CR0310,Anitha Choudhary alias 'Double Goud',34,Male,XXXX XXXX 5757,8265701778,"H.No 78-45, Main Market road, Mulugu",Mulugu,1,No,Absconding
+CR0311,Konda Venkat alias 'Bullet Chandra',61,Male,XXXX XXXX 5153,9257532525,"H.No 35-67, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,10,Yes,Rehabilitated
+CR0312,Laxman Choudhary alias 'Cable Raju',30,Male,XXXX XXXX 7772,7076838295,"H.No 98-70, Main Market road, Kamareddy",Kamareddy,7,Yes,In Custody
+CR0313,Vijay Laxmi,52,Male,XXXX XXXX 9393,9394803433,"H.No 1-94, Main Market road, Peddapalli",Peddapalli,8,Yes,Active
+CR0314,Sai Raju alias 'Wicket Rahman',27,Male,XXXX XXXX 5074,8750380973,"H.No 73-68, Main Market road, Rajanna Sircilla",Rajanna Sircilla,8,Yes,Absconding
+CR0315,Madhavi Pillai,23,Male,XXXX XXXX 6349,8003642060,"H.No 79-33, Main Market road, Mahabubabad",Mahabubabad,3,Yes,In Custody
+CR0316,Satish Sharma,37,Male,XXXX XXXX 8119,9779242472,"H.No 47-46, Main Market road, Warangal",Warangal,9,Yes,Rehabilitated
+CR0317,Vamshi Prabhakar alias 'Katta Srinu',36,Male,XXXX XXXX 4334,7405807370,"H.No 60-64, Main Market road, Wanaparthy",Wanaparthy,12,Yes,Absconding
+CR0318,Laxman Nair,29,Male,XXXX XXXX 5375,9257107330,"H.No 20-63, Main Market road, Hyderabad",Hyderabad,10,Yes,In Custody
+CR0319,Suresh Reddy,23,Male,XXXX XXXX 9961,9185184547,"H.No 58-19, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,12,Yes,Rehabilitated
+CR0320,Jagan Kumar,24,Male,XXXX XXXX 9701,9599567489,"H.No 57-61, Main Market road, Suryapet",Suryapet,8,Yes,Active
+CR0321,Swapna Raju,26,Male,XXXX XXXX 3029,8266891853,"H.No 97-95, Main Market road, Nizamabad",Nizamabad,7,Yes,Absconding
+CR0322,Bhaskar Choudhary alias 'Wicket Rahman',21,Female,XXXX XXXX 2757,9761138411,"H.No 61-29, Main Market road, Narayanpet",Narayanpet,6,Yes,Active
+CR0323,Rama Naidu,34,Female,XXXX XXXX 4294,9636985304,"H.No 94-58, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,10,Yes,Active
+CR0324,Swapna Naidu,55,Male,XXXX XXXX 3384,9397460420,"H.No 70-88, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,1,No,In Custody
+CR0325,Naveen Pillai alias 'Katta Srinu',49,Male,XXXX XXXX 8938,9241881183,"H.No 8-11, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,11,Yes,Rehabilitated
+CR0326,Rajesh Pillai alias 'Double Goud',46,Male,XXXX XXXX 9728,7514533691,"H.No 20-76, Main Market road, Jagtial",Jagtial,4,Yes,Active
+CR0327,Rajesh Singh alias 'Wicket Rahman',64,Male,XXXX XXXX 5937,8728413976,"H.No 11-24, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,8,Yes,Active
+CR0328,Bharathi Rao alias 'Silent Shiva',54,Male,XXXX XXXX 2622,8159158861,"H.No 70-70, Main Market road, Warangal",Warangal,4,Yes,Rehabilitated
+CR0329,Vikram Joshi,43,Male,XXXX XXXX 4358,7354570234,"H.No 87-70, Main Market road, Jagtial",Jagtial,7,Yes,Absconding
+CR0330,Laxman Reddy alias 'Katta Srinu',46,Male,XXXX XXXX 8252,9651319268,"H.No 9-9, Main Market road, Peddapalli",Peddapalli,11,Yes,Rehabilitated
+CR0331,Shankar Choudhary,36,Male,XXXX XXXX 5854,9654717021,"H.No 94-8, Main Market road, Hanamkonda",Hanamkonda,1,No,Rehabilitated
+CR0332,Prasad Saini alias 'Wicket Rahman',57,Male,XXXX XXXX 8175,9270913851,"H.No 58-6, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,1,No,Active
+CR0333,Anil Laxmi,20,Male,XXXX XXXX 7930,7047338737,"H.No 77-10, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,1,No,Absconding
+CR0334,Arjun Laxmi,58,Female,XXXX XXXX 7638,7144929664,"H.No 37-5, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,7,Yes,Absconding
+CR0335,Praveen Kiran alias 'Silent Shiva',51,Female,XXXX XXXX 9009,8408419869,"H.No 1-76, Main Market road, Kamareddy",Kamareddy,6,Yes,Active
+CR0336,Kalyan Goud,56,Male,XXXX XXXX 2169,7980327335,"H.No 91-26, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,7,Yes,Active
+CR0337,Krishna Raju,23,Male,XXXX XXXX 5885,8496765444,"H.No 65-88, Main Market road, Kamareddy",Kamareddy,4,Yes,Absconding
+CR0338,Srinivas Prabhakar alias 'Bullet Chandra',27,Male,XXXX XXXX 9884,8431834946,"H.No 56-57, Main Market road, Mancherial",Mancherial,12,Yes,Absconding
+CR0339,Venkatesh Khan,46,Male,XXXX XXXX 2319,7925063089,"H.No 47-15, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,5,Yes,In Custody
+CR0340,Satish Kalyani,56,Male,XXXX XXXX 2552,9403748621,"H.No 46-60, Main Market road, Warangal",Warangal,12,Yes,Rehabilitated
+CR0341,Madhavi Somisetty alias 'Bullet Chandra',28,Female,XXXX XXXX 7133,8003065405,"H.No 78-49, Main Market road, Jagtial",Jagtial,1,No,In Custody
+CR0342,Mahesh Verma,49,Male,XXXX XXXX 8881,9615632731,"H.No 65-13, Main Market road, Kamareddy",Kamareddy,7,Yes,In Custody
+CR0343,Sharada Reddy alias 'Silent Shiva',37,Male,XXXX XXXX 1152,7084449635,"H.No 99-17, Main Market road, Suryapet",Suryapet,1,No,Active
+CR0344,Sandeep Babu alias 'Blade Prasad',54,Male,XXXX XXXX 4932,7215052900,"H.No 79-17, Main Market road, Karimnagar",Karimnagar,6,Yes,Absconding
+CR0345,Sai Saini,50,Male,XXXX XXXX 7568,9345633911,"H.No 74-6, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,5,Yes,Absconding
+CR0346,Vikram Kuruma,57,Male,XXXX XXXX 3111,7358701928,"H.No 1-93, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,1,No,In Custody
+CR0347,Sharada Kumar,65,Male,XXXX XXXX 4159,7421747693,"H.No 40-21, Main Market road, Hyderabad",Hyderabad,4,Yes,Rehabilitated
+CR0348,Konda Rao,21,Male,XXXX XXXX 9330,8900262083,"H.No 18-65, Main Market road, Jangaon",Jangaon,10,Yes,Absconding
+CR0349,Shankar Kiran,63,Male,XXXX XXXX 4375,7622623471,"H.No 45-52, Main Market road, Mahabubabad",Mahabubabad,10,Yes,In Custody
+CR0350,Jagan Gupta,24,Male,XXXX XXXX 2339,7522180208,"H.No 1-74, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,8,Yes,Active
+CR0351,Shankar Patel alias 'Wicket Rahman',36,Male,XXXX XXXX 1823,8911103536,"H.No 77-11, Main Market road, Jangaon",Jangaon,11,Yes,Active
+CR0352,Mahesh Raju,20,Male,XXXX XXXX 1073,9447482612,"H.No 92-71, Main Market road, Medak",Medak,9,Yes,Absconding
+CR0353,Radhika Laxmi,65,Male,XXXX XXXX 1372,8521498648,"H.No 55-44, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,8,Yes,Active
+CR0354,Konda Prabhakar,57,Male,XXXX XXXX 9462,9010475911,"H.No 49-27, Main Market road, Vikarabad",Vikarabad,4,Yes,Active
+CR0355,Arjun Nair alias 'Double Goud',31,Male,XXXX XXXX 3789,8915300451,"H.No 34-14, Main Market road, Rangareddy",Rangareddy,11,Yes,Active
+CR0356,Krishna Saini,45,Male,XXXX XXXX 4700,9265449229,"H.No 10-36, Main Market road, Siddipet",Siddipet,11,Yes,Rehabilitated
+CR0357,Konda Chary,35,Male,XXXX XXXX 8163,8508061748,"H.No 69-55, Main Market road, Suryapet",Suryapet,12,Yes,Active
+CR0358,Laxman Gupta alias 'Bullet Chandra',29,Male,XXXX XXXX 4289,7185924565,"H.No 96-91, Main Market road, Sangareddy",Sangareddy,10,Yes,Absconding
+CR0359,Sekhar Prabhakar alias 'Bullet Chandra',51,Male,XXXX XXXX 9080,8089619570,"H.No 31-27, Main Market road, Rangareddy",Rangareddy,9,Yes,Rehabilitated
+CR0360,Naveen Chary alias 'Double Goud',37,Male,XXXX XXXX 7287,8448865789,"H.No 52-98, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,10,Yes,Absconding
+CR0361,Naveen Babu,24,Male,XXXX XXXX 8346,7294535013,"H.No 76-45, Main Market road, Nagarkurnool",Nagarkurnool,7,Yes,Active
+CR0362,Sandeep Gupta,23,Male,XXXX XXXX 6319,9725403414,"H.No 28-27, Main Market road, Peddapalli",Peddapalli,4,Yes,Absconding
+CR0363,Anil Karan,47,Male,XXXX XXXX 4418,8169195516,"H.No 94-44, Main Market road, Khammam",Khammam,1,No,Absconding
+CR0364,Anitha Reddy alias 'Katta Srinu',23,Male,XXXX XXXX 4735,7233173317,"H.No 62-3, Main Market road, Hanamkonda",Hanamkonda,8,Yes,Active
+CR0365,Bharathi Raju alias 'Bullet Chandra',63,Female,XXXX XXXX 6391,9418266774,"H.No 71-20, Main Market road, Narayanpet",Narayanpet,2,No,Active
+CR0366,Narendra Karan alias 'Silent Shiva',50,Male,XXXX XXXX 9549,9907993097,"H.No 73-70, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,8,Yes,In Custody
+CR0367,Vijay Somisetty alias 'Cable Raju',60,Male,XXXX XXXX 1035,8355876175,"H.No 72-37, Main Market road, Siddipet",Siddipet,3,Yes,Rehabilitated
+CR0368,Raghav Bhat,42,Male,XXXX XXXX 7324,7915975401,"H.No 27-44, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,2,No,Active
+CR0369,Jagan Chary,24,Male,XXXX XXXX 7405,9787789287,"H.No 70-44, Main Market road, Wanaparthy",Wanaparthy,11,Yes,Rehabilitated
+CR0370,Narendra Prabhakar alias 'Blade Prasad',40,Male,XXXX XXXX 9856,7975454285,"H.No 61-16, Main Market road, Warangal",Warangal,8,Yes,Rehabilitated
+CR0371,Sandhya Chary alias 'Double Goud',19,Male,XXXX XXXX 3351,7222895167,"H.No 3-99, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,12,Yes,Rehabilitated
+CR0372,Srinivas Singh alias 'Silent Shiva',37,Male,XXXX XXXX 8577,7222781651,"H.No 72-16, Main Market road, Nirmal",Nirmal,2,No,In Custody
+CR0373,Madhavi Joshi alias 'Katta Srinu',22,Male,XXXX XXXX 8883,9639286981,"H.No 29-98, Main Market road, Nizamabad",Nizamabad,6,Yes,Absconding
+CR0374,Chandra Goud alias 'Double Goud',27,Female,XXXX XXXX 2639,7501693951,"H.No 12-23, Main Market road, Mancherial",Mancherial,6,Yes,In Custody
+CR0375,Kalyan Kuruma alias 'Cable Raju',46,Male,XXXX XXXX 5907,7260881676,"H.No 48-95, Main Market road, Warangal",Warangal,2,No,Active
+CR0376,Vamshi Mudiraj alias 'Double Goud',37,Male,XXXX XXXX 5416,8527912399,"H.No 56-5, Main Market road, Warangal",Warangal,2,No,In Custody
+CR0377,Ramesh Khan,42,Female,XXXX XXXX 9776,8865402032,"H.No 24-100, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,7,Yes,Absconding
+CR0378,Naveen Naidu,49,Male,XXXX XXXX 3112,9823886105,"H.No 53-23, Main Market road, Jangaon",Jangaon,9,Yes,Absconding
+CR0379,Raghav Patel,57,Male,XXXX XXXX 1302,9299978127,"H.No 35-28, Main Market road, Hyderabad",Hyderabad,10,Yes,Absconding
+CR0380,Krishna Reddem alias 'Blade Prasad',63,Male,XXXX XXXX 6612,7457914833,"H.No 72-31, Main Market road, Jayashankar Bhupalpally",Jayashankar Bhupalpally,9,Yes,Active
+CR0381,Bharathi Saini,52,Male,XXXX XXXX 1063,7148779476,"H.No 1-17, Main Market road, Mulugu",Mulugu,8,Yes,Absconding
+CR0382,Prasad Laxmi,46,Male,XXXX XXXX 2335,8894726891,"H.No 81-14, Main Market road, Vikarabad",Vikarabad,4,Yes,Active
+CR0383,Vamshi Kumar alias 'Wicket Rahman',32,Male,XXXX XXXX 7014,7534921138,"H.No 73-52, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,6,Yes,In Custody
+CR0384,Krishna Joshi alias 'Double Goud',57,Male,XXXX XXXX 9282,9375048158,"H.No 42-42, Main Market road, Mulugu",Mulugu,7,Yes,Absconding
+CR0385,Arjun Reddy alias 'Cable Raju',35,Male,XXXX XXXX 6171,9693542155,"H.No 93-30, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,2,No,Rehabilitated
+CR0386,Venkatesh Naidu,25,Male,XXXX XXXX 5933,8326388002,"H.No 44-5, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,10,Yes,Active
+CR0387,Pradeep Babu,33,Male,XXXX XXXX 3180,7149736337,"H.No 59-84, Main Market road, Karimnagar",Karimnagar,1,No,Active
+CR0388,Bhaskar Reddy,35,Male,XXXX XXXX 2991,7710524492,"H.No 32-97, Main Market road, Vikarabad",Vikarabad,2,No,Active
+CR0389,Bhaskar Singh alias 'Cable Raju',39,Male,XXXX XXXX 4330,7922650659,"H.No 31-76, Main Market road, Karimnagar",Karimnagar,1,No,Absconding
+CR0390,Vinay Khan,22,Male,XXXX XXXX 8521,7323839159,"H.No 73-18, Main Market road, Suryapet",Suryapet,6,Yes,Absconding
+CR0391,Sharada Yadav alias 'Double Goud',44,Male,XXXX XXXX 1148,8901943463,"H.No 57-47, Main Market road, Jagtial",Jagtial,3,Yes,Rehabilitated
+CR0392,Sudhakar Mudiraj,53,Male,XXXX XXXX 8477,8695644876,"H.No 82-90, Main Market road, Karimnagar",Karimnagar,6,Yes,Rehabilitated
+CR0393,Mohan Pillai,54,Male,XXXX XXXX 7986,7003549872,"H.No 23-78, Main Market road, Jagtial",Jagtial,6,Yes,In Custody
+CR0394,Rajesh Sharma alias 'Bullet Chandra',24,Male,XXXX XXXX 3218,8446703518,"H.No 47-95, Main Market road, Sangareddy",Sangareddy,4,Yes,Absconding
+CR0395,Chandra Sharma,49,Female,XXXX XXXX 9994,9573488835,"H.No 79-91, Main Market road, Hyderabad",Hyderabad,8,Yes,Active
+CR0396,Konda Chary alias 'Silent Shiva',19,Female,XXXX XXXX 4599,9567293393,"H.No 10-60, Main Market road, Suryapet",Suryapet,5,Yes,Active
+CR0397,Sandhya Reddem alias 'Silent Shiva',38,Male,XXXX XXXX 1367,9977180846,"H.No 83-59, Main Market road, Vikarabad",Vikarabad,10,Yes,In Custody
+CR0398,Jafar Kuruma,65,Male,XXXX XXXX 8913,8726353834,"H.No 2-60, Main Market road, Hanamkonda",Hanamkonda,12,Yes,In Custody
+CR0399,Madhavi Babu alias 'Katta Srinu',65,Male,XXXX XXXX 1885,7038924902,"H.No 14-31, Main Market road, Kamareddy",Kamareddy,10,Yes,Rehabilitated
+CR0400,Chandra Khan alias 'Bullet Chandra',19,Male,XXXX XXXX 9498,8711728006,"H.No 71-44, Main Market road, Peddapalli",Peddapalli,8,Yes,Rehabilitated
+CR0401,Krishna Rao,60,Male,XXXX XXXX 8083,9626782146,"H.No 89-6, Main Market road, Mulugu",Mulugu,8,Yes,Absconding
+CR0402,Sudhakar Babu alias 'Wicket Rahman',33,Male,XXXX XXXX 6627,7743470106,"H.No 55-56, Main Market road, Suryapet",Suryapet,3,Yes,Active
+CR0403,Vinay Sharma,34,Male,XXXX XXXX 5577,7545296246,"H.No 9-28, Main Market road, Nagarkurnool",Nagarkurnool,5,Yes,Active
+CR0404,Sandeep Prabhakar alias 'Double Goud',59,Male,XXXX XXXX 8210,8734924917,"H.No 61-29, Main Market road, Medak",Medak,6,Yes,In Custody
+CR0405,Laxman Laxmi alias 'Katta Srinu',31,Female,XXXX XXXX 2825,8465166427,"H.No 99-37, Main Market road, Rangareddy",Rangareddy,2,No,Active
+CR0406,Kondal Choudhary alias 'Wicket Rahman',30,Female,XXXX XXXX 7952,7712941050,"H.No 57-71, Main Market road, Warangal",Warangal,12,Yes,In Custody
+CR0407,Mohan Rao,26,Male,XXXX XXXX 2222,9654422838,"H.No 79-59, Main Market road, Suryapet",Suryapet,1,No,Rehabilitated
+CR0408,Mohan Reddy,40,Male,XXXX XXXX 3395,7969994179,"H.No 20-1, Main Market road, Bhadradri Kothagudem",Bhadradri Kothagudem,4,Yes,In Custody
+CR0409,Mahesh Patel,58,Male,XXXX XXXX 1224,9138331109,"H.No 98-37, Main Market road, Khammam",Khammam,5,Yes,In Custody
+CR0410,Ramesh Singh alias 'Cable Raju',61,Male,XXXX XXXX 2642,7624322787,"H.No 73-55, Main Market road, Nirmal",Nirmal,12,Yes,Active
+CR0411,Kiran Reddem alias 'Wicket Rahman',54,Male,XXXX XXXX 4271,7472514647,"H.No 60-45, Main Market road, Suryapet",Suryapet,4,Yes,Active
+CR0412,Sandhya Singh,28,Male,XXXX XXXX 3394,7399679589,"H.No 44-1, Main Market road, Jangaon",Jangaon,12,Yes,Absconding
+CR0413,Sharada Kuruma alias 'Double Goud',57,Male,XXXX XXXX 6113,9218140020,"H.No 91-65, Main Market road, Warangal",Warangal,1,No,Rehabilitated
+CR0414,Kiran Kalyani alias 'Katta Srinu',61,Male,XXXX XXXX 8305,9595729285,"H.No 69-74, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,7,Yes,Active
+CR0415,Swapna Joshi alias 'Wicket Rahman',61,Male,XXXX XXXX 6740,9026144048,"H.No 66-68, Main Market road, Peddapalli",Peddapalli,10,Yes,Absconding
+CR0416,Konda Mudiraj,62,Male,XXXX XXXX 3702,7859543208,"H.No 41-82, Main Market road, Suryapet",Suryapet,12,Yes,Absconding
+CR0417,Radhika Reddy,27,Male,XXXX XXXX 8362,9961510472,"H.No 97-85, Main Market road, Hanamkonda",Hanamkonda,5,Yes,In Custody
+CR0418,Swapna Mudiraj alias 'Cable Raju',25,Male,XXXX XXXX 7768,7147994221,"H.No 49-45, Main Market road, Hanamkonda",Hanamkonda,3,Yes,In Custody
+CR0419,Radhika Naidu alias 'Katta Srinu',30,Male,XXXX XXXX 5325,8936035161,"H.No 6-20, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,2,No,Rehabilitated
+CR0420,Ramesh Prabhakar alias 'Katta Srinu',25,Male,XXXX XXXX 8083,9643458949,"H.No 70-100, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,8,Yes,In Custody
+CR0421,Radhika Naidu,46,Male,XXXX XXXX 4245,7041240794,"H.No 44-97, Main Market road, Vikarabad",Vikarabad,10,Yes,Active
+CR0422,Kondal Kiran alias 'Blade Prasad',22,Male,XXXX XXXX 6023,9870995123,"H.No 23-61, Main Market road, Narayanpet",Narayanpet,4,Yes,Active
+CR0423,Vinay Raju,25,Male,XXXX XXXX 1579,9567648562,"H.No 61-11, Main Market road, Nagarkurnool",Nagarkurnool,8,Yes,Absconding
+CR0424,Suresh Saini,46,Male,XXXX XXXX 5706,9294392508,"H.No 32-62, Main Market road, Nagarkurnool",Nagarkurnool,4,Yes,Active
+CR0425,Sudhakar Karan,55,Male,XXXX XXXX 6104,7244025918,"H.No 50-65, Main Market road, Jagtial",Jagtial,9,Yes,In Custody
+CR0426,Rajesh Joshi alias 'Wicket Rahman',24,Male,XXXX XXXX 8877,7464668545,"H.No 56-90, Main Market road, Mahabubnagar",Mahabubnagar,4,Yes,Rehabilitated
+CR0427,Anil Somisetty alias 'Double Goud',47,Male,XXXX XXXX 3772,9722259492,"H.No 4-43, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,12,Yes,Active
+CR0428,Vamshi Babu,35,Male,XXXX XXXX 9058,9730547881,"H.No 43-39, Main Market road, Jagtial",Jagtial,2,No,In Custody
+CR0429,Arjun Prabhakar,38,Male,XXXX XXXX 8373,7277582014,"H.No 73-53, Main Market road, Jangaon",Jangaon,1,No,Active
+CR0430,Praveen Babu,24,Male,XXXX XXXX 7205,8558519210,"H.No 93-95, Main Market road, Mancherial",Mancherial,5,Yes,In Custody
+CR0431,Narendra Reddy,59,Male,XXXX XXXX 3659,8195836848,"H.No 72-59, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,3,Yes,Absconding
+CR0432,Chandra Karan alias 'Double Goud',45,Female,XXXX XXXX 4941,8171561723,"H.No 19-27, Main Market road, Rangareddy",Rangareddy,6,Yes,In Custody
+CR0433,Preethi Pillai,41,Male,XXXX XXXX 4883,7127537674,"H.No 45-97, Main Market road, Hanamkonda",Hanamkonda,3,Yes,Absconding
+CR0434,Bharathi Kiran,36,Male,XXXX XXXX 1206,8538776324,"H.No 82-30, Main Market road, Rangareddy",Rangareddy,8,Yes,Rehabilitated
+CR0435,Venkatesh Dutt,53,Male,XXXX XXXX 5940,9098757949,"H.No 35-44, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,11,Yes,Absconding
+CR0436,Kiran Nair,46,Male,XXXX XXXX 7825,8000766721,"H.No 13-4, Main Market road, Peddapalli",Peddapalli,12,Yes,In Custody
+CR0437,Bharathi Kalyani,47,Male,XXXX XXXX 8807,9728786097,"H.No 75-73, Main Market road, Jangaon",Jangaon,6,Yes,Active
+CR0438,Krishna Babu alias 'Bullet Chandra',53,Female,XXXX XXXX 7975,7083889131,"H.No 3-62, Main Market road, Nalgonda",Nalgonda,1,No,In Custody
+CR0439,Krishna Kalyani,54,Male,XXXX XXXX 5271,7406028086,"H.No 94-77, Main Market road, Warangal",Warangal,6,Yes,In Custody
+CR0440,Pradeep Sharma alias 'Double Goud',41,Male,XXXX XXXX 3570,9331490727,"H.No 66-31, Main Market road, Nizamabad",Nizamabad,3,Yes,In Custody
+CR0441,Suresh Yadav,63,Male,XXXX XXXX 8845,9421022894,"H.No 6-75, Main Market road, Jogulamba Gadwal",Jogulamba Gadwal,1,No,In Custody
+CR0442,Kiran Sharma,58,Male,XXXX XXXX 9021,8565606798,"H.No 97-30, Main Market road, Mulugu",Mulugu,5,Yes,Active
+CR0443,Bharathi Khan,43,Male,XXXX XXXX 7013,9450618765,"H.No 62-95, Main Market road, Warangal",Warangal,1,No,In Custody
+CR0444,Sandhya Goud,55,Male,XXXX XXXX 2170,7914683872,"H.No 97-90, Main Market road, Mahabubabad",Mahabubabad,12,Yes,Absconding
+CR0445,Sekhar Patel alias 'Katta Srinu',59,Male,XXXX XXXX 3349,8527540246,"H.No 75-76, Main Market road, Mahabubabad",Mahabubabad,8,Yes,Absconding
+CR0446,Sekhar Prabhakar alias 'Blade Prasad',65,Male,XXXX XXXX 3192,8411461561,"H.No 87-74, Main Market road, Sangareddy",Sangareddy,3,Yes,Absconding
+CR0447,Naveen Singh,19,Male,XXXX XXXX 4728,9981390586,"H.No 44-85, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,5,Yes,Active
+CR0448,Bhaskar Kumar,55,Male,XXXX XXXX 5567,9833591190,"H.No 67-87, Main Market road, Adilabad",Adilabad,8,Yes,Active
+CR0449,Venkatesh Rao,30,Male,XXXX XXXX 3315,7908005193,"H.No 95-86, Main Market road, Narayanpet",Narayanpet,10,Yes,Rehabilitated
+CR0450,Raghav Babu alias 'Cable Raju',29,Male,XXXX XXXX 3023,9484084349,"H.No 67-75, Main Market road, Nizamabad",Nizamabad,2,No,Rehabilitated
+CR0451,Pradeep Kalyani alias 'Wicket Rahman',59,Male,XXXX XXXX 8662,9720071236,"H.No 25-81, Main Market road, Jagtial",Jagtial,10,Yes,Absconding
+CR0452,Srinivas Prabhakar alias 'Cable Raju',65,Male,XXXX XXXX 1130,8076470633,"H.No 30-85, Main Market road, Mahabubnagar",Mahabubnagar,9,Yes,Absconding
+CR0453,Kartik Saini alias 'Double Goud',59,Male,XXXX XXXX 4114,8649431693,"H.No 44-6, Main Market road, Mahabubabad",Mahabubabad,11,Yes,Absconding
+CR0454,Vinay Reddy,28,Male,XXXX XXXX 5545,8605757346,"H.No 52-22, Main Market road, Warangal",Warangal,2,No,Rehabilitated
+CR0455,Lakshmi Yadav alias 'Blade Prasad',30,Male,XXXX XXXX 6821,7414079273,"H.No 89-35, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,9,Yes,In Custody
+CR0456,Kartik Verma,38,Female,XXXX XXXX 4655,8443572270,"H.No 80-22, Main Market road, Mahabubabad",Mahabubabad,3,Yes,Absconding
+CR0457,Rama Pillai alias 'Wicket Rahman',23,Male,XXXX XXXX 8021,7886053190,"H.No 15-45, Main Market road, Hanamkonda",Hanamkonda,8,Yes,In Custody
+CR0458,Rama Khan alias 'Bullet Chandra',47,Male,XXXX XXXX 3169,9560697987,"H.No 38-38, Main Market road, Khammam",Khammam,3,Yes,In Custody
+CR0459,Vamshi Pillai alias 'Blade Prasad',23,Male,XXXX XXXX 4915,7311478492,"H.No 69-96, Main Market road, Adilabad",Adilabad,11,Yes,Rehabilitated
+CR0460,Prasad Khan alias 'Cable Raju',46,Male,XXXX XXXX 2022,8519703438,"H.No 62-84, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,8,Yes,Active
+CR0461,Praveen Sharma,43,Female,XXXX XXXX 5561,7672810224,"H.No 40-89, Main Market road, Mahabubabad",Mahabubabad,1,No,Rehabilitated
+CR0462,Raghav Venkat alias 'Blade Prasad',54,Male,XXXX XXXX 1746,7276220493,"H.No 63-15, Main Market road, Nalgonda",Nalgonda,8,Yes,Rehabilitated
+CR0463,Mohan Singh alias 'Wicket Rahman',48,Female,XXXX XXXX 1797,7365770584,"H.No 60-78, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,6,Yes,Rehabilitated
+CR0464,Shankar Singh,43,Male,XXXX XXXX 1202,8874960756,"H.No 50-93, Main Market road, Nagarkurnool",Nagarkurnool,11,Yes,Active
+CR0465,Sai Nair alias 'Katta Srinu',22,Male,XXXX XXXX 7237,9645657035,"H.No 100-92, Main Market road, Mahabubnagar",Mahabubnagar,4,Yes,Absconding
+CR0466,Kartik Khan,41,Male,XXXX XXXX 6405,8055780057,"H.No 5-12, Main Market road, Medak",Medak,2,No,Absconding
+CR0467,Praveen Raju alias 'Bullet Chandra',24,Female,XXXX XXXX 5063,8302886590,"H.No 92-97, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,2,No,Absconding
+CR0468,Lakshmi Singh alias 'Cable Raju',65,Male,XXXX XXXX 3545,9929477340,"H.No 37-22, Main Market road, Mahabubabad",Mahabubabad,1,No,In Custody
+CR0469,Sai Kiran,32,Male,XXXX XXXX 6295,8101989622,"H.No 3-7, Main Market road, Nagarkurnool",Nagarkurnool,3,Yes,In Custody
+CR0470,Konda Babu,24,Male,XXXX XXXX 3530,7822197587,"H.No 2-86, Main Market road, Nizamabad",Nizamabad,1,No,Absconding
+CR0471,Swapna Goud,52,Female,XXXX XXXX 4641,9154811560,"H.No 78-87, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,4,Yes,Rehabilitated
+CR0472,Vikram Babu,43,Male,XXXX XXXX 3101,7449291872,"H.No 40-79, Main Market road, Hanamkonda",Hanamkonda,6,Yes,Absconding
+CR0473,Narendra Babu alias 'Wicket Rahman',51,Male,XXXX XXXX 3258,8065186581,"H.No 95-29, Main Market road, Kamareddy",Kamareddy,11,Yes,In Custody
+CR0474,Ramesh Kuruma alias 'Wicket Rahman',46,Male,XXXX XXXX 1575,9037242176,"H.No 23-71, Main Market road, Medak",Medak,11,Yes,Active
+CR0475,Suresh Babu alias 'Silent Shiva',27,Male,XXXX XXXX 9044,7125891815,"H.No 60-67, Main Market road, Nizamabad",Nizamabad,1,No,Active
+CR0476,Kondal Saini,60,Male,XXXX XXXX 8550,8365224299,"H.No 55-61, Main Market road, Warangal",Warangal,3,Yes,In Custody
+CR0477,Suresh Dutt alias 'Katta Srinu',35,Male,XXXX XXXX 6489,8822967515,"H.No 60-78, Main Market road, Mancherial",Mancherial,8,Yes,Active
+CR0478,Naveen Bhat alias 'Silent Shiva',39,Female,XXXX XXXX 4280,9640892283,"H.No 7-78, Main Market road, Siddipet",Siddipet,9,Yes,Active
+CR0479,Kartik Babu alias 'Blade Prasad',39,Male,XXXX XXXX 7114,8372214621,"H.No 79-74, Main Market road, Karimnagar",Karimnagar,2,No,Rehabilitated
+CR0480,Bharathi Goud alias 'Silent Shiva',57,Male,XXXX XXXX 3376,8915631969,"H.No 63-100, Main Market road, Suryapet",Suryapet,7,Yes,In Custody
+CR0481,Mohan Venkat alias 'Double Goud',54,Male,XXXX XXXX 3148,8613344744,"H.No 59-17, Main Market road, Vikarabad",Vikarabad,11,Yes,Absconding
+CR0482,Sudhakar Saini,50,Male,XXXX XXXX 4152,8561866445,"H.No 71-34, Main Market road, Nizamabad",Nizamabad,9,Yes,In Custody
+CR0483,Raghav Babu,45,Male,XXXX XXXX 9191,8576036474,"H.No 34-22, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,11,Yes,Absconding
+CR0484,Venkatesh Goud,58,Female,XXXX XXXX 2106,7039498404,"H.No 8-51, Main Market road, Rangareddy",Rangareddy,9,Yes,Absconding
+CR0485,Gopal Singh,39,Male,XXXX XXXX 4071,8937613669,"H.No 52-64, Main Market road, Sangareddy",Sangareddy,3,Yes,Active
+CR0486,Anil Reddem alias 'Wicket Rahman',50,Male,XXXX XXXX 6595,7117090736,"H.No 80-30, Main Market road, Medchal-Malkajgiri",Medchal-Malkajgiri,1,No,Absconding
+CR0487,Venkatesh Reddy,38,Male,XXXX XXXX 7657,9302471654,"H.No 93-26, Main Market road, Sangareddy",Sangareddy,5,Yes,Rehabilitated
+CR0488,Kiran Mudiraj,55,Male,XXXX XXXX 7419,9120719483,"H.No 32-80, Main Market road, Mahabubnagar",Mahabubnagar,8,Yes,Absconding
+CR0489,Radhika Babu alias 'Cable Raju',53,Male,XXXX XXXX 6884,9358138059,"H.No 3-70, Main Market road, Wanaparthy",Wanaparthy,9,Yes,Rehabilitated
+CR0490,Raghav Reddy,41,Male,XXXX XXXX 9668,7317712901,"H.No 23-25, Main Market road, Jangaon",Jangaon,1,No,In Custody
+CR0491,Swapna Mudiraj,59,Male,XXXX XXXX 3140,9200991456,"H.No 14-4, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,6,Yes,Active
+CR0492,Satish Bhat,48,Male,XXXX XXXX 3967,8499330011,"H.No 44-92, Main Market road, Medak",Medak,6,Yes,Absconding
+CR0493,Gopal Kuruma,50,Male,XXXX XXXX 2525,8407340769,"H.No 65-31, Main Market road, Khammam",Khammam,10,Yes,Absconding
+CR0494,Madhavi Kalyani,51,Male,XXXX XXXX 9773,8746052806,"H.No 37-86, Main Market road, Kumuram Bheem Asifabad",Kumuram Bheem Asifabad,6,Yes,Absconding
+CR0495,Madhavi Mudiraj,38,Male,XXXX XXXX 7510,9994409165,"H.No 54-71, Main Market road, Mahabubabad",Mahabubabad,8,Yes,In Custody
+CR0496,Preethi Patel,24,Male,XXXX XXXX 7230,9680996304,"H.No 50-49, Main Market road, Yadadri Bhuvanagiri",Yadadri Bhuvanagiri,7,Yes,In Custody
+CR0497,Sekhar Goud,49,Male,XXXX XXXX 1270,9201774978,"H.No 93-54, Main Market road, Nalgonda",Nalgonda,6,Yes,Rehabilitated
+CR0498,Prasad Dutt,59,Male,XXXX XXXX 4754,9805944093,"H.No 80-35, Main Market road, Hyderabad",Hyderabad,10,Yes,Rehabilitated
+CR0499,Madhavi Bhat alias 'Silent Shiva',58,Female,XXXX XXXX 1100,8817849473,"H.No 2-46, Main Market road, Rajanna Sircilla",Rajanna Sircilla,11,Yes,Active
+CR0500,Vamshi Singh,64,Male,XXXX XXXX 8216,9225265157,"H.No 9-86, Main Market road, Rangareddy",Rangareddy,7,Yes,In Custody

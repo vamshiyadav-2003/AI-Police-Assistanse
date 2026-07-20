@@ -1,0 +1,501 @@
+vehicle_number,owner_name,vehicle_type,registration_date,district,previous_complaints,status
+TS20RV5073,Narendra Babu,Auto,2024-07-24,Nirmal,0,Active
+TS24SB3962,Kalyan Kuruma,Car,2024-08-24,Adilabad,4,Scrapped
+TS17IR5980,Sandeep Nair,Truck,2021-01-15,Khammam,2,Active
+TS31SU5902,Konda Yadav,Bike,2021-08-31,Mulugu,3,Scrapped
+TS25EK6375,Prasad Joshi,Truck,2021-12-14,Jangaon,4,Active
+TS25NC8668,Srinivas Joshi,Car,2024-06-16,Jangaon,0,Stolen
+TS25MP1663,Vijay Pillai,Auto,2024-05-17,Nirmal,2,Active
+TS34CE8754,Ravi Venkat,Truck,2023-10-05,Adilabad,0,Scrapped
+TS14ND4531,Ravi Laxmi,Scooter,2024-07-06,Yadadri Bhuvanagiri,3,Scrapped
+TS35AM1153,Anil Venkat,Car,2024-12-20,Vikarabad,4,Active
+TS11KN8961,Praveen Somisetty,Scooter,2020-04-16,Jagtial,0,Scrapped
+TS07NS7265,Mohan Dutt,Truck,2023-02-21,Nagarkurnool,3,Suspicious
+TS16UY3741,Sharada Kumar,Scooter,2020-06-14,Rajanna Sircilla,2,Suspicious
+TS18NE1389,Bhaskar Khan,Scooter,2020-06-08,Mulugu,0,Scrapped
+TS27KZ3660,Anitha Sharma,Auto,2024-11-25,Nalgonda,2,Suspicious
+TS36WC4695,Jagan Kuruma,Bike,2025-03-27,Narayanpet,2,Scrapped
+TS32YO7768,Rama Mudiraj,Car,2022-02-27,Warangal,2,Scrapped
+TS08DT7198,Kalyan Babu,Scooter,2021-08-16,Medchal-Malkajgiri,3,Stolen
+TS26GB2317,Shankar Kumar,Scooter,2022-12-31,Jangaon,2,Active
+TS36DA2948,Suresh Joshi,Auto,2023-04-12,Medak,0,Suspicious
+TS21RH2726,Shankar Gupta,Bike,2025-04-18,Siddipet,1,Active
+TS34CJ8069,Sharada Goud,Scooter,2022-11-11,Yadadri Bhuvanagiri,2,Scrapped
+TS18GM2155,Radhika Pillai,Auto,2022-01-10,Bhadradri Kothagudem,1,Stolen
+TS24ZE2954,Swapna Dutt,Bike,2020-05-02,Medchal-Malkajgiri,0,Suspicious
+TS22PU5601,Sharada Khan,Auto,2023-01-15,Hyderabad,4,Active
+TS28CT2648,Radhika Chary,Truck,2022-07-09,Yadadri Bhuvanagiri,2,Stolen
+TS17AJ7634,Naveen Rao,Scooter,2025-05-02,Hyderabad,2,Stolen
+TS19PF6455,Gopal Kuruma,Auto,2020-07-04,Narayanpet,0,Stolen
+TS22RD5873,Raghav Khan,Truck,2023-07-04,Yadadri Bhuvanagiri,2,Active
+TS33NE5160,Raghav Kalyani,Auto,2023-12-11,Nizamabad,3,Suspicious
+TS32SI4832,Chandra Mudiraj,Car,2022-07-14,Bhadradri Kothagudem,2,Scrapped
+TS08FW3023,Praveen Raju,Scooter,2021-08-30,Mahabubnagar,1,Active
+TS26RE6115,Bhaskar Yadav,Scooter,2022-10-03,Wanaparthy,3,Stolen
+TS30OW8975,Laxman Singh,Car,2025-04-25,Kamareddy,2,Suspicious
+TS32LO5597,Vikram Gupta,Car,2025-03-20,Warangal,2,Scrapped
+TS22WN9761,Konda Kumar,Auto,2024-07-28,Mulugu,4,Active
+TS07ZA7853,Sai Karan,Car,2023-03-01,Kamareddy,0,Stolen
+TS32TV4078,Raghav Bhat,Auto,2023-11-28,Mahabubnagar,2,Active
+TS10TU7683,Venkatesh Verma,Auto,2025-01-09,Jogulamba Gadwal,3,Suspicious
+TS11IC5263,Sunil Khan,Car,2020-10-04,Hyderabad,3,Suspicious
+TS20IO8002,Pradeep Babu,Scooter,2024-01-03,Vikarabad,2,Scrapped
+TS10UM8749,Pradeep Sharma,Auto,2022-05-28,Peddapalli,2,Stolen
+TS23VR5823,Sandhya Naidu,Truck,2020-05-30,Nalgonda,3,Scrapped
+TS12XZ8849,Suresh Rao,Truck,2021-10-31,Jangaon,4,Active
+TS36XU5852,Kiran Kalyani,Truck,2023-08-21,Mahabubnagar,3,Active
+TS28HP3394,Rama Raju,Truck,2024-04-10,Jogulamba Gadwal,3,Active
+TS14GB6250,Rama Chary,Scooter,2023-12-14,Vikarabad,0,Stolen
+TS13HN8825,Praveen Laxmi,Truck,2022-11-27,Narayanpet,0,Stolen
+TS22LC5624,Swapna Dutt,Bike,2023-05-13,Nizamabad,1,Active
+TS10MN5762,Sudhakar Reddem,Truck,2023-12-07,Wanaparthy,1,Suspicious
+TS08WT5080,Kartik Pillai,Scooter,2022-07-13,Jogulamba Gadwal,0,Scrapped
+TS07LU9293,Jagan Mudiraj,Bike,2022-04-01,Nirmal,0,Scrapped
+TS21VS8823,Pradeep Saini,Auto,2020-05-06,Narayanpet,3,Scrapped
+TS30TS4416,Ramesh Kumar,Truck,2022-03-12,Jogulamba Gadwal,1,Suspicious
+TS10IT4041,Vinay Reddem,Bike,2024-01-17,Khammam,0,Active
+TS07MV1313,Radhika Pillai,Truck,2024-02-19,Bhadradri Kothagudem,1,Scrapped
+TS08ZB7868,Naveen Babu,Truck,2021-10-15,Jagtial,0,Scrapped
+TS14AE4196,Naveen Kalyani,Car,2025-03-17,Mahabubabad,1,Active
+TS23RQ7522,Vamshi Gupta,Auto,2022-09-12,Vikarabad,0,Stolen
+TS12QR6478,Gopal Naidu,Auto,2021-06-08,Sangareddy,4,Suspicious
+TS24YJ8794,Bharathi Raju,Auto,2021-01-13,Mahabubnagar,0,Suspicious
+TS14VQ6961,Sunil Nair,Bike,2024-02-27,Yadadri Bhuvanagiri,3,Scrapped
+TS29CC1740,Preethi Verma,Car,2021-12-25,Jogulamba Gadwal,1,Scrapped
+TS29TW3892,Harish Babu,Truck,2024-01-03,Rajanna Sircilla,2,Active
+TS11KS7798,Kartik Reddem,Scooter,2020-09-05,Kumuram Bheem Asifabad,4,Stolen
+TS22MF6396,Shankar Verma,Auto,2022-06-07,Suryapet,4,Suspicious
+TS17FI1542,Gopal Babu,Bike,2021-04-27,Nalgonda,0,Active
+TS31HY1350,Kondal Singh,Car,2022-02-17,Nirmal,1,Suspicious
+TS07XZ7200,Prasad Choudhary,Scooter,2024-03-08,Karimnagar,1,Suspicious
+TS18DG6797,Rama Babu,Car,2021-10-29,Jagtial,2,Stolen
+TS36XE6422,Sai Singh,Auto,2020-08-25,Vikarabad,0,Stolen
+TS08EQ5783,Srinivas Mudiraj,Auto,2021-07-04,Mahabubnagar,1,Active
+TS21RG8909,Sharada Verma,Auto,2022-12-01,Adilabad,3,Suspicious
+TS18FN5633,Madhavi Somisetty,Scooter,2022-08-30,Nirmal,0,Suspicious
+TS07GF8851,Jafar Saini,Auto,2024-07-25,Nizamabad,0,Active
+TS36WY6238,Venkatesh Mudiraj,Car,2020-03-01,Rajanna Sircilla,0,Active
+TS13XO4018,Kalyan Goud,Car,2022-06-18,Sangareddy,4,Stolen
+TS36FU6818,Venkatesh Reddem,Auto,2020-06-26,Kumuram Bheem Asifabad,3,Active
+TS17UP9278,Laxman Prabhakar,Truck,2022-09-19,Nalgonda,2,Suspicious
+TS16SV9348,Laxman Raju,Scooter,2022-03-21,Mahabubnagar,3,Stolen
+TS28TP7526,Ramesh Pillai,Auto,2024-07-21,Nirmal,1,Active
+TS16YR2428,Krishna Singh,Auto,2021-04-19,Yadadri Bhuvanagiri,4,Scrapped
+TS27BV2845,Praveen Dutt,Auto,2023-08-08,Nalgonda,4,Scrapped
+TS21ZH9849,Anitha Babu,Car,2024-10-24,Karimnagar,0,Suspicious
+TS15JZ3115,Mahesh Somisetty,Truck,2023-02-26,Mahabubnagar,2,Suspicious
+TS23NG6515,Vamshi Nair,Truck,2024-10-23,Medak,4,Stolen
+TS14OK8783,Kalyan Kalyani,Bike,2023-03-27,Vikarabad,0,Suspicious
+TS31AO1616,Sudhakar Sharma,Auto,2020-09-18,Bhadradri Kothagudem,3,Active
+TS15DA9423,Kalyan Babu,Scooter,2024-08-06,Rangareddy,0,Suspicious
+TS11TM4153,Lakshmi Gupta,Truck,2023-05-29,Warangal,2,Suspicious
+TS28PS6637,Sudhakar Khan,Auto,2023-12-28,Peddapalli,2,Suspicious
+TS07JC5818,Jafar Reddem,Truck,2024-07-22,Bhadradri Kothagudem,1,Suspicious
+TS30MB6823,Sekhar Nair,Scooter,2024-12-30,Nizamabad,3,Active
+TS30QM2640,Jafar Raju,Bike,2025-03-05,Wanaparthy,0,Active
+TS33VP9621,Sharada Sharma,Car,2020-04-29,Nalgonda,1,Suspicious
+TS22WU5038,Swapna Karan,Auto,2024-07-24,Medak,1,Scrapped
+TS12ZR3459,Ravi Patel,Truck,2024-09-24,Kamareddy,2,Active
+TS27XF7517,Sandeep Kiran,Truck,2022-03-16,Hanamkonda,4,Active
+TS09UR5019,Praveen Reddy,Truck,2020-12-08,Yadadri Bhuvanagiri,2,Stolen
+TS35DM2201,Ramesh Karan,Auto,2021-09-01,Sangareddy,2,Stolen
+TS08OI1837,Kondal Mudiraj,Car,2020-10-29,Bhadradri Kothagudem,2,Suspicious
+TS29IE3475,Rama Goud,Bike,2024-07-14,Jagtial,1,Active
+TS10GQ8626,Anitha Reddem,Scooter,2020-03-19,Jogulamba Gadwal,1,Active
+TS11TX6163,Rajesh Patel,Bike,2021-03-25,Vikarabad,2,Scrapped
+TS23YO9164,Sudhakar Sharma,Auto,2022-09-25,Jagtial,1,Stolen
+TS28VD5112,Praveen Karan,Scooter,2025-02-21,Vikarabad,0,Scrapped
+TS18NM5115,Ravi Naidu,Car,2024-02-16,Mahabubnagar,0,Stolen
+TS24KH3350,Jafar Dutt,Auto,2024-01-06,Rangareddy,4,Active
+TS19ZD1950,Sharada Kiran,Car,2020-02-26,Bhadradri Kothagudem,0,Scrapped
+TS28FN3031,Narendra Babu,Bike,2023-05-26,Medak,4,Scrapped
+TS15RP5917,Vamshi Verma,Bike,2024-04-14,Medak,4,Stolen
+TS26WF4900,Prasad Laxmi,Bike,2022-07-02,Sangareddy,0,Suspicious
+TS11JN9586,Sekhar Mudiraj,Auto,2023-10-06,Medak,1,Active
+TS20WE2311,Kartik Kiran,Bike,2022-01-01,Mahabubnagar,2,Stolen
+TS16IH4042,Venkatesh Khan,Bike,2024-08-30,Khammam,4,Scrapped
+TS07HH6370,Chandra Reddem,Truck,2024-12-06,Mahabubnagar,3,Scrapped
+TS27BD7909,Vinay Somisetty,Auto,2020-03-15,Karimnagar,4,Scrapped
+TS16PH8077,Ramesh Venkat,Bike,2022-08-24,Sangareddy,0,Stolen
+TS34IH7219,Laxman Prabhakar,Truck,2021-11-10,Nagarkurnool,3,Stolen
+TS29LP5402,Sandhya Prabhakar,Car,2021-12-11,Sangareddy,3,Scrapped
+TS36NE6744,Venkatesh Mudiraj,Auto,2023-01-14,Mancherial,3,Stolen
+TS27IQ1645,Laxman Patel,Auto,2025-02-23,Kamareddy,1,Active
+TS25ET3663,Vijay Gupta,Auto,2021-07-08,Jogulamba Gadwal,2,Active
+TS22EL9113,Kartik Choudhary,Bike,2024-10-20,Karimnagar,1,Suspicious
+TS25RY6779,Anil Yadav,Car,2020-08-07,Mahabubnagar,0,Suspicious
+TS24GN1393,Konda Naidu,Bike,2024-01-20,Khammam,2,Stolen
+TS21DV1534,Suresh Khan,Scooter,2023-09-21,Nalgonda,1,Scrapped
+TS26BC1535,Swapna Prabhakar,Truck,2020-11-22,Nalgonda,0,Scrapped
+TS32BO2156,Sunil Babu,Truck,2023-12-01,Suryapet,4,Stolen
+TS09QO7043,Pradeep Bhat,Truck,2020-12-13,Siddipet,2,Scrapped
+TS24AV7775,Raghav Sharma,Scooter,2024-09-06,Nirmal,1,Suspicious
+TS07WL8792,Kiran Pillai,Auto,2021-10-15,Rangareddy,2,Suspicious
+TS30OY1774,Arjun Reddem,Car,2024-12-02,Kamareddy,0,Suspicious
+TS36SP7048,Kartik Babu,Bike,2024-08-03,Jogulamba Gadwal,1,Scrapped
+TS14PX1262,Bharathi Venkat,Truck,2022-07-24,Nirmal,0,Scrapped
+TS23MU4708,Venkatesh Yadav,Bike,2023-03-10,Peddapalli,1,Active
+TS07MP3192,Swapna Goud,Scooter,2022-06-02,Rangareddy,0,Stolen
+TS32QI9290,Lakshmi Venkat,Auto,2024-02-25,Yadadri Bhuvanagiri,0,Scrapped
+TS21QG8162,Chandra Kalyani,Auto,2022-09-06,Jangaon,3,Active
+TS22GA2716,Sharada Pillai,Auto,2024-05-19,Medchal-Malkajgiri,4,Suspicious
+TS31DN5643,Naveen Bhat,Truck,2024-11-25,Yadadri Bhuvanagiri,3,Stolen
+TS27AG7359,Anil Pillai,Scooter,2023-10-15,Hyderabad,2,Stolen
+TS12HE2975,Rajesh Chary,Truck,2022-06-17,Mahabubabad,1,Stolen
+TS34YY1215,Laxman Chary,Scooter,2022-10-21,Hyderabad,3,Scrapped
+TS07SH1867,Anil Saini,Scooter,2020-04-27,Mulugu,2,Scrapped
+TS27QZ8804,Sekhar Reddy,Auto,2020-11-07,Medchal-Malkajgiri,4,Suspicious
+TS17NM5207,Sekhar Verma,Auto,2022-08-16,Rangareddy,3,Scrapped
+TS11AG1655,Sai Singh,Auto,2020-02-19,Jayashankar Bhupalpally,2,Stolen
+TS23IV7722,Madhavi Raju,Truck,2020-06-26,Karimnagar,2,Stolen
+TS25PR8058,Kartik Verma,Bike,2022-02-02,Peddapalli,0,Stolen
+TS21TZ3489,Vikram Joshi,Bike,2021-03-29,Karimnagar,4,Suspicious
+TS10PF8913,Sandhya Singh,Car,2024-06-06,Mahabubabad,1,Scrapped
+TS31NL1015,Suresh Reddy,Scooter,2024-11-20,Sangareddy,3,Stolen
+TS28VL7780,Mohan Venkat,Truck,2020-04-12,Narayanpet,0,Scrapped
+TS22FQ6729,Arjun Goud,Auto,2025-06-06,Nalgonda,0,Active
+TS30LH8076,Chandra Bhat,Auto,2022-12-28,Nalgonda,2,Suspicious
+TS28OM3140,Bharathi Prabhakar,Bike,2022-06-09,Vikarabad,4,Suspicious
+TS12RV9934,Kiran Somisetty,Bike,2022-06-08,Siddipet,3,Suspicious
+TS16PE5037,Praveen Kumar,Car,2024-04-08,Nizamabad,2,Suspicious
+TS31WV9364,Swapna Laxmi,Car,2022-10-18,Peddapalli,0,Active
+TS33CR8115,Sudhakar Goud,Truck,2024-08-17,Nirmal,4,Scrapped
+TS14PW2508,Krishna Babu,Bike,2021-03-18,Jangaon,0,Suspicious
+TS10QR7208,Arjun Choudhary,Truck,2022-12-10,Bhadradri Kothagudem,4,Suspicious
+TS17RN1986,Sandeep Goud,Auto,2024-05-29,Nagarkurnool,4,Stolen
+TS11RP9102,Ramesh Nair,Truck,2020-08-19,Warangal,0,Suspicious
+TS31JG1457,Bhaskar Yadav,Truck,2023-03-09,Sangareddy,2,Stolen
+TS29GE5010,Ramesh Goud,Bike,2020-07-28,Jayashankar Bhupalpally,4,Scrapped
+TS14EL6041,Sharada Goud,Scooter,2024-02-17,Jogulamba Gadwal,0,Active
+TS27GD7067,Swapna Kumar,Truck,2020-10-19,Narayanpet,3,Suspicious
+TS13UT9358,Vikram Karan,Auto,2020-05-23,Jangaon,4,Active
+TS22GG7027,Sudhakar Raju,Truck,2023-10-05,Peddapalli,2,Suspicious
+TS11ZA2327,Arjun Pillai,Scooter,2020-03-30,Nagarkurnool,1,Scrapped
+TS11MU4724,Krishna Laxmi,Car,2023-03-14,Nagarkurnool,3,Stolen
+TS26LN4821,Sunil Nair,Car,2022-04-05,Peddapalli,2,Suspicious
+TS13ZK1753,Sekhar Kuruma,Bike,2024-07-12,Kumuram Bheem Asifabad,2,Scrapped
+TS11YF7497,Arjun Saini,Bike,2021-01-01,Sangareddy,4,Scrapped
+TS10SV8521,Naveen Khan,Auto,2022-04-20,Karimnagar,4,Active
+TS08SS2287,Kondal Chary,Scooter,2021-08-20,Bhadradri Kothagudem,3,Scrapped
+TS16IH7974,Naveen Patel,Scooter,2020-03-09,Nalgonda,2,Suspicious
+TS20OT1918,Rama Patel,Auto,2024-10-08,Mulugu,1,Stolen
+TS13FD9077,Venkatesh Chary,Bike,2023-10-09,Jangaon,3,Stolen
+TS09UC2349,Gopal Verma,Scooter,2022-04-26,Mulugu,0,Active
+TS19TS8334,Harish Singh,Truck,2021-10-30,Narayanpet,1,Active
+TS28VC8763,Bhaskar Babu,Auto,2020-02-11,Jangaon,1,Stolen
+TS22CE9400,Arjun Dutt,Truck,2020-06-06,Warangal,2,Scrapped
+TS26NV4529,Harish Saini,Truck,2022-07-14,Jayashankar Bhupalpally,1,Scrapped
+TS07TF9213,Swapna Naidu,Scooter,2020-05-01,Nalgonda,0,Scrapped
+TS16OR5338,Kondal Saini,Truck,2024-10-15,Siddipet,0,Active
+TS11BA6041,Radhika Joshi,Auto,2024-01-25,Vikarabad,2,Active
+TS35LY6161,Kalyan Patel,Car,2023-01-15,Nalgonda,1,Suspicious
+TS19YH8210,Mahesh Pillai,Truck,2023-11-30,Mahabubnagar,0,Suspicious
+TS21RU2295,Sekhar Goud,Car,2022-05-26,Kamareddy,3,Active
+TS35HU9040,Jagan Dutt,Truck,2024-10-11,Narayanpet,0,Active
+TS08JQ8069,Anil Karan,Car,2022-10-29,Nalgonda,1,Suspicious
+TS14TO3841,Rajesh Rao,Bike,2022-11-08,Medchal-Malkajgiri,0,Scrapped
+TS28RJ6940,Chandra Prabhakar,Auto,2021-02-05,Nagarkurnool,3,Suspicious
+TS21ML8360,Raghav Reddem,Auto,2021-01-26,Bhadradri Kothagudem,1,Scrapped
+TS34HY4635,Kiran Naidu,Bike,2024-12-02,Mahabubabad,4,Stolen
+TS35BD2775,Shankar Singh,Auto,2025-02-09,Mahabubabad,0,Stolen
+TS28FV2381,Praveen Saini,Bike,2020-11-11,Kumuram Bheem Asifabad,1,Active
+TS33UT7468,Bharathi Sharma,Auto,2020-06-03,Kumuram Bheem Asifabad,0,Active
+TS23JJ3559,Swapna Kuruma,Auto,2023-01-10,Jangaon,3,Suspicious
+TS13KB3159,Praveen Babu,Scooter,2022-01-18,Sangareddy,0,Active
+TS18XE1438,Sandhya Joshi,Car,2020-04-09,Suryapet,3,Active
+TS22EH1626,Harish Venkat,Car,2021-10-25,Mahabubnagar,2,Suspicious
+TS23MR8156,Ramesh Venkat,Truck,2022-01-01,Medak,0,Suspicious
+TS07PX9092,Mahesh Chary,Truck,2024-09-12,Adilabad,1,Stolen
+TS13BR6228,Jafar Pillai,Bike,2024-04-16,Mahabubabad,4,Scrapped
+TS10SB1523,Kiran Kumar,Car,2020-03-21,Mahabubnagar,3,Scrapped
+TS28SV8260,Gopal Bhat,Auto,2024-05-27,Peddapalli,3,Scrapped
+TS12ZZ8276,Narendra Karan,Auto,2020-04-02,Khammam,2,Active
+TS29TO8500,Sandeep Reddem,Scooter,2023-08-20,Karimnagar,4,Scrapped
+TS08FZ7482,Prasad Dutt,Scooter,2021-09-19,Vikarabad,4,Stolen
+TS16ZV3003,Srinivas Babu,Bike,2020-04-08,Jangaon,2,Active
+TS17YI4542,Kondal Kumar,Bike,2023-01-10,Mahabubnagar,4,Scrapped
+TS30DG9395,Raghav Saini,Car,2023-03-03,Mahabubnagar,1,Active
+TS36ER6219,Kartik Venkat,Truck,2020-05-28,Nirmal,2,Active
+TS28KC9756,Jafar Venkat,Bike,2025-06-15,Karimnagar,1,Stolen
+TS30CS6173,Harish Yadav,Scooter,2022-03-16,Jogulamba Gadwal,1,Stolen
+TS34KA8235,Kondal Joshi,Auto,2021-07-15,Mahabubabad,2,Suspicious
+TS31BL1744,Harish Gupta,Car,2020-10-16,Karimnagar,1,Active
+TS25KN9947,Kiran Sharma,Auto,2023-04-23,Jagtial,3,Suspicious
+TS10TI9782,Kondal Prabhakar,Auto,2023-05-25,Rangareddy,4,Suspicious
+TS14ET1056,Kalyan Chary,Scooter,2023-09-27,Hanamkonda,4,Suspicious
+TS32ZV8503,Harish Prabhakar,Bike,2021-07-18,Mahabubabad,0,Scrapped
+TS22IH7299,Vikram Reddy,Scooter,2020-08-24,Mahabubnagar,3,Suspicious
+TS12NW8511,Praveen Saini,Truck,2020-01-05,Mahabubabad,4,Scrapped
+TS15GY9072,Sharada Naidu,Car,2023-06-12,Bhadradri Kothagudem,1,Scrapped
+TS19WQ4557,Narendra Babu,Truck,2024-03-04,Adilabad,3,Active
+TS31MH9614,Chandra Prabhakar,Truck,2025-04-30,Nizamabad,1,Active
+TS28GN7161,Preethi Kumar,Scooter,2024-02-12,Kamareddy,4,Suspicious
+TS07TI8352,Venkatesh Kalyani,Auto,2021-04-13,Kamareddy,4,Suspicious
+TS19RZ2356,Vijay Nair,Bike,2021-01-29,Yadadri Bhuvanagiri,4,Stolen
+TS19TO4072,Satish Reddem,Truck,2021-07-01,Jogulamba Gadwal,1,Suspicious
+TS35HX3737,Vijay Yadav,Bike,2024-05-14,Medak,2,Scrapped
+TS34FT2270,Naveen Patel,Scooter,2020-03-07,Jangaon,0,Stolen
+TS23WH4502,Anil Pillai,Bike,2021-10-15,Siddipet,2,Stolen
+TS21CX1815,Raghav Prabhakar,Auto,2022-09-25,Mancherial,0,Scrapped
+TS20II4536,Venkatesh Laxmi,Scooter,2023-12-18,Karimnagar,2,Active
+TS28KS3265,Jagan Choudhary,Auto,2023-03-18,Nizamabad,4,Suspicious
+TS28TM8983,Naveen Raju,Car,2021-07-30,Kamareddy,3,Stolen
+TS10AH1793,Sekhar Reddy,Car,2022-09-22,Nizamabad,1,Stolen
+TS25YT1623,Sekhar Venkat,Scooter,2020-07-10,Khammam,3,Scrapped
+TS20MN5456,Swapna Verma,Scooter,2025-05-02,Kamareddy,0,Active
+TS33QV3728,Kartik Patel,Auto,2023-02-12,Vikarabad,3,Stolen
+TS16XG5936,Shankar Kumar,Truck,2024-01-29,Siddipet,2,Scrapped
+TS24LA6570,Venkatesh Prabhakar,Truck,2022-10-26,Sangareddy,1,Stolen
+TS29JN9880,Vijay Mudiraj,Bike,2022-12-25,Khammam,4,Scrapped
+TS08KW3291,Ramesh Goud,Auto,2024-10-31,Kamareddy,4,Stolen
+TS15UA4179,Raghav Saini,Car,2021-08-15,Wanaparthy,1,Active
+TS34SF1816,Sandeep Verma,Auto,2020-11-11,Jogulamba Gadwal,2,Active
+TS07YY4974,Ravi Saini,Scooter,2024-05-10,Khammam,2,Active
+TS26XB6549,Raghav Chary,Bike,2023-12-25,Hyderabad,4,Scrapped
+TS15YP5423,Gopal Karan,Car,2023-05-06,Kumuram Bheem Asifabad,0,Suspicious
+TS12XT8110,Sunil Rao,Truck,2025-04-25,Jagtial,0,Suspicious
+TS24FW4438,Anitha Reddem,Auto,2021-05-28,Medak,1,Suspicious
+TS33BP5941,Lakshmi Naidu,Car,2021-03-02,Mulugu,0,Suspicious
+TS14PE4938,Mohan Prabhakar,Bike,2021-01-19,Nalgonda,0,Stolen
+TS24BY2319,Narendra Gupta,Auto,2022-05-09,Narayanpet,4,Scrapped
+TS32HX6096,Raghav Naidu,Bike,2025-05-16,Siddipet,2,Suspicious
+TS29KS6570,Lakshmi Raju,Car,2022-02-02,Bhadradri Kothagudem,1,Stolen
+TS31ZH1367,Bharathi Goud,Auto,2021-01-10,Siddipet,2,Stolen
+TS29LK1947,Naveen Nair,Truck,2020-07-05,Medchal-Malkajgiri,2,Scrapped
+TS09RZ3826,Naveen Prabhakar,Truck,2023-10-02,Jagtial,2,Active
+TS26TY9771,Kalyan Sharma,Truck,2023-03-19,Suryapet,4,Stolen
+TS15YG1972,Kondal Babu,Scooter,2020-04-22,Medak,0,Stolen
+TS10MS8701,Lakshmi Dutt,Scooter,2025-03-27,Rajanna Sircilla,1,Suspicious
+TS34XK4597,Bharathi Kumar,Auto,2022-10-28,Suryapet,0,Scrapped
+TS32NP2950,Mahesh Singh,Scooter,2020-08-23,Siddipet,3,Scrapped
+TS11LH6482,Radhika Babu,Auto,2020-12-18,Bhadradri Kothagudem,0,Active
+TS20XK3394,Kartik Nair,Auto,2022-04-18,Narayanpet,4,Active
+TS15WM1654,Bhaskar Chary,Bike,2020-09-12,Nirmal,2,Suspicious
+TS11ZO6620,Vikram Rao,Auto,2024-11-24,Hyderabad,4,Stolen
+TS15YN5734,Vamshi Naidu,Auto,2023-02-01,Medak,4,Scrapped
+TS07ZX7118,Jafar Gupta,Bike,2022-07-03,Kamareddy,1,Active
+TS19EP7844,Mohan Raju,Bike,2023-11-16,Hyderabad,2,Scrapped
+TS30JG4057,Vikram Babu,Auto,2021-10-21,Mahabubabad,0,Active
+TS35QA2087,Anil Reddy,Truck,2020-12-22,Peddapalli,0,Stolen
+TS31TN9044,Venkatesh Joshi,Auto,2022-12-08,Siddipet,2,Suspicious
+TS31HG3748,Shankar Saini,Scooter,2022-01-26,Kamareddy,0,Active
+TS20UH6107,Chandra Kiran,Truck,2023-03-23,Adilabad,4,Scrapped
+TS30FW6667,Anitha Singh,Scooter,2020-04-13,Rangareddy,1,Scrapped
+TS33WQ1189,Sandeep Pillai,Auto,2020-06-14,Mancherial,4,Stolen
+TS14CH6129,Sai Singh,Car,2020-04-13,Adilabad,3,Active
+TS27MI2224,Ramesh Kalyani,Truck,2021-01-03,Kamareddy,1,Active
+TS36LK5927,Vikram Laxmi,Scooter,2021-06-13,Nagarkurnool,1,Suspicious
+TS31YM9377,Arjun Chary,Bike,2021-01-06,Suryapet,2,Scrapped
+TS09DJ3907,Shankar Yadav,Bike,2022-03-11,Wanaparthy,1,Scrapped
+TS18HB8673,Praveen Laxmi,Scooter,2021-07-17,Bhadradri Kothagudem,2,Stolen
+TS09NQ5881,Madhavi Gupta,Auto,2023-10-23,Hanamkonda,1,Scrapped
+TS16UI4978,Vikram Reddy,Car,2020-05-06,Wanaparthy,1,Stolen
+TS19GH3384,Praveen Khan,Car,2025-04-06,Siddipet,0,Active
+TS25SJ1268,Kondal Singh,Car,2022-02-04,Suryapet,1,Active
+TS17KO2158,Preethi Babu,Bike,2022-03-01,Narayanpet,3,Active
+TS17JP6357,Kartik Babu,Bike,2022-02-14,Narayanpet,3,Scrapped
+TS23GZ6104,Vijay Laxmi,Bike,2020-10-04,Suryapet,3,Active
+TS08CK4040,Madhavi Bhat,Scooter,2020-08-12,Jagtial,4,Active
+TS23WC4991,Konda Singh,Auto,2023-01-15,Nagarkurnool,4,Suspicious
+TS07HC9396,Pradeep Chary,Car,2024-10-19,Jogulamba Gadwal,3,Suspicious
+TS26ZW2391,Narendra Kumar,Auto,2023-06-13,Mahabubnagar,2,Active
+TS26GK5192,Kalyan Yadav,Truck,2025-06-17,Adilabad,1,Suspicious
+TS18ZB9526,Rama Kumar,Truck,2022-08-13,Khammam,2,Scrapped
+TS31WW4138,Raghav Nair,Bike,2021-05-19,Nagarkurnool,3,Scrapped
+TS24XD4476,Bharathi Chary,Truck,2020-04-10,Mulugu,1,Suspicious
+TS15GE6074,Praveen Singh,Auto,2024-12-09,Kumuram Bheem Asifabad,2,Stolen
+TS11GG2518,Satish Bhat,Bike,2022-10-29,Jogulamba Gadwal,2,Scrapped
+TS31NL5369,Sai Mudiraj,Scooter,2025-05-10,Yadadri Bhuvanagiri,0,Scrapped
+TS26KN9176,Swapna Patel,Auto,2021-08-22,Rangareddy,1,Active
+TS34RB1224,Konda Verma,Bike,2024-02-01,Khammam,0,Scrapped
+TS23JA4764,Vijay Rao,Truck,2022-11-05,Nagarkurnool,0,Suspicious
+TS35IH1390,Sudhakar Somisetty,Bike,2021-03-01,Nalgonda,1,Suspicious
+TS18BP8868,Kiran Nair,Scooter,2022-12-07,Siddipet,2,Active
+TS26ED9268,Venkatesh Bhat,Truck,2022-09-12,Medak,3,Suspicious
+TS17CP2627,Raghav Kumar,Scooter,2024-07-13,Jagtial,2,Stolen
+TS09FA2873,Krishna Somisetty,Auto,2020-11-08,Hanamkonda,2,Active
+TS12MD1151,Kartik Chary,Auto,2022-04-24,Medak,2,Scrapped
+TS08FK7168,Sudhakar Sharma,Car,2023-11-19,Kamareddy,0,Suspicious
+TS17NQ3208,Kalyan Chary,Car,2023-08-12,Suryapet,0,Stolen
+TS10DP2507,Kartik Kumar,Auto,2020-08-04,Peddapalli,2,Stolen
+TS25OZ3061,Sandeep Kalyani,Auto,2022-09-12,Rangareddy,3,Stolen
+TS07EC3527,Sai Prabhakar,Auto,2024-06-21,Yadadri Bhuvanagiri,0,Scrapped
+TS10XG8128,Praveen Laxmi,Bike,2021-03-27,Hanamkonda,1,Suspicious
+TS20GM5982,Sai Reddem,Car,2021-10-23,Vikarabad,2,Scrapped
+TS14OM6074,Naveen Singh,Car,2020-05-21,Nizamabad,1,Suspicious
+TS34CN1365,Harish Mudiraj,Bike,2020-02-20,Medchal-Malkajgiri,1,Suspicious
+TS10YU3627,Srinivas Laxmi,Bike,2023-04-25,Hanamkonda,1,Active
+TS10HU6218,Krishna Venkat,Truck,2021-07-23,Vikarabad,0,Active
+TS16QM1163,Preethi Goud,Bike,2023-04-18,Mahabubnagar,1,Scrapped
+TS24NL4328,Kondal Mudiraj,Car,2020-06-22,Wanaparthy,0,Stolen
+TS36DP8473,Sekhar Rao,Auto,2023-12-23,Karimnagar,2,Suspicious
+TS25QG4432,Anil Patel,Bike,2021-07-16,Bhadradri Kothagudem,0,Suspicious
+TS33DW5115,Suresh Joshi,Auto,2020-07-31,Warangal,4,Scrapped
+TS29VJ5037,Lakshmi Rao,Auto,2021-11-19,Kamareddy,1,Scrapped
+TS36DE2067,Sunil Kuruma,Scooter,2020-10-13,Vikarabad,1,Active
+TS23ZW9296,Mahesh Pillai,Auto,2024-01-06,Narayanpet,1,Suspicious
+TS13VF6341,Sharada Raju,Bike,2020-10-29,Suryapet,3,Active
+TS28KT7483,Rajesh Joshi,Auto,2020-07-07,Peddapalli,4,Suspicious
+TS32LK2095,Sai Babu,Auto,2023-12-09,Nalgonda,0,Scrapped
+TS12BG4312,Prasad Mudiraj,Bike,2025-02-10,Jayashankar Bhupalpally,2,Stolen
+TS27UI1128,Kondal Kiran,Auto,2021-04-16,Sangareddy,1,Suspicious
+TS36AZ3903,Shankar Venkat,Auto,2024-02-14,Warangal,3,Stolen
+TS17SJ6776,Krishna Singh,Bike,2024-05-26,Suryapet,1,Active
+TS17OK8349,Preethi Karan,Auto,2024-09-18,Medchal-Malkajgiri,4,Active
+TS09UN7324,Raghav Venkat,Bike,2023-02-06,Jayashankar Bhupalpally,4,Suspicious
+TS10MR4037,Sandhya Reddy,Scooter,2022-01-13,Jangaon,4,Stolen
+TS17ZD9877,Srinivas Dutt,Truck,2024-06-18,Bhadradri Kothagudem,1,Stolen
+TS29LE7676,Kartik Kiran,Auto,2022-01-24,Vikarabad,1,Scrapped
+TS24VW7106,Praveen Venkat,Car,2024-10-30,Jayashankar Bhupalpally,2,Stolen
+TS32VF5136,Vikram Prabhakar,Scooter,2022-01-21,Medchal-Malkajgiri,4,Active
+TS11KQ6955,Bhaskar Dutt,Truck,2021-10-05,Karimnagar,0,Suspicious
+TS30JD5482,Jafar Khan,Bike,2021-11-26,Mahabubabad,2,Suspicious
+TS14DD8850,Ramesh Babu,Car,2021-10-13,Kumuram Bheem Asifabad,0,Active
+TS32OW6412,Narendra Nair,Bike,2020-08-07,Jagtial,4,Stolen
+TS18XS5789,Narendra Raju,Truck,2025-03-12,Mulugu,0,Suspicious
+TS19MO9975,Raghav Goud,Auto,2022-05-06,Medak,3,Stolen
+TS09AT6209,Sai Prabhakar,Truck,2023-02-22,Karimnagar,0,Scrapped
+TS26NW5804,Ravi Raju,Scooter,2024-07-02,Siddipet,3,Active
+TS07WA6861,Anitha Reddy,Auto,2021-10-29,Vikarabad,1,Scrapped
+TS20RC2547,Gopal Verma,Auto,2021-05-02,Mancherial,1,Suspicious
+TS17HO5732,Sharada Joshi,Car,2021-10-03,Narayanpet,0,Suspicious
+TS35VN6023,Lakshmi Khan,Truck,2025-05-24,Medak,3,Scrapped
+TS28CN1243,Harish Reddem,Scooter,2021-07-28,Sangareddy,3,Suspicious
+TS18WG2991,Rajesh Kuruma,Scooter,2021-07-18,Yadadri Bhuvanagiri,4,Scrapped
+TS36CU3079,Jagan Rao,Auto,2020-06-13,Nirmal,3,Stolen
+TS31VA6157,Srinivas Laxmi,Truck,2020-06-17,Karimnagar,0,Active
+TS29BP2540,Rama Babu,Car,2023-10-23,Yadadri Bhuvanagiri,4,Suspicious
+TS25QS2494,Kondal Goud,Car,2024-02-09,Warangal,2,Scrapped
+TS17OD9815,Naveen Pillai,Auto,2022-03-04,Sangareddy,4,Scrapped
+TS29KT7444,Prasad Yadav,Auto,2025-04-18,Sangareddy,3,Suspicious
+TS25DW9207,Jagan Raju,Scooter,2021-03-28,Adilabad,4,Suspicious
+TS16XD9001,Konda Venkat,Scooter,2021-08-16,Khammam,3,Suspicious
+TS25LG2111,Arjun Laxmi,Scooter,2021-06-07,Jayashankar Bhupalpally,1,Scrapped
+TS27BR3943,Gopal Patel,Truck,2022-02-13,Kumuram Bheem Asifabad,1,Stolen
+TS28BJ4559,Kartik Karan,Truck,2024-02-01,Hyderabad,2,Stolen
+TS27NN4985,Pradeep Karan,Bike,2025-05-16,Warangal,0,Active
+TS36NR6582,Prasad Pillai,Bike,2025-05-27,Jogulamba Gadwal,3,Active
+TS29FO2969,Kondal Chary,Bike,2021-12-27,Nagarkurnool,0,Stolen
+TS08FF5085,Konda Verma,Car,2022-12-23,Wanaparthy,1,Active
+TS11NM5808,Konda Verma,Auto,2023-08-18,Siddipet,4,Suspicious
+TS18YA6406,Swapna Chary,Scooter,2023-12-11,Jangaon,2,Active
+TS23LE7822,Kondal Nair,Scooter,2022-12-21,Kamareddy,2,Active
+TS35VA5160,Arjun Chary,Truck,2024-12-23,Jangaon,0,Suspicious
+TS25LC2702,Jagan Kuruma,Truck,2021-08-22,Kumuram Bheem Asifabad,4,Scrapped
+TS25NZ4058,Venkatesh Babu,Scooter,2023-05-09,Jayashankar Bhupalpally,4,Scrapped
+TS28WB5115,Mahesh Laxmi,Scooter,2020-07-26,Mancherial,3,Stolen
+TS32NI8382,Jafar Venkat,Scooter,2020-12-19,Peddapalli,4,Scrapped
+TS14TB6476,Narendra Kuruma,Bike,2021-03-11,Hanamkonda,1,Scrapped
+TS11FF9601,Sharada Joshi,Bike,2021-02-22,Wanaparthy,3,Active
+TS28MD2716,Jafar Choudhary,Car,2024-01-23,Jangaon,2,Scrapped
+TS11OT9810,Lakshmi Kalyani,Scooter,2020-01-14,Nalgonda,1,Active
+TS33ER7610,Naveen Patel,Scooter,2022-01-14,Nagarkurnool,3,Suspicious
+TS33HI2499,Sudhakar Reddy,Auto,2020-12-09,Wanaparthy,0,Scrapped
+TS12GN5782,Raghav Singh,Auto,2021-03-06,Bhadradri Kothagudem,3,Stolen
+TS07DL4802,Sudhakar Babu,Scooter,2023-04-02,Kamareddy,1,Stolen
+TS18EM4489,Prasad Laxmi,Scooter,2022-01-29,Nagarkurnool,1,Suspicious
+TS20EM1768,Ravi Laxmi,Truck,2020-09-04,Jangaon,3,Suspicious
+TS26OW2164,Srinivas Pillai,Truck,2020-07-19,Nizamabad,2,Active
+TS34SU8882,Bharathi Gupta,Scooter,2023-11-28,Medak,3,Stolen
+TS21RZ6369,Jagan Yadav,Bike,2021-08-15,Mancherial,0,Suspicious
+TS28OL3797,Praveen Dutt,Truck,2022-04-21,Mahabubabad,1,Suspicious
+TS18GM6868,Kartik Joshi,Car,2023-09-04,Sangareddy,2,Suspicious
+TS29VI3014,Madhavi Sharma,Auto,2021-10-21,Jangaon,4,Active
+TS32MF5732,Raghav Laxmi,Truck,2024-05-07,Medak,4,Active
+TS09UU3822,Srinivas Prabhakar,Scooter,2020-06-11,Hyderabad,0,Suspicious
+TS36JD4010,Sandeep Saini,Bike,2020-11-28,Rangareddy,1,Scrapped
+TS07WG7347,Anil Reddy,Car,2025-01-14,Nirmal,3,Active
+TS23IU4668,Satish Joshi,Truck,2022-06-12,Peddapalli,0,Stolen
+TS29QD4609,Bhaskar Nair,Bike,2022-06-27,Karimnagar,1,Stolen
+TS15UK5300,Krishna Khan,Truck,2022-11-08,Nirmal,2,Active
+TS26XK1934,Krishna Gupta,Car,2022-09-15,Jangaon,0,Stolen
+TS30HP9030,Vikram Babu,Auto,2021-02-15,Hanamkonda,0,Stolen
+TS21EU4238,Bhaskar Mudiraj,Scooter,2021-11-17,Kumuram Bheem Asifabad,3,Active
+TS33NC6137,Raghav Babu,Bike,2024-06-11,Karimnagar,0,Active
+TS24II9074,Arjun Verma,Auto,2022-01-31,Suryapet,0,Stolen
+TS21JH4879,Kartik Goud,Truck,2021-02-18,Nirmal,4,Active
+TS09HZ7213,Venkatesh Joshi,Bike,2022-12-08,Yadadri Bhuvanagiri,1,Suspicious
+TS25ES7569,Satish Kuruma,Auto,2025-02-23,Narayanpet,2,Suspicious
+TS13ZG4521,Srinivas Babu,Bike,2022-07-06,Mulugu,2,Active
+TS34UO4563,Pradeep Joshi,Auto,2020-10-17,Jagtial,0,Scrapped
+TS21LF5618,Arjun Pillai,Truck,2025-01-08,Wanaparthy,4,Active
+TS34LS3460,Bhaskar Saini,Bike,2020-05-23,Medchal-Malkajgiri,3,Active
+TS15HU2093,Anil Reddem,Bike,2020-11-02,Jangaon,1,Suspicious
+TS12LE3760,Ramesh Kiran,Car,2020-08-26,Rajanna Sircilla,1,Scrapped
+TS12SK3330,Sekhar Choudhary,Scooter,2021-12-06,Jagtial,0,Stolen
+TS20KD9759,Kartik Reddem,Car,2021-07-05,Hanamkonda,4,Scrapped
+TS10OY6839,Kalyan Dutt,Car,2021-01-04,Hanamkonda,1,Suspicious
+TS15PS3219,Sekhar Raju,Car,2023-02-20,Hyderabad,1,Stolen
+TS29JS9005,Kiran Singh,Truck,2022-03-25,Jayashankar Bhupalpally,1,Stolen
+TS35MH4005,Preethi Kumar,Truck,2022-01-10,Mahabubabad,2,Suspicious
+TS09OW8459,Chandra Kalyani,Bike,2023-08-17,Rajanna Sircilla,1,Stolen
+TS12GE2454,Gopal Laxmi,Car,2022-04-04,Jogulamba Gadwal,2,Scrapped
+TS14IJ8771,Sandhya Choudhary,Auto,2020-02-10,Jagtial,4,Suspicious
+TS11DL2840,Vijay Goud,Auto,2022-11-06,Narayanpet,2,Stolen
+TS17RU4844,Naveen Babu,Scooter,2023-06-26,Kamareddy,2,Stolen
+TS21SB8592,Sekhar Rao,Truck,2022-03-05,Mancherial,0,Stolen
+TS25OH2795,Vikram Laxmi,Scooter,2022-03-19,Wanaparthy,0,Stolen
+TS34KZ7439,Sunil Karan,Auto,2021-11-09,Nirmal,1,Suspicious
+TS20PR8738,Mahesh Raju,Truck,2024-03-23,Rajanna Sircilla,3,Suspicious
+TS30NI3071,Naveen Singh,Truck,2025-01-21,Bhadradri Kothagudem,3,Stolen
+TS27DO8929,Sandeep Choudhary,Auto,2021-11-08,Medak,3,Active
+TS13TM6899,Suresh Chary,Auto,2024-09-19,Khammam,4,Stolen
+TS14BO4718,Srinivas Gupta,Auto,2024-06-05,Nizamabad,3,Active
+TS34UR7730,Rajesh Laxmi,Scooter,2022-09-03,Warangal,3,Scrapped
+TS34TU2997,Kalyan Reddem,Bike,2023-10-08,Mulugu,0,Scrapped
+TS11HZ4918,Sekhar Kiran,Scooter,2020-03-29,Vikarabad,3,Stolen
+TS24EE8127,Mohan Sharma,Bike,2021-04-08,Peddapalli,0,Suspicious
+TS24RY8140,Sai Babu,Bike,2025-02-25,Jagtial,2,Scrapped
+TS24QP9926,Vijay Chary,Bike,2022-08-24,Mulugu,1,Suspicious
+TS30ID5782,Shankar Verma,Car,2025-02-08,Mancherial,0,Suspicious
+TS18DU7416,Preethi Kuruma,Bike,2021-08-27,Jagtial,2,Active
+TS21DU7149,Sai Joshi,Truck,2024-02-12,Mahabubabad,4,Scrapped
+TS20BQ1437,Mohan Kumar,Scooter,2022-11-11,Mancherial,0,Suspicious
+TS34AW5590,Sekhar Verma,Car,2020-10-19,Mahabubabad,2,Scrapped
+TS36BK2500,Arjun Patel,Car,2025-03-12,Peddapalli,3,Suspicious
+TS07XD3820,Preethi Karan,Car,2024-08-28,Karimnagar,3,Suspicious
+TS17BK2344,Sandeep Goud,Truck,2020-12-30,Mahabubabad,0,Active
+TS16ZO5932,Vamshi Kiran,Scooter,2020-10-15,Karimnagar,0,Stolen
+TS34KX8126,Sai Venkat,Scooter,2022-01-17,Medak,2,Scrapped
+TS23GI8870,Sunil Somisetty,Auto,2024-11-11,Medchal-Malkajgiri,2,Stolen
+TS15AZ5064,Srinivas Nair,Truck,2020-05-02,Wanaparthy,1,Active
+TS28TO9235,Praveen Gupta,Bike,2020-10-15,Jagtial,4,Stolen
+TS36NY9299,Vikram Singh,Auto,2020-01-02,Hyderabad,0,Stolen
+TS19YC1173,Ravi Babu,Truck,2021-12-10,Khammam,4,Active
+TS25NT1266,Venkatesh Singh,Truck,2023-07-08,Mancherial,1,Stolen
+TS10GE6478,Vikram Singh,Car,2024-12-27,Jogulamba Gadwal,0,Scrapped
+TS23DQ2022,Kondal Nair,Truck,2025-06-09,Kamareddy,0,Suspicious
+TS20CG2613,Anitha Verma,Scooter,2024-02-20,Wanaparthy,3,Stolen
+TS18VA1317,Ramesh Goud,Auto,2022-08-16,Nizamabad,1,Stolen
+TS14RF8961,Konda Joshi,Scooter,2023-05-29,Nalgonda,4,Stolen
+TS10YQ8608,Sharada Pillai,Scooter,2024-05-08,Khammam,2,Suspicious
+TS24KC4948,Anil Laxmi,Scooter,2022-01-18,Jayashankar Bhupalpally,4,Scrapped
+TS32WN4916,Mahesh Reddy,Bike,2020-05-29,Peddapalli,2,Scrapped
+TS32GE2041,Vamshi Kiran,Truck,2024-05-27,Hyderabad,4,Stolen
+TS36GF7227,Sai Rao,Car,2020-09-17,Bhadradri Kothagudem,3,Scrapped
+TS27FE2261,Sharada Somisetty,Scooter,2025-05-27,Jogulamba Gadwal,0,Suspicious
+TS09VX7021,Mahesh Kiran,Scooter,2023-02-05,Rajanna Sircilla,0,Scrapped
+TS21QX5435,Sai Chary,Truck,2021-03-11,Jangaon,0,Stolen
+TS32KN1727,Anitha Raju,Auto,2023-04-24,Warangal,0,Scrapped
+TS30CK3359,Vikram Chary,Truck,2023-05-31,Wanaparthy,0,Scrapped
+TS34FS9553,Sudhakar Verma,Car,2022-12-02,Rangareddy,2,Suspicious
+TS33FS1942,Kiran Goud,Bike,2020-03-30,Bhadradri Kothagudem,0,Scrapped
+TS28ZN4981,Vijay Bhat,Scooter,2025-04-02,Sangareddy,2,Active
+TS31QV1529,Praveen Prabhakar,Car,2025-02-28,Mulugu,1,Stolen
+TS12OY8247,Vamshi Raju,Scooter,2022-04-23,Siddipet,1,Stolen
+TS28RX4995,Mahesh Joshi,Truck,2024-08-17,Nagarkurnool,0,Scrapped
+TS29ON4050,Laxman Dutt,Car,2024-11-13,Hyderabad,0,Stolen
+TS09AX2151,Chandra Karan,Auto,2024-05-14,Hyderabad,3,Suspicious
+TS12IJ1250,Sandeep Bhat,Bike,2025-05-01,Sangareddy,3,Suspicious
+TS29VG7498,Vijay Singh,Truck,2023-11-28,Jayashankar Bhupalpally,0,Active
+TS19EZ4688,Sudhakar Kalyani,Scooter,2023-08-05,Kumuram Bheem Asifabad,1,Active
+TS23YD7588,Suresh Reddy,Scooter,2021-01-01,Sangareddy,2,Scrapped
+TS36VM4745,Sai Goud,Scooter,2024-08-20,Medak,4,Active
+TS10SH3189,Sunil Nair,Car,2025-02-13,Jogulamba Gadwal,4,Active
+TS29AI1268,Ravi Chary,Scooter,2024-01-17,Kumuram Bheem Asifabad,4,Suspicious
+TS07GG6277,Swapna Goud,Auto,2024-12-14,Bhadradri Kothagudem,1,Scrapped
+TS15MA6223,Radhika Mudiraj,Scooter,2022-12-26,Peddapalli,0,Scrapped
+TS08QI1679,Naveen Laxmi,Auto,2020-11-20,Kumuram Bheem Asifabad,4,Stolen
+TS30JQ5997,Vikram Reddy,Car,2021-10-21,Nizamabad,4,Active
+TS08KG1178,Kondal Kiran,Car,2024-05-08,Medak,4,Scrapped
+TS15JL1889,Sandeep Singh,Bike,2024-11-30,Jayashankar Bhupalpally,0,Stolen

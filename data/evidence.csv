@@ -1,0 +1,501 @@
+evidence_id,fir_id,evidence_type,description,uploaded_by,upload_date
+E0001,FIR0001,CCTV Footage,Recovered evidence related to Land Grabbing case at Peddapalli. Details: CCTV Footage analyzed by forensics.,Officer41,2025-10-20
+E0002,FIR0002,Fingerprint Report,Recovered evidence related to Robbery case at Khammam. Details: Fingerprint Report analyzed by forensics.,Officer76,2026-02-25
+E0003,FIR0003,Weapon of Offence,Recovered evidence related to Burglary case at Karimnagar. Details: Weapon of Offence analyzed by forensics.,Officer69,2026-05-17
+E0004,FIR0004,Weapon of Offence,Recovered evidence related to Land Grabbing case at Bhadradri Kothagudem. Details: Weapon of Offence analyzed by forensics.,Officer87,2026-01-10
+E0005,FIR0005,Forged Document,Recovered evidence related to Assault case at Jayashankar Bhupalpally. Details: Forged Document analyzed by forensics.,Officer56,2025-03-27
+E0006,FIR0006,Mobile Phone CDR Copy,Recovered evidence related to Kidnapping case at Mulugu. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer39,2026-07-24
+E0007,FIR0007,Mobile Phone CDR Copy,Recovered evidence related to Domestic Violence case at Nalgonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer47,2025-09-23
+E0008,FIR0008,CCTV Footage,Recovered evidence related to Vehicle Theft case at Kumuram Bheem Asifabad. Details: CCTV Footage analyzed by forensics.,Officer70,2025-02-24
+E0009,FIR0009,CCTV Footage,Recovered evidence related to Cyber Crime case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer74,2026-01-18
+E0010,FIR0010,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Karimnagar. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer91,2025-05-05
+E0011,FIR0011,Forged Document,Recovered evidence related to Land Grabbing case at Mahabubabad. Details: Forged Document analyzed by forensics.,Officer71,2025-06-01
+E0012,FIR0012,Forged Document,Recovered evidence related to Land Grabbing case at Mahabubnagar. Details: Forged Document analyzed by forensics.,Officer44,2025-01-24
+E0013,FIR0013,CCTV Footage,Recovered evidence related to Sexual Harassment case at Medak. Details: CCTV Footage analyzed by forensics.,Officer116,2025-07-27
+E0014,FIR0014,Fingerprint Report,Recovered evidence related to Robbery case at Jogulamba Gadwal. Details: Fingerprint Report analyzed by forensics.,Officer98,2025-03-14
+E0015,FIR0015,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Medak. Details: Recovered Gold Ornament analyzed by forensics.,Officer53,2025-01-31
+E0016,FIR0016,Fingerprint Report,Recovered evidence related to Narcotics case at Nalgonda. Details: Fingerprint Report analyzed by forensics.,Officer39,2026-04-25
+E0017,FIR0017,Mobile Phone CDR Copy,Recovered evidence related to Extortion case at Jangaon. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer73,2026-04-18
+E0018,FIR0018,Forged Document,Recovered evidence related to Vehicle Theft case at Jangaon. Details: Forged Document analyzed by forensics.,Officer37,2026-03-15
+E0019,FIR0019,CCTV Footage,Recovered evidence related to Robbery case at Peddapalli. Details: CCTV Footage analyzed by forensics.,Officer50,2025-07-08
+E0020,FIR0020,Forged Document,Recovered evidence related to Public Nuisance case at Nalgonda. Details: Forged Document analyzed by forensics.,Officer83,2025-08-01
+E0021,FIR0021,CCTV Footage,Recovered evidence related to Kidnapping case at Jogulamba Gadwal. Details: CCTV Footage analyzed by forensics.,Officer55,2025-09-30
+E0022,FIR0022,Recovered Gold Ornament,Recovered evidence related to Narcotics case at Khammam. Details: Recovered Gold Ornament analyzed by forensics.,Officer75,2025-07-16
+E0023,FIR0023,Forged Document,Recovered evidence related to Cyber Crime case at Rajanna Sircilla. Details: Forged Document analyzed by forensics.,Officer54,2025-02-01
+E0024,FIR0024,Fingerprint Report,Recovered evidence related to Domestic Violence case at Hanamkonda. Details: Fingerprint Report analyzed by forensics.,Officer70,2025-09-16
+E0025,FIR0025,Mobile Phone CDR Copy,Recovered evidence related to Sexual Harassment case at Jangaon. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer34,2025-11-12
+E0026,FIR0026,CCTV Footage,Recovered evidence related to Sexual Harassment case at Medchal-Malkajgiri. Details: CCTV Footage analyzed by forensics.,Officer54,2025-10-17
+E0027,FIR0027,Mobile Phone CDR Copy,Recovered evidence related to Gambling case at Kumuram Bheem Asifabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer60,2026-05-29
+E0028,FIR0028,Recovered Gold Ornament,Recovered evidence related to Burglary case at Vikarabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer91,2025-12-02
+E0029,FIR0029,CCTV Footage,Recovered evidence related to Burglary case at Vikarabad. Details: CCTV Footage analyzed by forensics.,Officer101,2025-05-16
+E0030,FIR0030,Mobile Phone CDR Copy,Recovered evidence related to Kidnapping case at Hanamkonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer116,2025-08-26
+E0031,FIR0031,Mobile Phone CDR Copy,Recovered evidence related to Land Grabbing case at Jogulamba Gadwal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer90,2026-07-04
+E0032,FIR0032,Fingerprint Report,Recovered evidence related to Fraud case at Hanamkonda. Details: Fingerprint Report analyzed by forensics.,Officer87,2025-03-24
+E0033,FIR0033,Weapon of Offence,Recovered evidence related to Land Grabbing case at Narayanpet. Details: Weapon of Offence analyzed by forensics.,Officer83,2026-07-21
+E0034,FIR0034,CCTV Footage,Recovered evidence related to Riot case at Hyderabad. Details: CCTV Footage analyzed by forensics.,Officer115,2025-04-17
+E0035,FIR0035,Forged Document,Recovered evidence related to Murder case at Mulugu. Details: Forged Document analyzed by forensics.,Officer39,2026-04-11
+E0036,FIR0036,Forged Document,Recovered evidence related to Burglary case at Nirmal. Details: Forged Document analyzed by forensics.,Officer64,2025-06-23
+E0037,FIR0037,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer100,2025-02-15
+E0038,FIR0038,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Wanaparthy. Details: Recovered Gold Ornament analyzed by forensics.,Officer95,2025-10-14
+E0039,FIR0039,Forged Document,Recovered evidence related to Extortion case at Suryapet. Details: Forged Document analyzed by forensics.,Officer87,2025-01-07
+E0040,FIR0040,Fingerprint Report,Recovered evidence related to Public Nuisance case at Warangal. Details: Fingerprint Report analyzed by forensics.,Officer60,2026-06-22
+E0041,FIR0041,Fingerprint Report,Recovered evidence related to Riot case at Jayashankar Bhupalpally. Details: Fingerprint Report analyzed by forensics.,Officer86,2025-11-29
+E0042,FIR0042,Forged Document,Recovered evidence related to Domestic Violence case at Sangareddy. Details: Forged Document analyzed by forensics.,Officer40,2026-06-30
+E0043,FIR0043,Weapon of Offence,Recovered evidence related to Arson case at Kumuram Bheem Asifabad. Details: Weapon of Offence analyzed by forensics.,Officer78,2025-03-07
+E0044,FIR0044,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Nagarkurnool. Details: Recovered Gold Ornament analyzed by forensics.,Officer57,2025-06-09
+E0045,FIR0045,CCTV Footage,Recovered evidence related to Domestic Violence case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer85,2025-08-13
+E0046,FIR0046,Forged Document,Recovered evidence related to Theft case at Nizamabad. Details: Forged Document analyzed by forensics.,Officer52,2026-03-25
+E0047,FIR0047,CCTV Footage,Recovered evidence related to Arson case at Jagtial. Details: CCTV Footage analyzed by forensics.,Officer111,2025-06-01
+E0048,FIR0048,Recovered Gold Ornament,Recovered evidence related to Extortion case at Nizamabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer77,2026-06-21
+E0049,FIR0049,Mobile Phone CDR Copy,Recovered evidence related to Domestic Violence case at Narayanpet. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer96,2026-05-07
+E0050,FIR0050,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer96,2025-11-15
+E0051,FIR0051,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Nizamabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer69,2026-07-02
+E0052,FIR0052,Mobile Phone CDR Copy,Recovered evidence related to Extortion case at Wanaparthy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer95,2025-11-28
+E0053,FIR0053,Recovered Gold Ornament,Recovered evidence related to Public Nuisance case at Jangaon. Details: Recovered Gold Ornament analyzed by forensics.,Officer94,2025-04-01
+E0054,FIR0054,Weapon of Offence,Recovered evidence related to Burglary case at Khammam. Details: Weapon of Offence analyzed by forensics.,Officer42,2026-02-03
+E0055,FIR0055,Weapon of Offence,Recovered evidence related to Riot case at Medak. Details: Weapon of Offence analyzed by forensics.,Officer116,2025-09-29
+E0056,FIR0056,Weapon of Offence,Recovered evidence related to Fraud case at Karimnagar. Details: Weapon of Offence analyzed by forensics.,Officer53,2025-08-03
+E0057,FIR0057,Forged Document,Recovered evidence related to Public Nuisance case at Hyderabad. Details: Forged Document analyzed by forensics.,Officer46,2025-03-03
+E0058,FIR0058,Fingerprint Report,Recovered evidence related to Extortion case at Sangareddy. Details: Fingerprint Report analyzed by forensics.,Officer41,2026-02-27
+E0059,FIR0059,Weapon of Offence,Recovered evidence related to Riot case at Kumuram Bheem Asifabad. Details: Weapon of Offence analyzed by forensics.,Officer57,2025-11-08
+E0060,FIR0060,CCTV Footage,Recovered evidence related to Extortion case at Jagtial. Details: CCTV Footage analyzed by forensics.,Officer68,2025-11-17
+E0061,FIR0061,Forged Document,Recovered evidence related to Kidnapping case at Jangaon. Details: Forged Document analyzed by forensics.,Officer59,2026-05-01
+E0062,FIR0062,Recovered Gold Ornament,Recovered evidence related to Sexual Harassment case at Sangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer41,2025-08-07
+E0063,FIR0063,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Mahabubnagar. Details: Recovered Gold Ornament analyzed by forensics.,Officer58,2026-04-20
+E0064,FIR0064,Weapon of Offence,Recovered evidence related to Arson case at Hanamkonda. Details: Weapon of Offence analyzed by forensics.,Officer103,2026-05-26
+E0065,FIR0065,Recovered Gold Ornament,Recovered evidence related to Gambling case at Kumuram Bheem Asifabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer38,2026-07-11
+E0066,FIR0066,Fingerprint Report,Recovered evidence related to Theft case at Jangaon. Details: Fingerprint Report analyzed by forensics.,Officer83,2025-03-19
+E0067,FIR0067,CCTV Footage,Recovered evidence related to Arson case at Nagarkurnool. Details: CCTV Footage analyzed by forensics.,Officer87,2025-12-31
+E0068,FIR0068,Mobile Phone CDR Copy,Recovered evidence related to Arson case at Yadadri Bhuvanagiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer90,2026-05-15
+E0069,FIR0069,Recovered Gold Ornament,Recovered evidence related to Riot case at Jagtial. Details: Recovered Gold Ornament analyzed by forensics.,Officer68,2025-02-15
+E0070,FIR0070,CCTV Footage,Recovered evidence related to Land Grabbing case at Nalgonda. Details: CCTV Footage analyzed by forensics.,Officer83,2026-04-02
+E0071,FIR0071,Forged Document,Recovered evidence related to Fraud case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer95,2026-02-06
+E0072,FIR0072,Fingerprint Report,Recovered evidence related to Sexual Harassment case at Nizamabad. Details: Fingerprint Report analyzed by forensics.,Officer107,2025-05-24
+E0073,FIR0073,Recovered Gold Ornament,Recovered evidence related to Murder case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer60,2025-09-11
+E0074,FIR0074,CCTV Footage,Recovered evidence related to Fraud case at Nizamabad. Details: CCTV Footage analyzed by forensics.,Officer34,2026-02-07
+E0075,FIR0075,Forged Document,Recovered evidence related to Vehicle Theft case at Nalgonda. Details: Forged Document analyzed by forensics.,Officer47,2026-01-06
+E0076,FIR0076,Mobile Phone CDR Copy,Recovered evidence related to Cyber Crime case at Wanaparthy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer82,2026-03-25
+E0077,FIR0077,Fingerprint Report,Recovered evidence related to Cyber Crime case at Mulugu. Details: Fingerprint Report analyzed by forensics.,Officer39,2025-05-04
+E0078,FIR0078,Recovered Gold Ornament,Recovered evidence related to Riot case at Wanaparthy. Details: Recovered Gold Ornament analyzed by forensics.,Officer82,2026-01-17
+E0079,FIR0079,Recovered Gold Ornament,Recovered evidence related to Burglary case at Khammam. Details: Recovered Gold Ornament analyzed by forensics.,Officer51,2026-05-12
+E0080,FIR0080,Recovered Gold Ornament,Recovered evidence related to Burglary case at Nalgonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer75,2026-04-26
+E0081,FIR0081,CCTV Footage,Recovered evidence related to Vehicle Theft case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer43,2025-10-16
+E0082,FIR0082,Recovered Gold Ornament,Recovered evidence related to Riot case at Mahabubabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer67,2025-09-07
+E0083,FIR0083,Recovered Gold Ornament,Recovered evidence related to Murder case at Medchal-Malkajgiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer63,2026-04-28
+E0084,FIR0084,Weapon of Offence,Recovered evidence related to Murder case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer102,2025-06-17
+E0085,FIR0085,CCTV Footage,Recovered evidence related to Domestic Violence case at Nagarkurnool. Details: CCTV Footage analyzed by forensics.,Officer104,2025-08-11
+E0086,FIR0086,CCTV Footage,Recovered evidence related to Fraud case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer85,2025-11-22
+E0087,FIR0087,Mobile Phone CDR Copy,Recovered evidence related to Kidnapping case at Jangaon. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer94,2025-09-16
+E0088,FIR0088,Forged Document,Recovered evidence related to Narcotics case at Narayanpet. Details: Forged Document analyzed by forensics.,Officer42,2026-04-09
+E0089,FIR0089,Recovered Gold Ornament,Recovered evidence related to Arson case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer38,2025-12-03
+E0090,FIR0090,Recovered Gold Ornament,Recovered evidence related to Land Grabbing case at Hyderabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer79,2026-02-25
+E0091,FIR0091,Mobile Phone CDR Copy,Recovered evidence related to Theft case at Rajanna Sircilla. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer63,2025-09-22
+E0092,FIR0092,Mobile Phone CDR Copy,Recovered evidence related to Fraud case at Vikarabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer107,2025-06-14
+E0093,FIR0093,Weapon of Offence,Recovered evidence related to Extortion case at Medak. Details: Weapon of Offence analyzed by forensics.,Officer97,2025-10-03
+E0094,FIR0094,CCTV Footage,Recovered evidence related to Vehicle Theft case at Jangaon. Details: CCTV Footage analyzed by forensics.,Officer33,2025-03-06
+E0095,FIR0095,Weapon of Offence,Recovered evidence related to Sexual Harassment case at Hyderabad. Details: Weapon of Offence analyzed by forensics.,Officer79,2025-07-27
+E0096,FIR0096,Forged Document,Recovered evidence related to Theft case at Suryapet. Details: Forged Document analyzed by forensics.,Officer108,2025-05-02
+E0097,FIR0097,Forged Document,Recovered evidence related to Fraud case at Adilabad. Details: Forged Document analyzed by forensics.,Officer100,2026-03-11
+E0098,FIR0098,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Hanamkonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer78,2025-07-02
+E0099,FIR0099,Weapon of Offence,Recovered evidence related to Land Grabbing case at Nizamabad. Details: Weapon of Offence analyzed by forensics.,Officer34,2025-07-14
+E0100,FIR0100,Fingerprint Report,Recovered evidence related to Kidnapping case at Bhadradri Kothagudem. Details: Fingerprint Report analyzed by forensics.,Officer74,2026-06-01
+E0101,FIR0101,Fingerprint Report,Recovered evidence related to Fraud case at Yadadri Bhuvanagiri. Details: Fingerprint Report analyzed by forensics.,Officer52,2025-06-22
+E0102,FIR0102,Forged Document,Recovered evidence related to Robbery case at Rajanna Sircilla. Details: Forged Document analyzed by forensics.,Officer44,2026-07-01
+E0103,FIR0103,Forged Document,Recovered evidence related to Robbery case at Siddipet. Details: Forged Document analyzed by forensics.,Officer98,2025-07-21
+E0104,FIR0104,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Mahabubnagar. Details: Recovered Gold Ornament analyzed by forensics.,Officer44,2026-03-07
+E0105,FIR0105,Recovered Gold Ornament,Recovered evidence related to Cyber Crime case at Suryapet. Details: Recovered Gold Ornament analyzed by forensics.,Officer66,2025-03-06
+E0106,FIR0106,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Nirmal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer50,2025-11-06
+E0107,FIR0107,Forged Document,Recovered evidence related to Domestic Violence case at Mancherial. Details: Forged Document analyzed by forensics.,Officer118,2026-03-11
+E0108,FIR0108,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Rajanna Sircilla. Details: Fingerprint Report analyzed by forensics.,Officer104,2025-07-05
+E0109,FIR0109,Mobile Phone CDR Copy,Recovered evidence related to Robbery case at Nagarkurnool. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer83,2026-04-26
+E0110,FIR0110,Weapon of Offence,Recovered evidence related to Arson case at Sangareddy. Details: Weapon of Offence analyzed by forensics.,Officer71,2026-03-31
+E0111,FIR0111,CCTV Footage,Recovered evidence related to Kidnapping case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer87,2025-07-28
+E0112,FIR0112,Weapon of Offence,Recovered evidence related to Public Nuisance case at Rangareddy. Details: Weapon of Offence analyzed by forensics.,Officer52,2026-03-09
+E0113,FIR0113,Fingerprint Report,Recovered evidence related to Public Nuisance case at Hanamkonda. Details: Fingerprint Report analyzed by forensics.,Officer108,2026-07-10
+E0114,FIR0114,Forged Document,Recovered evidence related to Burglary case at Hyderabad. Details: Forged Document analyzed by forensics.,Officer35,2025-04-26
+E0115,FIR0115,CCTV Footage,Recovered evidence related to Domestic Violence case at Hyderabad. Details: CCTV Footage analyzed by forensics.,Officer79,2025-02-17
+E0116,FIR0116,Weapon of Offence,Recovered evidence related to Land Grabbing case at Wanaparthy. Details: Weapon of Offence analyzed by forensics.,Officer81,2025-08-03
+E0117,FIR0117,Forged Document,Recovered evidence related to Arson case at Hyderabad. Details: Forged Document analyzed by forensics.,Officer79,2025-10-14
+E0118,FIR0118,Mobile Phone CDR Copy,Recovered evidence related to Riot case at Jayashankar Bhupalpally. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer114,2025-09-04
+E0119,FIR0119,Forged Document,Recovered evidence related to Vehicle Theft case at Narayanpet. Details: Forged Document analyzed by forensics.,Officer48,2025-10-29
+E0120,FIR0120,Forged Document,Recovered evidence related to Gambling case at Warangal. Details: Forged Document analyzed by forensics.,Officer60,2026-05-22
+E0121,FIR0121,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Sangareddy. Details: Fingerprint Report analyzed by forensics.,Officer95,2026-06-20
+E0122,FIR0122,Recovered Gold Ornament,Recovered evidence related to Gambling case at Jogulamba Gadwal. Details: Recovered Gold Ornament analyzed by forensics.,Officer37,2025-08-16
+E0123,FIR0123,CCTV Footage,Recovered evidence related to Vehicle Theft case at Adilabad. Details: CCTV Footage analyzed by forensics.,Officer120,2025-09-27
+E0124,FIR0124,Recovered Gold Ornament,Recovered evidence related to Riot case at Jangaon. Details: Recovered Gold Ornament analyzed by forensics.,Officer117,2025-10-20
+E0125,FIR0125,Forged Document,Recovered evidence related to Riot case at Khammam. Details: Forged Document analyzed by forensics.,Officer51,2026-04-24
+E0126,FIR0126,Fingerprint Report,Recovered evidence related to Murder case at Rajanna Sircilla. Details: Fingerprint Report analyzed by forensics.,Officer103,2025-07-22
+E0127,FIR0127,Mobile Phone CDR Copy,Recovered evidence related to Burglary case at Adilabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer38,2025-09-12
+E0128,FIR0128,Forged Document,Recovered evidence related to Assault case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer82,2026-04-28
+E0129,FIR0129,Recovered Gold Ornament,Recovered evidence related to Fraud case at Bhadradri Kothagudem. Details: Recovered Gold Ornament analyzed by forensics.,Officer74,2025-06-07
+E0130,FIR0130,CCTV Footage,Recovered evidence related to Domestic Violence case at Narayanpet. Details: CCTV Footage analyzed by forensics.,Officer99,2025-10-11
+E0131,FIR0131,CCTV Footage,Recovered evidence related to Riot case at Hanamkonda. Details: CCTV Footage analyzed by forensics.,Officer119,2026-03-22
+E0132,FIR0132,Fingerprint Report,Recovered evidence related to Riot case at Warangal. Details: Fingerprint Report analyzed by forensics.,Officer60,2026-02-16
+E0133,FIR0133,Weapon of Offence,Recovered evidence related to Theft case at Peddapalli. Details: Weapon of Offence analyzed by forensics.,Officer88,2025-07-09
+E0134,FIR0134,Forged Document,Recovered evidence related to Gambling case at Kamareddy. Details: Forged Document analyzed by forensics.,Officer45,2026-01-16
+E0135,FIR0135,CCTV Footage,Recovered evidence related to Riot case at Adilabad. Details: CCTV Footage analyzed by forensics.,Officer38,2025-09-24
+E0136,FIR0136,Weapon of Offence,Recovered evidence related to Fraud case at Jayashankar Bhupalpally. Details: Weapon of Offence analyzed by forensics.,Officer114,2025-04-27
+E0137,FIR0137,Mobile Phone CDR Copy,Recovered evidence related to Kidnapping case at Hyderabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer103,2026-06-15
+E0138,FIR0138,Recovered Gold Ornament,Recovered evidence related to Gambling case at Mahabubnagar. Details: Recovered Gold Ornament analyzed by forensics.,Officer44,2026-05-18
+E0139,FIR0139,Forged Document,Recovered evidence related to Assault case at Warangal. Details: Forged Document analyzed by forensics.,Officer50,2025-06-10
+E0140,FIR0140,Weapon of Offence,Recovered evidence related to Public Nuisance case at Kamareddy. Details: Weapon of Offence analyzed by forensics.,Officer90,2025-01-12
+E0141,FIR0141,Recovered Gold Ornament,Recovered evidence related to Riot case at Peddapalli. Details: Recovered Gold Ornament analyzed by forensics.,Officer94,2025-08-25
+E0142,FIR0142,Recovered Gold Ornament,Recovered evidence related to Domestic Violence case at Hanamkonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer97,2025-03-05
+E0143,FIR0143,Fingerprint Report,Recovered evidence related to Assault case at Suryapet. Details: Fingerprint Report analyzed by forensics.,Officer66,2025-02-10
+E0144,FIR0144,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Yadadri Bhuvanagiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer53,2026-04-22
+E0145,FIR0145,Recovered Gold Ornament,Recovered evidence related to Sexual Harassment case at Jogulamba Gadwal. Details: Recovered Gold Ornament analyzed by forensics.,Officer35,2025-07-26
+E0146,FIR0146,CCTV Footage,Recovered evidence related to Fraud case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer87,2026-01-12
+E0147,FIR0147,Forged Document,Recovered evidence related to Theft case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer89,2025-10-09
+E0148,FIR0148,CCTV Footage,Recovered evidence related to Public Nuisance case at Nirmal. Details: CCTV Footage analyzed by forensics.,Officer50,2026-01-14
+E0149,FIR0149,Fingerprint Report,Recovered evidence related to Murder case at Nirmal. Details: Fingerprint Report analyzed by forensics.,Officer50,2026-03-17
+E0150,FIR0150,Mobile Phone CDR Copy,Recovered evidence related to Fraud case at Yadadri Bhuvanagiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer110,2025-11-28
+E0151,FIR0151,Forged Document,Recovered evidence related to Assault case at Rangareddy. Details: Forged Document analyzed by forensics.,Officer56,2026-05-27
+E0152,FIR0152,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Hanamkonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer108,2026-02-13
+E0153,FIR0153,Forged Document,Recovered evidence related to Domestic Violence case at Mahabubabad. Details: Forged Document analyzed by forensics.,Officer71,2026-07-09
+E0154,FIR0154,Forged Document,Recovered evidence related to Gambling case at Nagarkurnool. Details: Forged Document analyzed by forensics.,Officer57,2026-02-01
+E0155,FIR0155,Weapon of Offence,Recovered evidence related to Murder case at Kamareddy. Details: Weapon of Offence analyzed by forensics.,Officer120,2026-04-09
+E0156,FIR0156,Forged Document,Recovered evidence related to Robbery case at Warangal. Details: Forged Document analyzed by forensics.,Officer114,2025-09-17
+E0157,FIR0157,Weapon of Offence,Recovered evidence related to Domestic Violence case at Karimnagar. Details: Weapon of Offence analyzed by forensics.,Officer47,2025-01-12
+E0158,FIR0158,CCTV Footage,Recovered evidence related to Riot case at Medchal-Malkajgiri. Details: CCTV Footage analyzed by forensics.,Officer63,2025-03-12
+E0159,FIR0159,Fingerprint Report,Recovered evidence related to Murder case at Nizamabad. Details: Fingerprint Report analyzed by forensics.,Officer49,2025-03-14
+E0160,FIR0160,CCTV Footage,Recovered evidence related to Sexual Harassment case at Mahabubabad. Details: CCTV Footage analyzed by forensics.,Officer71,2025-07-10
+E0161,FIR0161,Weapon of Offence,Recovered evidence related to Public Nuisance case at Medak. Details: Weapon of Offence analyzed by forensics.,Officer116,2025-12-10
+E0162,FIR0162,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Narayanpet. Details: Recovered Gold Ornament analyzed by forensics.,Officer48,2026-04-15
+E0163,FIR0163,Forged Document,Recovered evidence related to Murder case at Siddipet. Details: Forged Document analyzed by forensics.,Officer46,2025-09-15
+E0164,FIR0164,Forged Document,Recovered evidence related to Robbery case at Peddapalli. Details: Forged Document analyzed by forensics.,Officer56,2026-02-03
+E0165,FIR0165,CCTV Footage,Recovered evidence related to Murder case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer74,2025-09-18
+E0166,FIR0166,Recovered Gold Ornament,Recovered evidence related to Assault case at Nizamabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer116,2025-07-13
+E0167,FIR0167,CCTV Footage,Recovered evidence related to Burglary case at Mulugu. Details: CCTV Footage analyzed by forensics.,Officer39,2025-12-06
+E0168,FIR0168,Recovered Gold Ornament,Recovered evidence related to Burglary case at Hanamkonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer49,2025-11-09
+E0169,FIR0169,CCTV Footage,Recovered evidence related to Narcotics case at Peddapalli. Details: CCTV Footage analyzed by forensics.,Officer54,2025-04-18
+E0170,FIR0170,Recovered Gold Ornament,Recovered evidence related to Gambling case at Nagarkurnool. Details: Recovered Gold Ornament analyzed by forensics.,Officer110,2025-10-20
+E0171,FIR0171,Weapon of Offence,Recovered evidence related to Public Nuisance case at Hyderabad. Details: Weapon of Offence analyzed by forensics.,Officer115,2026-01-21
+E0172,FIR0172,Weapon of Offence,Recovered evidence related to Land Grabbing case at Warangal. Details: Weapon of Offence analyzed by forensics.,Officer109,2025-04-03
+E0173,FIR0173,Weapon of Offence,Recovered evidence related to Sexual Harassment case at Rajanna Sircilla. Details: Weapon of Offence analyzed by forensics.,Officer88,2025-12-30
+E0174,FIR0174,Weapon of Offence,Recovered evidence related to Kidnapping case at Rajanna Sircilla. Details: Weapon of Offence analyzed by forensics.,Officer104,2026-05-19
+E0175,FIR0175,Weapon of Offence,Recovered evidence related to Gambling case at Kamareddy. Details: Weapon of Offence analyzed by forensics.,Officer96,2025-10-29
+E0176,FIR0176,Weapon of Offence,Recovered evidence related to Public Nuisance case at Khammam. Details: Weapon of Offence analyzed by forensics.,Officer76,2025-08-31
+E0177,FIR0177,Fingerprint Report,Recovered evidence related to Burglary case at Suryapet. Details: Fingerprint Report analyzed by forensics.,Officer66,2026-02-17
+E0178,FIR0178,Fingerprint Report,Recovered evidence related to Gambling case at Vikarabad. Details: Fingerprint Report analyzed by forensics.,Officer114,2025-03-16
+E0179,FIR0179,Forged Document,Recovered evidence related to Burglary case at Suryapet. Details: Forged Document analyzed by forensics.,Officer66,2025-02-01
+E0180,FIR0180,Recovered Gold Ornament,Recovered evidence related to Public Nuisance case at Jagtial. Details: Recovered Gold Ornament analyzed by forensics.,Officer98,2026-06-30
+E0181,FIR0181,CCTV Footage,Recovered evidence related to Cyber Crime case at Kumuram Bheem Asifabad. Details: CCTV Footage analyzed by forensics.,Officer78,2026-04-01
+E0182,FIR0182,Mobile Phone CDR Copy,Recovered evidence related to Arson case at Hanamkonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer41,2025-02-09
+E0183,FIR0183,Weapon of Offence,Recovered evidence related to Kidnapping case at Narayanpet. Details: Weapon of Offence analyzed by forensics.,Officer57,2025-05-18
+E0184,FIR0184,Recovered Gold Ornament,Recovered evidence related to Burglary case at Hyderabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer79,2025-07-12
+E0185,FIR0185,CCTV Footage,Recovered evidence related to Robbery case at Wanaparthy. Details: CCTV Footage analyzed by forensics.,Officer82,2025-04-08
+E0186,FIR0186,Fingerprint Report,Recovered evidence related to Extortion case at Medak. Details: Fingerprint Report analyzed by forensics.,Officer116,2025-01-20
+E0187,FIR0187,CCTV Footage,Recovered evidence related to Theft case at Yadadri Bhuvanagiri. Details: CCTV Footage analyzed by forensics.,Officer114,2026-04-21
+E0188,FIR0188,CCTV Footage,Recovered evidence related to Gambling case at Vikarabad. Details: CCTV Footage analyzed by forensics.,Officer91,2025-11-19
+E0189,FIR0189,Mobile Phone CDR Copy,Recovered evidence related to Arson case at Mahabubabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer71,2025-04-14
+E0190,FIR0190,Fingerprint Report,Recovered evidence related to Gambling case at Medak. Details: Fingerprint Report analyzed by forensics.,Officer116,2025-05-01
+E0191,FIR0191,Mobile Phone CDR Copy,Recovered evidence related to Theft case at Warangal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer60,2025-01-26
+E0192,FIR0192,Recovered Gold Ornament,Recovered evidence related to Theft case at Hanamkonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer113,2026-02-19
+E0193,FIR0193,Fingerprint Report,Recovered evidence related to Public Nuisance case at Peddapalli. Details: Fingerprint Report analyzed by forensics.,Officer54,2026-07-06
+E0194,FIR0194,Forged Document,Recovered evidence related to Gambling case at Yadadri Bhuvanagiri. Details: Forged Document analyzed by forensics.,Officer67,2025-02-16
+E0195,FIR0195,Forged Document,Recovered evidence related to Public Nuisance case at Karimnagar. Details: Forged Document analyzed by forensics.,Officer78,2026-01-05
+E0196,FIR0196,Recovered Gold Ornament,Recovered evidence related to Domestic Violence case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer110,2025-12-08
+E0197,FIR0197,Forged Document,Recovered evidence related to Domestic Violence case at Hyderabad. Details: Forged Document analyzed by forensics.,Officer45,2026-06-01
+E0198,FIR0198,Mobile Phone CDR Copy,Recovered evidence related to Arson case at Wanaparthy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer82,2025-05-22
+E0199,FIR0199,Weapon of Offence,Recovered evidence related to Extortion case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer94,2025-09-02
+E0200,FIR0200,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Mahabubabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer49,2026-01-22
+E0201,FIR0201,Fingerprint Report,Recovered evidence related to Gambling case at Hanamkonda. Details: Fingerprint Report analyzed by forensics.,Officer70,2026-01-14
+E0202,FIR0202,Fingerprint Report,Recovered evidence related to Robbery case at Medchal-Malkajgiri. Details: Fingerprint Report analyzed by forensics.,Officer54,2025-04-24
+E0203,FIR0203,Recovered Gold Ornament,Recovered evidence related to Arson case at Narayanpet. Details: Recovered Gold Ornament analyzed by forensics.,Officer99,2025-11-04
+E0204,FIR0204,Fingerprint Report,Recovered evidence related to Land Grabbing case at Siddipet. Details: Fingerprint Report analyzed by forensics.,Officer53,2025-09-16
+E0205,FIR0205,Weapon of Offence,Recovered evidence related to Cyber Crime case at Peddapalli. Details: Weapon of Offence analyzed by forensics.,Officer36,2026-05-17
+E0206,FIR0206,Mobile Phone CDR Copy,Recovered evidence related to Burglary case at Khammam. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer70,2026-03-10
+E0207,FIR0207,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Wanaparthy. Details: Recovered Gold Ornament analyzed by forensics.,Officer95,2026-07-10
+E0208,FIR0208,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Vikarabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer32,2025-04-07
+E0209,FIR0209,Recovered Gold Ornament,Recovered evidence related to Cyber Crime case at Nalgonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer83,2025-06-25
+E0210,FIR0210,Forged Document,Recovered evidence related to Assault case at Vikarabad. Details: Forged Document analyzed by forensics.,Officer109,2026-04-24
+E0211,FIR0211,Forged Document,Recovered evidence related to Cyber Crime case at Nirmal. Details: Forged Document analyzed by forensics.,Officer59,2025-06-02
+E0212,FIR0212,CCTV Footage,Recovered evidence related to Murder case at Mulugu. Details: CCTV Footage analyzed by forensics.,Officer46,2025-11-19
+E0213,FIR0213,Forged Document,Recovered evidence related to Burglary case at Medak. Details: Forged Document analyzed by forensics.,Officer72,2025-04-01
+E0214,FIR0214,Recovered Gold Ornament,Recovered evidence related to Narcotics case at Mulugu. Details: Recovered Gold Ornament analyzed by forensics.,Officer39,2025-09-26
+E0215,FIR0215,Mobile Phone CDR Copy,Recovered evidence related to Murder case at Siddipet. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer79,2026-07-16
+E0216,FIR0216,CCTV Footage,Recovered evidence related to Murder case at Hanamkonda. Details: CCTV Footage analyzed by forensics.,Officer57,2025-02-18
+E0217,FIR0217,Forged Document,Recovered evidence related to Kidnapping case at Medchal-Malkajgiri. Details: Forged Document analyzed by forensics.,Officer63,2025-02-13
+E0218,FIR0218,Weapon of Offence,Recovered evidence related to Narcotics case at Mahabubnagar. Details: Weapon of Offence analyzed by forensics.,Officer44,2025-08-25
+E0219,FIR0219,CCTV Footage,Recovered evidence related to Gambling case at Vikarabad. Details: CCTV Footage analyzed by forensics.,Officer109,2025-04-28
+E0220,FIR0220,CCTV Footage,Recovered evidence related to Assault case at Karimnagar. Details: CCTV Footage analyzed by forensics.,Officer47,2025-12-08
+E0221,FIR0221,Forged Document,Recovered evidence related to Fraud case at Jayashankar Bhupalpally. Details: Forged Document analyzed by forensics.,Officer86,2026-03-03
+E0222,FIR0222,CCTV Footage,Recovered evidence related to Fraud case at Narayanpet. Details: CCTV Footage analyzed by forensics.,Officer99,2025-10-04
+E0223,FIR0223,CCTV Footage,Recovered evidence related to Kidnapping case at Karimnagar. Details: CCTV Footage analyzed by forensics.,Officer93,2025-06-16
+E0224,FIR0224,Mobile Phone CDR Copy,Recovered evidence related to Robbery case at Nirmal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer32,2025-04-01
+E0225,FIR0225,Recovered Gold Ornament,Recovered evidence related to Fraud case at Jogulamba Gadwal. Details: Recovered Gold Ornament analyzed by forensics.,Officer55,2026-06-22
+E0226,FIR0226,CCTV Footage,Recovered evidence related to Robbery case at Medchal-Malkajgiri. Details: CCTV Footage analyzed by forensics.,Officer54,2025-05-07
+E0227,FIR0227,Mobile Phone CDR Copy,Recovered evidence related to Kidnapping case at Mahabubabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer67,2025-05-13
+E0228,FIR0228,Forged Document,Recovered evidence related to Riot case at Nirmal. Details: Forged Document analyzed by forensics.,Officer50,2025-11-12
+E0229,FIR0229,CCTV Footage,Recovered evidence related to Narcotics case at Narayanpet. Details: CCTV Footage analyzed by forensics.,Officer62,2025-07-02
+E0230,FIR0230,CCTV Footage,Recovered evidence related to Riot case at Narayanpet. Details: CCTV Footage analyzed by forensics.,Officer85,2025-04-22
+E0231,FIR0231,Recovered Gold Ornament,Recovered evidence related to Cyber Crime case at Nizamabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer34,2025-12-06
+E0232,FIR0232,Mobile Phone CDR Copy,Recovered evidence related to Murder case at Sangareddy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer41,2025-05-09
+E0233,FIR0233,Recovered Gold Ornament,Recovered evidence related to Gambling case at Jogulamba Gadwal. Details: Recovered Gold Ornament analyzed by forensics.,Officer90,2025-09-03
+E0234,FIR0234,Forged Document,Recovered evidence related to Cyber Crime case at Karimnagar. Details: Forged Document analyzed by forensics.,Officer53,2025-04-10
+E0235,FIR0235,Fingerprint Report,Recovered evidence related to Sexual Harassment case at Nagarkurnool. Details: Fingerprint Report analyzed by forensics.,Officer105,2026-07-18
+E0236,FIR0236,Fingerprint Report,Recovered evidence related to Land Grabbing case at Medchal-Malkajgiri. Details: Fingerprint Report analyzed by forensics.,Officer54,2025-10-11
+E0237,FIR0237,Weapon of Offence,Recovered evidence related to Burglary case at Nizamabad. Details: Weapon of Offence analyzed by forensics.,Officer69,2025-10-12
+E0238,FIR0238,Forged Document,Recovered evidence related to Riot case at Peddapalli. Details: Forged Document analyzed by forensics.,Officer74,2026-05-18
+E0239,FIR0239,Fingerprint Report,Recovered evidence related to Assault case at Narayanpet. Details: Fingerprint Report analyzed by forensics.,Officer118,2025-04-23
+E0240,FIR0240,Recovered Gold Ornament,Recovered evidence related to Extortion case at Sangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer41,2025-04-06
+E0241,FIR0241,Weapon of Offence,Recovered evidence related to Murder case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer47,2026-05-09
+E0242,FIR0242,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Bhadradri Kothagudem. Details: Fingerprint Report analyzed by forensics.,Officer85,2025-06-09
+E0243,FIR0243,Fingerprint Report,Recovered evidence related to Sexual Harassment case at Nagarkurnool. Details: Fingerprint Report analyzed by forensics.,Officer105,2025-06-12
+E0244,FIR0244,Forged Document,Recovered evidence related to Narcotics case at Vikarabad. Details: Forged Document analyzed by forensics.,Officer65,2025-03-18
+E0245,FIR0245,Fingerprint Report,Recovered evidence related to Domestic Violence case at Adilabad. Details: Fingerprint Report analyzed by forensics.,Officer38,2025-02-16
+E0246,FIR0246,Recovered Gold Ornament,Recovered evidence related to Extortion case at Rajanna Sircilla. Details: Recovered Gold Ornament analyzed by forensics.,Officer104,2025-06-12
+E0247,FIR0247,Mobile Phone CDR Copy,Recovered evidence related to Narcotics case at Vikarabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer109,2025-12-28
+E0248,FIR0248,Recovered Gold Ornament,Recovered evidence related to Burglary case at Rangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer34,2026-06-07
+E0249,FIR0249,Fingerprint Report,Recovered evidence related to Sexual Harassment case at Narayanpet. Details: Fingerprint Report analyzed by forensics.,Officer96,2025-11-12
+E0250,FIR0250,Fingerprint Report,Recovered evidence related to Robbery case at Narayanpet. Details: Fingerprint Report analyzed by forensics.,Officer112,2025-08-18
+E0251,FIR0251,Fingerprint Report,Recovered evidence related to Murder case at Jangaon. Details: Fingerprint Report analyzed by forensics.,Officer86,2025-01-10
+E0252,FIR0252,Recovered Gold Ornament,Recovered evidence related to Gambling case at Jangaon. Details: Recovered Gold Ornament analyzed by forensics.,Officer66,2026-01-25
+E0253,FIR0253,Forged Document,Recovered evidence related to Riot case at Karimnagar. Details: Forged Document analyzed by forensics.,Officer57,2025-01-04
+E0254,FIR0254,Weapon of Offence,Recovered evidence related to Cyber Crime case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer91,2026-03-26
+E0255,FIR0255,Weapon of Offence,Recovered evidence related to Domestic Violence case at Mahabubnagar. Details: Weapon of Offence analyzed by forensics.,Officer44,2026-01-13
+E0256,FIR0256,Forged Document,Recovered evidence related to Riot case at Vikarabad. Details: Forged Document analyzed by forensics.,Officer44,2025-08-10
+E0257,FIR0257,Fingerprint Report,Recovered evidence related to Domestic Violence case at Nalgonda. Details: Fingerprint Report analyzed by forensics.,Officer59,2025-08-22
+E0258,FIR0258,Recovered Gold Ornament,Recovered evidence related to Arson case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer110,2025-11-02
+E0259,FIR0259,Weapon of Offence,Recovered evidence related to Vehicle Theft case at Suryapet. Details: Weapon of Offence analyzed by forensics.,Officer85,2025-09-05
+E0260,FIR0260,CCTV Footage,Recovered evidence related to Cyber Crime case at Khammam. Details: CCTV Footage analyzed by forensics.,Officer70,2025-05-18
+E0261,FIR0261,Forged Document,Recovered evidence related to Cyber Crime case at Adilabad. Details: Forged Document analyzed by forensics.,Officer110,2025-11-17
+E0262,FIR0262,CCTV Footage,Recovered evidence related to Riot case at Jayashankar Bhupalpally. Details: CCTV Footage analyzed by forensics.,Officer52,2025-04-21
+E0263,FIR0263,Recovered Gold Ornament,Recovered evidence related to Gambling case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer97,2026-05-13
+E0264,FIR0264,Fingerprint Report,Recovered evidence related to Extortion case at Rangareddy. Details: Fingerprint Report analyzed by forensics.,Officer58,2025-03-13
+E0265,FIR0265,Fingerprint Report,Recovered evidence related to Fraud case at Peddapalli. Details: Fingerprint Report analyzed by forensics.,Officer98,2026-02-16
+E0266,FIR0266,Forged Document,Recovered evidence related to Domestic Violence case at Peddapalli. Details: Forged Document analyzed by forensics.,Officer112,2026-02-11
+E0267,FIR0267,Fingerprint Report,Recovered evidence related to Cyber Crime case at Nagarkurnool. Details: Fingerprint Report analyzed by forensics.,Officer57,2026-03-31
+E0268,FIR0268,Recovered Gold Ornament,Recovered evidence related to Domestic Violence case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer120,2026-02-07
+E0269,FIR0269,Recovered Gold Ornament,Recovered evidence related to Theft case at Yadadri Bhuvanagiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer116,2025-06-11
+E0270,FIR0270,Fingerprint Report,Recovered evidence related to Murder case at Mulugu. Details: Fingerprint Report analyzed by forensics.,Officer39,2026-04-20
+E0271,FIR0271,Forged Document,Recovered evidence related to Narcotics case at Warangal. Details: Forged Document analyzed by forensics.,Officer69,2025-09-16
+E0272,FIR0272,Mobile Phone CDR Copy,Recovered evidence related to Cyber Crime case at Adilabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer100,2025-03-01
+E0273,FIR0273,Forged Document,Recovered evidence related to Cyber Crime case at Peddapalli. Details: Forged Document analyzed by forensics.,Officer61,2025-03-24
+E0274,FIR0274,CCTV Footage,Recovered evidence related to Fraud case at Jagtial. Details: CCTV Footage analyzed by forensics.,Officer42,2025-03-21
+E0275,FIR0275,CCTV Footage,Recovered evidence related to Kidnapping case at Mahabubnagar. Details: CCTV Footage analyzed by forensics.,Officer88,2026-07-14
+E0276,FIR0276,Recovered Gold Ornament,Recovered evidence related to Public Nuisance case at Rangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer56,2026-02-07
+E0277,FIR0277,Forged Document,Recovered evidence related to Burglary case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer95,2025-04-16
+E0278,FIR0278,Forged Document,Recovered evidence related to Public Nuisance case at Kamareddy. Details: Forged Document analyzed by forensics.,Officer95,2026-05-09
+E0279,FIR0279,CCTV Footage,Recovered evidence related to Riot case at Medchal-Malkajgiri. Details: CCTV Footage analyzed by forensics.,Officer63,2025-05-09
+E0280,FIR0280,Weapon of Offence,Recovered evidence related to Public Nuisance case at Bhadradri Kothagudem. Details: Weapon of Offence analyzed by forensics.,Officer87,2025-10-30
+E0281,FIR0281,Weapon of Offence,Recovered evidence related to Murder case at Mulugu. Details: Weapon of Offence analyzed by forensics.,Officer80,2025-06-05
+E0282,FIR0282,Forged Document,Recovered evidence related to Sexual Harassment case at Yadadri Bhuvanagiri. Details: Forged Document analyzed by forensics.,Officer52,2026-03-11
+E0283,FIR0283,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Warangal. Details: Fingerprint Report analyzed by forensics.,Officer96,2025-09-14
+E0284,FIR0284,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer96,2025-02-14
+E0285,FIR0285,Mobile Phone CDR Copy,Recovered evidence related to Public Nuisance case at Kamareddy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer113,2025-04-21
+E0286,FIR0286,CCTV Footage,Recovered evidence related to Gambling case at Khammam. Details: CCTV Footage analyzed by forensics.,Officer42,2026-04-26
+E0287,FIR0287,Mobile Phone CDR Copy,Recovered evidence related to Burglary case at Jangaon. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer94,2025-07-08
+E0288,FIR0288,Fingerprint Report,Recovered evidence related to Gambling case at Bhadradri Kothagudem. Details: Fingerprint Report analyzed by forensics.,Officer74,2025-08-27
+E0289,FIR0289,Fingerprint Report,Recovered evidence related to Robbery case at Rangareddy. Details: Fingerprint Report analyzed by forensics.,Officer35,2025-11-10
+E0290,FIR0290,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Kumuram Bheem Asifabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer84,2026-01-11
+E0291,FIR0291,Fingerprint Report,Recovered evidence related to Burglary case at Nalgonda. Details: Fingerprint Report analyzed by forensics.,Officer39,2025-02-27
+E0292,FIR0292,Weapon of Offence,Recovered evidence related to Arson case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer71,2025-12-14
+E0293,FIR0293,CCTV Footage,Recovered evidence related to Gambling case at Bhadradri Kothagudem. Details: CCTV Footage analyzed by forensics.,Officer87,2026-07-11
+E0294,FIR0294,Weapon of Offence,Recovered evidence related to Gambling case at Nalgonda. Details: Weapon of Offence analyzed by forensics.,Officer105,2026-05-26
+E0295,FIR0295,Weapon of Offence,Recovered evidence related to Burglary case at Jagtial. Details: Weapon of Offence analyzed by forensics.,Officer58,2025-06-08
+E0296,FIR0296,Mobile Phone CDR Copy,Recovered evidence related to Domestic Violence case at Rajanna Sircilla. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer71,2025-02-12
+E0297,FIR0297,Fingerprint Report,Recovered evidence related to Kidnapping case at Khammam. Details: Fingerprint Report analyzed by forensics.,Officer70,2025-10-27
+E0298,FIR0298,Fingerprint Report,Recovered evidence related to Narcotics case at Siddipet. Details: Fingerprint Report analyzed by forensics.,Officer74,2025-09-09
+E0299,FIR0299,Mobile Phone CDR Copy,Recovered evidence related to Gambling case at Adilabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer100,2025-01-18
+E0300,FIR0300,Mobile Phone CDR Copy,Recovered evidence related to Cyber Crime case at Sangareddy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer75,2025-12-16
+E0301,FIR0301,CCTV Footage,Recovered evidence related to Kidnapping case at Jayashankar Bhupalpally. Details: CCTV Footage analyzed by forensics.,Officer114,2026-06-08
+E0302,FIR0302,Recovered Gold Ornament,Recovered evidence related to Theft case at Mahabubabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer71,2025-09-16
+E0303,FIR0303,Mobile Phone CDR Copy,Recovered evidence related to Fraud case at Hanamkonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer75,2025-02-04
+E0304,FIR0304,Weapon of Offence,Recovered evidence related to Fraud case at Nirmal. Details: Weapon of Offence analyzed by forensics.,Officer50,2025-07-03
+E0305,FIR0305,Weapon of Offence,Recovered evidence related to Assault case at Khammam. Details: Weapon of Offence analyzed by forensics.,Officer42,2026-04-30
+E0306,FIR0306,Recovered Gold Ornament,Recovered evidence related to Riot case at Sangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer116,2025-01-24
+E0307,FIR0307,Recovered Gold Ornament,Recovered evidence related to Assault case at Sangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer51,2025-08-20
+E0308,FIR0308,Fingerprint Report,Recovered evidence related to Murder case at Wanaparthy. Details: Fingerprint Report analyzed by forensics.,Officer82,2025-05-27
+E0309,FIR0309,Mobile Phone CDR Copy,Recovered evidence related to Robbery case at Hyderabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer115,2025-02-18
+E0310,FIR0310,CCTV Footage,Recovered evidence related to Gambling case at Narayanpet. Details: CCTV Footage analyzed by forensics.,Officer99,2026-05-16
+E0311,FIR0311,Mobile Phone CDR Copy,Recovered evidence related to Extortion case at Nizamabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer42,2025-10-24
+E0312,FIR0312,Mobile Phone CDR Copy,Recovered evidence related to Extortion case at Kumuram Bheem Asifabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer87,2025-09-21
+E0313,FIR0313,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Medak. Details: Recovered Gold Ornament analyzed by forensics.,Officer116,2025-02-27
+E0314,FIR0314,CCTV Footage,Recovered evidence related to Murder case at Karimnagar. Details: CCTV Footage analyzed by forensics.,Officer39,2025-08-24
+E0315,FIR0315,Forged Document,Recovered evidence related to Fraud case at Mancherial. Details: Forged Document analyzed by forensics.,Officer118,2025-04-26
+E0316,FIR0316,Forged Document,Recovered evidence related to Arson case at Adilabad. Details: Forged Document analyzed by forensics.,Officer106,2025-05-05
+E0317,FIR0317,Weapon of Offence,Recovered evidence related to Robbery case at Medak. Details: Weapon of Offence analyzed by forensics.,Officer116,2025-09-26
+E0318,FIR0318,Weapon of Offence,Recovered evidence related to Land Grabbing case at Kamareddy. Details: Weapon of Offence analyzed by forensics.,Officer53,2025-01-31
+E0319,FIR0319,Mobile Phone CDR Copy,Recovered evidence related to Land Grabbing case at Siddipet. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer42,2025-07-10
+E0320,FIR0320,Mobile Phone CDR Copy,Recovered evidence related to Assault case at Jogulamba Gadwal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer90,2025-02-14
+E0321,FIR0321,Weapon of Offence,Recovered evidence related to Arson case at Jayashankar Bhupalpally. Details: Weapon of Offence analyzed by forensics.,Officer56,2025-05-13
+E0322,FIR0322,Weapon of Offence,Recovered evidence related to Sexual Harassment case at Medchal-Malkajgiri. Details: Weapon of Offence analyzed by forensics.,Officer63,2025-08-27
+E0323,FIR0323,Recovered Gold Ornament,Recovered evidence related to Fraud case at Jagtial. Details: Recovered Gold Ornament analyzed by forensics.,Officer80,2025-11-10
+E0324,FIR0324,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Warangal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer73,2026-02-06
+E0325,FIR0325,Weapon of Offence,Recovered evidence related to Arson case at Wanaparthy. Details: Weapon of Offence analyzed by forensics.,Officer89,2025-06-01
+E0326,FIR0326,Recovered Gold Ornament,Recovered evidence related to Burglary case at Rangareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer102,2026-02-03
+E0327,FIR0327,Weapon of Offence,Recovered evidence related to Cyber Crime case at Bhadradri Kothagudem. Details: Weapon of Offence analyzed by forensics.,Officer59,2025-07-22
+E0328,FIR0328,Fingerprint Report,Recovered evidence related to Theft case at Vikarabad. Details: Fingerprint Report analyzed by forensics.,Officer109,2025-05-13
+E0329,FIR0329,Recovered Gold Ornament,Recovered evidence related to Robbery case at Jangaon. Details: Recovered Gold Ornament analyzed by forensics.,Officer94,2025-06-30
+E0330,FIR0330,Mobile Phone CDR Copy,Recovered evidence related to Kidnapping case at Jagtial. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer68,2026-04-15
+E0331,FIR0331,Recovered Gold Ornament,Recovered evidence related to Riot case at Jogulamba Gadwal. Details: Recovered Gold Ornament analyzed by forensics.,Officer55,2026-02-12
+E0332,FIR0332,Forged Document,Recovered evidence related to Riot case at Hanamkonda. Details: Forged Document analyzed by forensics.,Officer47,2026-05-21
+E0333,FIR0333,CCTV Footage,Recovered evidence related to Land Grabbing case at Karimnagar. Details: CCTV Footage analyzed by forensics.,Officer47,2025-07-25
+E0334,FIR0334,Fingerprint Report,Recovered evidence related to Burglary case at Warangal. Details: Fingerprint Report analyzed by forensics.,Officer96,2025-05-03
+E0335,FIR0335,Recovered Gold Ornament,Recovered evidence related to Extortion case at Kumuram Bheem Asifabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer78,2025-06-15
+E0336,FIR0336,Recovered Gold Ornament,Recovered evidence related to Public Nuisance case at Wanaparthy. Details: Recovered Gold Ornament analyzed by forensics.,Officer82,2025-08-07
+E0337,FIR0337,Fingerprint Report,Recovered evidence related to Theft case at Narayanpet. Details: Fingerprint Report analyzed by forensics.,Officer107,2026-05-02
+E0338,FIR0338,Weapon of Offence,Recovered evidence related to Burglary case at Vikarabad. Details: Weapon of Offence analyzed by forensics.,Officer91,2025-05-28
+E0339,FIR0339,Weapon of Offence,Recovered evidence related to Robbery case at Sangareddy. Details: Weapon of Offence analyzed by forensics.,Officer37,2026-06-06
+E0340,FIR0340,Recovered Gold Ornament,Recovered evidence related to Theft case at Narayanpet. Details: Recovered Gold Ornament analyzed by forensics.,Officer35,2025-12-21
+E0341,FIR0341,Weapon of Offence,Recovered evidence related to Gambling case at Jogulamba Gadwal. Details: Weapon of Offence analyzed by forensics.,Officer37,2026-05-11
+E0342,FIR0342,CCTV Footage,Recovered evidence related to Kidnapping case at Medchal-Malkajgiri. Details: CCTV Footage analyzed by forensics.,Officer54,2026-03-16
+E0343,FIR0343,Recovered Gold Ornament,Recovered evidence related to Robbery case at Rajanna Sircilla. Details: Recovered Gold Ornament analyzed by forensics.,Officer95,2025-09-04
+E0344,FIR0344,CCTV Footage,Recovered evidence related to Robbery case at Warangal. Details: CCTV Footage analyzed by forensics.,Officer106,2026-01-05
+E0345,FIR0345,CCTV Footage,Recovered evidence related to Sexual Harassment case at Nizamabad. Details: CCTV Footage analyzed by forensics.,Officer34,2025-06-04
+E0346,FIR0346,Mobile Phone CDR Copy,Recovered evidence related to Public Nuisance case at Medak. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer69,2025-08-03
+E0347,FIR0347,Mobile Phone CDR Copy,Recovered evidence related to Theft case at Yadadri Bhuvanagiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer109,2026-05-14
+E0348,FIR0348,CCTV Footage,Recovered evidence related to Cyber Crime case at Warangal. Details: CCTV Footage analyzed by forensics.,Officer47,2025-05-30
+E0349,FIR0349,Forged Document,Recovered evidence related to Narcotics case at Kumuram Bheem Asifabad. Details: Forged Document analyzed by forensics.,Officer84,2026-05-08
+E0350,FIR0350,Fingerprint Report,Recovered evidence related to Domestic Violence case at Bhadradri Kothagudem. Details: Fingerprint Report analyzed by forensics.,Officer87,2025-11-09
+E0351,FIR0351,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Yadadri Bhuvanagiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer38,2025-05-06
+E0352,FIR0352,Mobile Phone CDR Copy,Recovered evidence related to Public Nuisance case at Jogulamba Gadwal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer35,2025-03-23
+E0353,FIR0353,Recovered Gold Ornament,Recovered evidence related to Burglary case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer60,2025-06-15
+E0354,FIR0354,Forged Document,Recovered evidence related to Arson case at Warangal. Details: Forged Document analyzed by forensics.,Officer86,2026-01-21
+E0355,FIR0355,Forged Document,Recovered evidence related to Extortion case at Yadadri Bhuvanagiri. Details: Forged Document analyzed by forensics.,Officer59,2026-03-16
+E0356,FIR0356,Recovered Gold Ornament,Recovered evidence related to Narcotics case at Karimnagar. Details: Recovered Gold Ornament analyzed by forensics.,Officer53,2025-03-07
+E0357,FIR0357,CCTV Footage,Recovered evidence related to Burglary case at Siddipet. Details: CCTV Footage analyzed by forensics.,Officer69,2025-02-02
+E0358,FIR0358,Mobile Phone CDR Copy,Recovered evidence related to Extortion case at Medak. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer116,2025-08-21
+E0359,FIR0359,Mobile Phone CDR Copy,Recovered evidence related to Domestic Violence case at Medchal-Malkajgiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer46,2025-05-19
+E0360,FIR0360,Fingerprint Report,Recovered evidence related to Land Grabbing case at Mulugu. Details: Fingerprint Report analyzed by forensics.,Officer88,2026-06-04
+E0361,FIR0361,Forged Document,Recovered evidence related to Extortion case at Yadadri Bhuvanagiri. Details: Forged Document analyzed by forensics.,Officer35,2025-03-30
+E0362,FIR0362,Recovered Gold Ornament,Recovered evidence related to Robbery case at Hyderabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer103,2026-01-11
+E0363,FIR0363,Weapon of Offence,Recovered evidence related to Riot case at Rajanna Sircilla. Details: Weapon of Offence analyzed by forensics.,Officer84,2025-08-25
+E0364,FIR0364,Fingerprint Report,Recovered evidence related to Murder case at Suryapet. Details: Fingerprint Report analyzed by forensics.,Officer75,2026-06-06
+E0365,FIR0365,CCTV Footage,Recovered evidence related to Kidnapping case at Wanaparthy. Details: CCTV Footage analyzed by forensics.,Officer82,2026-04-30
+E0366,FIR0366,CCTV Footage,Recovered evidence related to Arson case at Mancherial. Details: CCTV Footage analyzed by forensics.,Officer73,2025-12-18
+E0367,FIR0367,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Suryapet. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer66,2025-11-23
+E0368,FIR0368,Fingerprint Report,Recovered evidence related to Theft case at Narayanpet. Details: Fingerprint Report analyzed by forensics.,Officer48,2026-07-13
+E0369,FIR0369,Fingerprint Report,Recovered evidence related to Theft case at Rajanna Sircilla. Details: Fingerprint Report analyzed by forensics.,Officer42,2025-11-06
+E0370,FIR0370,Mobile Phone CDR Copy,Recovered evidence related to Fraud case at Bhadradri Kothagudem. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer87,2025-06-21
+E0371,FIR0371,CCTV Footage,Recovered evidence related to Assault case at Jayashankar Bhupalpally. Details: CCTV Footage analyzed by forensics.,Officer56,2025-11-16
+E0372,FIR0372,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Medchal-Malkajgiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer55,2026-06-13
+E0373,FIR0373,Mobile Phone CDR Copy,Recovered evidence related to Theft case at Hyderabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer79,2025-03-21
+E0374,FIR0374,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Mancherial. Details: Fingerprint Report analyzed by forensics.,Officer64,2025-04-20
+E0375,FIR0375,Mobile Phone CDR Copy,Recovered evidence related to Arson case at Hanamkonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer97,2025-12-10
+E0376,FIR0376,Fingerprint Report,Recovered evidence related to Gambling case at Mahabubabad. Details: Fingerprint Report analyzed by forensics.,Officer62,2026-04-04
+E0377,FIR0377,Mobile Phone CDR Copy,Recovered evidence related to Riot case at Mahabubnagar. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer58,2025-11-05
+E0378,FIR0378,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Rajanna Sircilla. Details: Recovered Gold Ornament analyzed by forensics.,Officer49,2026-05-19
+E0379,FIR0379,Recovered Gold Ornament,Recovered evidence related to Burglary case at Jogulamba Gadwal. Details: Recovered Gold Ornament analyzed by forensics.,Officer93,2025-01-28
+E0380,FIR0380,Recovered Gold Ornament,Recovered evidence related to Vehicle Theft case at Rajanna Sircilla. Details: Recovered Gold Ornament analyzed by forensics.,Officer104,2025-08-16
+E0381,FIR0381,Fingerprint Report,Recovered evidence related to Kidnapping case at Jagtial. Details: Fingerprint Report analyzed by forensics.,Officer68,2026-06-06
+E0382,FIR0382,Weapon of Offence,Recovered evidence related to Sexual Harassment case at Vikarabad. Details: Weapon of Offence analyzed by forensics.,Officer65,2026-06-05
+E0383,FIR0383,Fingerprint Report,Recovered evidence related to Fraud case at Jangaon. Details: Fingerprint Report analyzed by forensics.,Officer52,2025-02-03
+E0384,FIR0384,Fingerprint Report,Recovered evidence related to Land Grabbing case at Nagarkurnool. Details: Fingerprint Report analyzed by forensics.,Officer57,2025-02-05
+E0385,FIR0385,Fingerprint Report,Recovered evidence related to Robbery case at Jagtial. Details: Fingerprint Report analyzed by forensics.,Officer68,2026-04-23
+E0386,FIR0386,Weapon of Offence,Recovered evidence related to Vehicle Theft case at Siddipet. Details: Weapon of Offence analyzed by forensics.,Officer70,2026-01-05
+E0387,FIR0387,Forged Document,Recovered evidence related to Arson case at Vikarabad. Details: Forged Document analyzed by forensics.,Officer34,2025-03-19
+E0388,FIR0388,Recovered Gold Ornament,Recovered evidence related to Land Grabbing case at Nirmal. Details: Recovered Gold Ornament analyzed by forensics.,Officer50,2025-11-05
+E0389,FIR0389,Forged Document,Recovered evidence related to Land Grabbing case at Nagarkurnool. Details: Forged Document analyzed by forensics.,Officer107,2026-02-06
+E0390,FIR0390,Fingerprint Report,Recovered evidence related to Cyber Crime case at Mahabubabad. Details: Fingerprint Report analyzed by forensics.,Officer46,2025-04-27
+E0391,FIR0391,Fingerprint Report,Recovered evidence related to Murder case at Wanaparthy. Details: Fingerprint Report analyzed by forensics.,Officer95,2025-09-22
+E0392,FIR0392,Forged Document,Recovered evidence related to Narcotics case at Nirmal. Details: Forged Document analyzed by forensics.,Officer50,2026-03-17
+E0393,FIR0393,CCTV Footage,Recovered evidence related to Theft case at Warangal. Details: CCTV Footage analyzed by forensics.,Officer108,2025-11-14
+E0394,FIR0394,Weapon of Offence,Recovered evidence related to Gambling case at Kumuram Bheem Asifabad. Details: Weapon of Offence analyzed by forensics.,Officer43,2025-04-01
+E0395,FIR0395,CCTV Footage,Recovered evidence related to Theft case at Nirmal. Details: CCTV Footage analyzed by forensics.,Officer113,2025-03-03
+E0396,FIR0396,Mobile Phone CDR Copy,Recovered evidence related to Public Nuisance case at Khammam. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer76,2025-12-26
+E0397,FIR0397,Fingerprint Report,Recovered evidence related to Land Grabbing case at Mahabubnagar. Details: Fingerprint Report analyzed by forensics.,Officer44,2026-03-22
+E0398,FIR0398,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Mulugu. Details: Fingerprint Report analyzed by forensics.,Officer39,2025-09-13
+E0399,FIR0399,Mobile Phone CDR Copy,Recovered evidence related to Narcotics case at Hyderabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer115,2025-09-17
+E0400,FIR0400,Recovered Gold Ornament,Recovered evidence related to Assault case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer60,2025-04-05
+E0401,FIR0401,Mobile Phone CDR Copy,Recovered evidence related to Fraud case at Kamareddy. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer73,2026-04-08
+E0402,FIR0402,Mobile Phone CDR Copy,Recovered evidence related to Assault case at Hanamkonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer54,2025-09-12
+E0403,FIR0403,CCTV Footage,Recovered evidence related to Robbery case at Nirmal. Details: CCTV Footage analyzed by forensics.,Officer106,2026-03-23
+E0404,FIR0404,CCTV Footage,Recovered evidence related to Sexual Harassment case at Mahabubnagar. Details: CCTV Footage analyzed by forensics.,Officer120,2026-01-20
+E0405,FIR0405,Forged Document,Recovered evidence related to Extortion case at Mahabubnagar. Details: Forged Document analyzed by forensics.,Officer58,2026-06-16
+E0406,FIR0406,Weapon of Offence,Recovered evidence related to Sexual Harassment case at Kamareddy. Details: Weapon of Offence analyzed by forensics.,Officer111,2026-03-19
+E0407,FIR0407,Recovered Gold Ornament,Recovered evidence related to Theft case at Hanamkonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer114,2025-07-19
+E0408,FIR0408,CCTV Footage,Recovered evidence related to Narcotics case at Warangal. Details: CCTV Footage analyzed by forensics.,Officer107,2026-04-02
+E0409,FIR0409,Weapon of Offence,Recovered evidence related to Land Grabbing case at Bhadradri Kothagudem. Details: Weapon of Offence analyzed by forensics.,Officer87,2025-05-13
+E0410,FIR0410,Weapon of Offence,Recovered evidence related to Assault case at Adilabad. Details: Weapon of Offence analyzed by forensics.,Officer110,2025-06-21
+E0411,FIR0411,Recovered Gold Ornament,Recovered evidence related to Extortion case at Mahabubabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer71,2025-04-12
+E0412,FIR0412,Mobile Phone CDR Copy,Recovered evidence related to Cyber Crime case at Jogulamba Gadwal. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer35,2026-06-19
+E0413,FIR0413,Recovered Gold Ornament,Recovered evidence related to Cyber Crime case at Suryapet. Details: Recovered Gold Ornament analyzed by forensics.,Officer66,2025-05-02
+E0414,FIR0414,Weapon of Offence,Recovered evidence related to Murder case at Hyderabad. Details: Weapon of Offence analyzed by forensics.,Officer92,2025-10-04
+E0415,FIR0415,Fingerprint Report,Recovered evidence related to Vehicle Theft case at Yadadri Bhuvanagiri. Details: Fingerprint Report analyzed by forensics.,Officer103,2026-04-09
+E0416,FIR0416,Forged Document,Recovered evidence related to Extortion case at Karimnagar. Details: Forged Document analyzed by forensics.,Officer34,2026-04-02
+E0417,FIR0417,Weapon of Offence,Recovered evidence related to Narcotics case at Jayashankar Bhupalpally. Details: Weapon of Offence analyzed by forensics.,Officer52,2025-05-14
+E0418,FIR0418,Recovered Gold Ornament,Recovered evidence related to Cyber Crime case at Hanamkonda. Details: Recovered Gold Ornament analyzed by forensics.,Officer47,2026-05-09
+E0419,FIR0419,Mobile Phone CDR Copy,Recovered evidence related to Cyber Crime case at Nalgonda. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer59,2025-06-17
+E0420,FIR0420,Weapon of Offence,Recovered evidence related to Land Grabbing case at Medchal-Malkajgiri. Details: Weapon of Offence analyzed by forensics.,Officer54,2025-07-02
+E0421,FIR0421,Weapon of Offence,Recovered evidence related to Burglary case at Yadadri Bhuvanagiri. Details: Weapon of Offence analyzed by forensics.,Officer99,2025-06-12
+E0422,FIR0422,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Medak. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer116,2026-03-17
+E0423,FIR0423,Forged Document,Recovered evidence related to Vehicle Theft case at Jagtial. Details: Forged Document analyzed by forensics.,Officer56,2025-03-12
+E0424,FIR0424,Forged Document,Recovered evidence related to Gambling case at Hanamkonda. Details: Forged Document analyzed by forensics.,Officer35,2025-12-10
+E0425,FIR0425,CCTV Footage,Recovered evidence related to Robbery case at Kumuram Bheem Asifabad. Details: CCTV Footage analyzed by forensics.,Officer109,2026-04-08
+E0426,FIR0426,Recovered Gold Ornament,Recovered evidence related to Assault case at Medchal-Malkajgiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer63,2025-07-25
+E0427,FIR0427,Weapon of Offence,Recovered evidence related to Assault case at Hanamkonda. Details: Weapon of Offence analyzed by forensics.,Officer50,2025-03-21
+E0428,FIR0428,Weapon of Offence,Recovered evidence related to Sexual Harassment case at Narayanpet. Details: Weapon of Offence analyzed by forensics.,Officer57,2026-07-23
+E0429,FIR0429,Fingerprint Report,Recovered evidence related to Robbery case at Jagtial. Details: Fingerprint Report analyzed by forensics.,Officer99,2025-08-15
+E0430,FIR0430,Mobile Phone CDR Copy,Recovered evidence related to Robbery case at Khammam. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer42,2026-04-20
+E0431,FIR0431,Recovered Gold Ornament,Recovered evidence related to Narcotics case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer38,2025-12-14
+E0432,FIR0432,Mobile Phone CDR Copy,Recovered evidence related to Theft case at Peddapalli. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer36,2026-06-18
+E0433,FIR0433,Weapon of Offence,Recovered evidence related to Assault case at Kamareddy. Details: Weapon of Offence analyzed by forensics.,Officer58,2026-06-21
+E0434,FIR0434,Mobile Phone CDR Copy,Recovered evidence related to Assault case at Mulugu. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer39,2026-01-19
+E0435,FIR0435,Forged Document,Recovered evidence related to Assault case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer89,2026-06-17
+E0436,FIR0436,CCTV Footage,Recovered evidence related to Gambling case at Mancherial. Details: CCTV Footage analyzed by forensics.,Officer102,2025-01-09
+E0437,FIR0437,Weapon of Offence,Recovered evidence related to Riot case at Hanamkonda. Details: Weapon of Offence analyzed by forensics.,Officer37,2025-06-04
+E0438,FIR0438,Mobile Phone CDR Copy,Recovered evidence related to Murder case at Nagarkurnool. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer57,2025-06-14
+E0439,FIR0439,Forged Document,Recovered evidence related to Domestic Violence case at Peddapalli. Details: Forged Document analyzed by forensics.,Officer45,2025-03-04
+E0440,FIR0440,CCTV Footage,Recovered evidence related to Sexual Harassment case at Vikarabad. Details: CCTV Footage analyzed by forensics.,Officer107,2026-06-03
+E0441,FIR0441,Recovered Gold Ornament,Recovered evidence related to Burglary case at Nagarkurnool. Details: Recovered Gold Ornament analyzed by forensics.,Officer57,2025-09-30
+E0442,FIR0442,Forged Document,Recovered evidence related to Gambling case at Hyderabad. Details: Forged Document analyzed by forensics.,Officer115,2025-12-16
+E0443,FIR0443,Recovered Gold Ornament,Recovered evidence related to Extortion case at Siddipet. Details: Recovered Gold Ornament analyzed by forensics.,Officer73,2026-06-22
+E0444,FIR0444,Recovered Gold Ornament,Recovered evidence related to Domestic Violence case at Adilabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer120,2025-12-26
+E0445,FIR0445,Mobile Phone CDR Copy,Recovered evidence related to Vehicle Theft case at Jayashankar Bhupalpally. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer52,2025-01-17
+E0446,FIR0446,CCTV Footage,Recovered evidence related to Theft case at Nirmal. Details: CCTV Footage analyzed by forensics.,Officer117,2025-04-18
+E0447,FIR0447,Recovered Gold Ornament,Recovered evidence related to Theft case at Mahabubabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer71,2025-02-26
+E0448,FIR0448,Weapon of Offence,Recovered evidence related to Burglary case at Karimnagar. Details: Weapon of Offence analyzed by forensics.,Officer43,2026-06-04
+E0449,FIR0449,Recovered Gold Ornament,Recovered evidence related to Robbery case at Medchal-Malkajgiri. Details: Recovered Gold Ornament analyzed by forensics.,Officer35,2026-04-12
+E0450,FIR0450,Fingerprint Report,Recovered evidence related to Kidnapping case at Mahabubabad. Details: Fingerprint Report analyzed by forensics.,Officer67,2025-12-05
+E0451,FIR0451,Weapon of Offence,Recovered evidence related to Kidnapping case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer94,2026-03-02
+E0452,FIR0452,Fingerprint Report,Recovered evidence related to Burglary case at Nizamabad. Details: Fingerprint Report analyzed by forensics.,Officer95,2025-03-16
+E0453,FIR0453,Forged Document,Recovered evidence related to Murder case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer89,2026-06-28
+E0454,FIR0454,Fingerprint Report,Recovered evidence related to Burglary case at Siddipet. Details: Fingerprint Report analyzed by forensics.,Officer94,2025-10-12
+E0455,FIR0455,CCTV Footage,Recovered evidence related to Assault case at Adilabad. Details: CCTV Footage analyzed by forensics.,Officer38,2025-01-18
+E0456,FIR0456,Mobile Phone CDR Copy,Recovered evidence related to Assault case at Jagtial. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer47,2026-04-09
+E0457,FIR0457,Weapon of Offence,Recovered evidence related to Narcotics case at Mahabubabad. Details: Weapon of Offence analyzed by forensics.,Officer71,2025-12-20
+E0458,FIR0458,Mobile Phone CDR Copy,Recovered evidence related to Domestic Violence case at Medchal-Malkajgiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer63,2026-05-13
+E0459,FIR0459,CCTV Footage,Recovered evidence related to Land Grabbing case at Nagarkurnool. Details: CCTV Footage analyzed by forensics.,Officer105,2025-11-15
+E0460,FIR0460,Fingerprint Report,Recovered evidence related to Sexual Harassment case at Narayanpet. Details: Fingerprint Report analyzed by forensics.,Officer48,2026-04-07
+E0461,FIR0461,Recovered Gold Ornament,Recovered evidence related to Assault case at Rajanna Sircilla. Details: Recovered Gold Ornament analyzed by forensics.,Officer84,2026-01-06
+E0462,FIR0462,Mobile Phone CDR Copy,Recovered evidence related to Land Grabbing case at Peddapalli. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer63,2025-05-28
+E0463,FIR0463,CCTV Footage,Recovered evidence related to Domestic Violence case at Nalgonda. Details: CCTV Footage analyzed by forensics.,Officer42,2025-05-20
+E0464,FIR0464,Mobile Phone CDR Copy,Recovered evidence related to Arson case at Medchal-Malkajgiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer63,2025-03-19
+E0465,FIR0465,Forged Document,Recovered evidence related to Kidnapping case at Adilabad. Details: Forged Document analyzed by forensics.,Officer38,2025-04-01
+E0466,FIR0466,Recovered Gold Ornament,Recovered evidence related to Kidnapping case at Jagtial. Details: Recovered Gold Ornament analyzed by forensics.,Officer55,2025-03-13
+E0467,FIR0467,Fingerprint Report,Recovered evidence related to Public Nuisance case at Nalgonda. Details: Fingerprint Report analyzed by forensics.,Officer83,2025-11-11
+E0468,FIR0468,Forged Document,Recovered evidence related to Vehicle Theft case at Sangareddy. Details: Forged Document analyzed by forensics.,Officer77,2025-11-03
+E0469,FIR0469,Recovered Gold Ornament,Recovered evidence related to Extortion case at Mancherial. Details: Recovered Gold Ornament analyzed by forensics.,Officer118,2025-01-26
+E0470,FIR0470,Recovered Gold Ornament,Recovered evidence related to Arson case at Kamareddy. Details: Recovered Gold Ornament analyzed by forensics.,Officer39,2025-07-29
+E0471,FIR0471,Fingerprint Report,Recovered evidence related to Fraud case at Mancherial. Details: Fingerprint Report analyzed by forensics.,Officer118,2025-10-24
+E0472,FIR0472,Forged Document,Recovered evidence related to Robbery case at Sangareddy. Details: Forged Document analyzed by forensics.,Officer41,2026-05-08
+E0473,FIR0473,Mobile Phone CDR Copy,Recovered evidence related to Assault case at Suryapet. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer66,2025-07-10
+E0474,FIR0474,Recovered Gold Ornament,Recovered evidence related to Land Grabbing case at Nizamabad. Details: Recovered Gold Ornament analyzed by forensics.,Officer34,2025-05-25
+E0475,FIR0475,Forged Document,Recovered evidence related to Vehicle Theft case at Kumuram Bheem Asifabad. Details: Forged Document analyzed by forensics.,Officer33,2026-03-14
+E0476,FIR0476,Recovered Gold Ornament,Recovered evidence related to Domestic Violence case at Jagtial. Details: Recovered Gold Ornament analyzed by forensics.,Officer45,2026-01-25
+E0477,FIR0477,Mobile Phone CDR Copy,Recovered evidence related to Burglary case at Hyderabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer100,2025-01-15
+E0478,FIR0478,Fingerprint Report,Recovered evidence related to Cyber Crime case at Peddapalli. Details: Fingerprint Report analyzed by forensics.,Officer70,2026-03-26
+E0479,FIR0479,Recovered Gold Ornament,Recovered evidence related to Riot case at Karimnagar. Details: Recovered Gold Ornament analyzed by forensics.,Officer33,2025-08-08
+E0480,FIR0480,CCTV Footage,Recovered evidence related to Fraud case at Peddapalli. Details: CCTV Footage analyzed by forensics.,Officer102,2026-05-31
+E0481,FIR0481,Fingerprint Report,Recovered evidence related to Gambling case at Jogulamba Gadwal. Details: Fingerprint Report analyzed by forensics.,Officer35,2025-02-11
+E0482,FIR0482,Weapon of Offence,Recovered evidence related to Narcotics case at Jangaon. Details: Weapon of Offence analyzed by forensics.,Officer79,2025-12-25
+E0483,FIR0483,CCTV Footage,Recovered evidence related to Cyber Crime case at Adilabad. Details: CCTV Footage analyzed by forensics.,Officer38,2025-05-11
+E0484,FIR0484,Recovered Gold Ornament,Recovered evidence related to Narcotics case at Siddipet. Details: Recovered Gold Ornament analyzed by forensics.,Officer105,2025-04-01
+E0485,FIR0485,Mobile Phone CDR Copy,Recovered evidence related to Extortion case at Rajanna Sircilla. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer104,2025-12-06
+E0486,FIR0486,Forged Document,Recovered evidence related to Domestic Violence case at Hyderabad. Details: Forged Document analyzed by forensics.,Officer108,2025-12-21
+E0487,FIR0487,Mobile Phone CDR Copy,Recovered evidence related to Assault case at Jangaon. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer34,2026-06-15
+E0488,FIR0488,Recovered Gold Ornament,Recovered evidence related to Cyber Crime case at Warangal. Details: Recovered Gold Ornament analyzed by forensics.,Officer74,2025-03-14
+E0489,FIR0489,Fingerprint Report,Recovered evidence related to Narcotics case at Mahabubabad. Details: Fingerprint Report analyzed by forensics.,Officer62,2025-08-18
+E0490,FIR0490,Recovered Gold Ornament,Recovered evidence related to Robbery case at Mancherial. Details: Recovered Gold Ornament analyzed by forensics.,Officer49,2025-04-10
+E0491,FIR0491,Mobile Phone CDR Copy,Recovered evidence related to Murder case at Peddapalli. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer70,2025-08-11
+E0492,FIR0492,Mobile Phone CDR Copy,Recovered evidence related to Robbery case at Vikarabad. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer109,2026-04-23
+E0493,FIR0493,Mobile Phone CDR Copy,Recovered evidence related to Public Nuisance case at Yadadri Bhuvanagiri. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer84,2025-11-21
+E0494,FIR0494,CCTV Footage,Recovered evidence related to Assault case at Suryapet. Details: CCTV Footage analyzed by forensics.,Officer66,2025-04-18
+E0495,FIR0495,Mobile Phone CDR Copy,Recovered evidence related to Robbery case at Narayanpet. Details: Mobile Phone CDR Copy analyzed by forensics.,Officer54,2026-03-17
+E0496,FIR0496,Recovered Gold Ornament,Recovered evidence related to Fraud case at Bhadradri Kothagudem. Details: Recovered Gold Ornament analyzed by forensics.,Officer87,2025-03-29
+E0497,FIR0497,Recovered Gold Ornament,Recovered evidence related to Fraud case at Jayashankar Bhupalpally. Details: Recovered Gold Ornament analyzed by forensics.,Officer114,2025-10-02
+E0498,FIR0498,Forged Document,Recovered evidence related to Extortion case at Wanaparthy. Details: Forged Document analyzed by forensics.,Officer82,2025-12-18
+E0499,FIR0499,Weapon of Offence,Recovered evidence related to Arson case at Kumuram Bheem Asifabad. Details: Weapon of Offence analyzed by forensics.,Officer109,2025-09-10
+E0500,FIR0500,Fingerprint Report,Recovered evidence related to Murder case at Hyderabad. Details: Fingerprint Report analyzed by forensics.,Officer78,2025-03-04

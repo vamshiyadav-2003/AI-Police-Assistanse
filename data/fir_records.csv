@@ -1,0 +1,1001 @@
+FIR ID,Complaint ID,Victim Name,Crime Type,IPC/BNS Section,Incident Date,Location,Police Station,Officer,Status
+FIR0001,C0001,Laxman Rao,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-10-14,Peddapalli,Manthani PS,Officer41,Closed
+FIR0002,C0002,Suresh Somisetty,Robbery,BNS Section 309 - Robbery,2026-02-19,Khammam,Wyra PS,Officer76,Open
+FIR0003,C0003,Lakshmi Prabhakar,Burglary,BNS Section 331 - House-trespass,2026-05-15,Karimnagar,Karimnagar II Town PS,Officer69,Open
+FIR0004,C0004,Madhavi Sharma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-01-01,Bhadradri Kothagudem,Yellandu PS,Officer87,Open
+FIR0005,C0005,Sudhakar Kuruma,Assault,BNS Section 115 - Hurt,2025-03-18,Jayashankar Bhupalpally,Kataram PS,Officer56,Open
+FIR0006,C0006,Vijay Naidu,Kidnapping,BNS Section 137 - Kidnapping,2026-07-16,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0007,C0007,Vinay Venkat,Domestic Violence,BNS Section 85 - Domestic Violence,2025-09-21,Nalgonda,Nalgonda Town PS,Officer47,Under Investigation
+FIR0008,C0008,Kartik Venkat,Vehicle Theft,BNS Section 303 - Theft,2025-02-22,Kumuram Bheem Asifabad,Kagaznagar PS,Officer70,Chargesheet
+FIR0009,C0009,Preethi Prabhakar,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-01-10,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Chargesheet
+FIR0010,C0010,Rama Yadav,Vehicle Theft,BNS Section 303 - Theft,2025-04-25,Karimnagar,Karimnagar I Town PS,Officer91,Open
+FIR0011,C0011,Konda Karan,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-05-24,Mahabubabad,Kuravi PS,Officer71,Under Investigation
+FIR0012,C0012,Sandhya Gupta,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-01-18,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0013,C0013,Lakshmi Rao,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-25,Medak,Medak Town PS,Officer116,Under Investigation
+FIR0014,C0014,Krishna Chary,Robbery,BNS Section 309 - Robbery,2025-03-05,Jogulamba Gadwal,Gadwal Town PS,Officer98,Under Investigation
+FIR0015,C0015,Vikram Reddem,Vehicle Theft,BNS Section 303 - Theft,2025-01-28,Medak,Ramayampet PS,Officer53,Open
+FIR0016,C0016,Laxman Karan,Narcotics,NDPS Act Section 20 - Drug Possession,2026-04-18,Nalgonda,Devarakonda PS,Officer39,Open
+FIR0017,C0017,Arjun Choudhary,Extortion,BNS Section 308 - Extortion,2026-04-15,Jangaon,Station Ghanpur PS,Officer73,Under Investigation
+FIR0018,C0018,Chandra Verma,Vehicle Theft,BNS Section 303 - Theft,2026-03-10,Jangaon,Station Ghanpur PS,Officer37,Open
+FIR0019,C0019,Raghav Laxmi,Robbery,BNS Section 309 - Robbery,2025-07-02,Peddapalli,Ramagundam PS,Officer50,Open
+FIR0020,C0020,Shankar Nair,Public Nuisance,BNS Section 292 - Public Nuisance,2025-07-23,Nalgonda,Miryalaguda PS,Officer83,Under Investigation
+FIR0021,C0021,Laxman Joshi,Kidnapping,BNS Section 137 - Kidnapping,2025-09-23,Jogulamba Gadwal,Dharur PS,Officer55,Open
+FIR0022,C0022,Venkatesh Laxmi,Narcotics,NDPS Act Section 20 - Drug Possession,2025-07-06,Khammam,Wyra PS,Officer75,Under Investigation
+FIR0023,C0023,Sandeep Sharma,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-01-27,Rajanna Sircilla,Sircilla Town PS,Officer54,Under Investigation
+FIR0024,C0024,Harish Kalyani,Domestic Violence,BNS Section 85 - Domestic Violence,2025-09-10,Hanamkonda,Hanamkonda PS,Officer70,Chargesheet
+FIR0025,C0025,Gopal Singh,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-11-06,Jangaon,Palakurthy PS,Officer34,Open
+FIR0026,C0026,Swapna Kiran,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-10-13,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Open
+FIR0027,C0027,Sharada Prabhakar,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-19,Kumuram Bheem Asifabad,Kagaznagar PS,Officer60,Closed
+FIR0028,C0028,Madhavi Mudiraj,Burglary,BNS Section 331 - House-trespass,2025-11-23,Vikarabad,Vikarabad Town PS,Officer91,Under Investigation
+FIR0029,C0029,Sandhya Naidu,Burglary,BNS Section 331 - House-trespass,2025-05-07,Vikarabad,Tandur PS,Officer101,Open
+FIR0030,C0030,Mahesh Raju,Kidnapping,BNS Section 137 - Kidnapping,2025-08-23,Hanamkonda,Hanamkonda PS,Officer116,Under Investigation
+FIR0031,C0031,Konda Reddem,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-06-28,Jogulamba Gadwal,Gadwal Town PS,Officer90,Open
+FIR0032,C0032,Shankar Babu,Fraud,BNS Section 318 - Cheating,2025-03-15,Hanamkonda,Kazipet PS,Officer87,Chargesheet
+FIR0033,C0033,Vinay Venkat,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-07-12,Narayanpet,Makthal PS,Officer83,Under Investigation
+FIR0034,C0034,Radhika Reddy,Riot,BNS Section 189 - Rioting,2025-04-07,Hyderabad,Charminar PS,Officer115,Open
+FIR0035,C0035,Naveen Verma,Murder,BNS Section 103 - Murder,2026-04-04,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0036,C0036,Sai Reddem,Burglary,BNS Section 331 - House-trespass,2025-06-14,Nirmal,Bhainsa PS,Officer64,Under Investigation
+FIR0037,C0037,Kartik Patel,Kidnapping,BNS Section 137 - Kidnapping,2025-02-08,Adilabad,Bela PS,Officer100,Open
+FIR0038,C0038,Bhaskar Mudiraj,Vehicle Theft,BNS Section 303 - Theft,2025-10-12,Wanaparthy,Wanaparthy Town PS,Officer95,Closed
+FIR0039,C0039,Naveen Patel,Extortion,BNS Section 308 - Extortion,2024-12-31,Suryapet,Kodad PS,Officer87,Under Investigation
+FIR0040,C0040,Bharathi Reddy,Public Nuisance,BNS Section 292 - Public Nuisance,2026-06-16,Warangal,Mills Colony PS,Officer60,Open
+FIR0041,C0041,Sekhar Babu,Riot,BNS Section 189 - Rioting,2025-11-23,Jayashankar Bhupalpally,Mahadevpur PS,Officer86,Open
+FIR0042,C0042,Jagan Yadav,Domestic Violence,BNS Section 85 - Domestic Violence,2026-06-24,Sangareddy,Zaheerabad PS,Officer40,Under Investigation
+FIR0043,C0043,Kalyan Chary,Arson,BNS Section 326 - Mischief by Fire,2025-03-05,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Open
+FIR0044,C0044,Madhavi Kiran,Vehicle Theft,BNS Section 303 - Theft,2025-06-02,Nagarkurnool,Kollapur PS,Officer57,Under Investigation
+FIR0045,C0045,Vamshi Babu,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-12,Bhadradri Kothagudem,Kothagudem PS,Officer85,Under Investigation
+FIR0046,C0046,Kiran Khan,Theft,BNS Section 303 - Theft,2026-03-16,Nizamabad,Armoor PS,Officer52,Chargesheet
+FIR0047,C0047,Chandra Somisetty,Arson,BNS Section 326 - Mischief by Fire,2025-05-25,Jagtial,Jagtial Town PS,Officer111,Open
+FIR0048,C0048,Venkatesh Joshi,Extortion,BNS Section 308 - Extortion,2026-06-15,Nizamabad,Armoor PS,Officer77,Open
+FIR0049,C0049,Lakshmi Kuruma,Domestic Violence,BNS Section 85 - Domestic Violence,2026-05-06,Narayanpet,Narayanpet Town PS,Officer96,Open
+FIR0050,C0050,Preethi Venkat,Vehicle Theft,BNS Section 303 - Theft,2025-11-12,Warangal,Subedari PS,Officer96,Under Investigation
+FIR0051,C0051,Kalyan Rao,Vehicle Theft,BNS Section 303 - Theft,2026-06-22,Nizamabad,Nizamabad Town PS,Officer69,Under Investigation
+FIR0052,C0052,Laxman Chary,Extortion,BNS Section 308 - Extortion,2025-11-23,Wanaparthy,Wanaparthy Town PS,Officer95,Under Investigation
+FIR0053,C0053,Krishna Karan,Public Nuisance,BNS Section 292 - Public Nuisance,2025-03-28,Jangaon,Jangaon Town PS,Officer94,Under Investigation
+FIR0054,C0054,Satish Verma,Burglary,BNS Section 331 - House-trespass,2026-01-27,Khammam,Sathupally PS,Officer42,Open
+FIR0055,C0055,Bharathi Yadav,Riot,BNS Section 189 - Rioting,2025-09-23,Medak,Medak Town PS,Officer116,Closed
+FIR0056,C0056,Narendra Goud,Fraud,BNS Section 318 - Cheating,2025-07-29,Karimnagar,Karimnagar III Town PS,Officer53,Open
+FIR0057,C0057,Kartik Raju,Public Nuisance,BNS Section 292 - Public Nuisance,2025-02-25,Hyderabad,Punjagutta PS,Officer46,Open
+FIR0058,C0058,Srinivas Joshi,Extortion,BNS Section 308 - Extortion,2026-02-26,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0059,C0059,Ravi Reddem,Riot,BNS Section 189 - Rioting,2025-10-30,Kumuram Bheem Asifabad,Kagaznagar PS,Officer57,Open
+FIR0060,C0060,Venkatesh Dutt,Extortion,BNS Section 308 - Extortion,2025-11-10,Jagtial,Metpally PS,Officer68,Open
+FIR0061,C0061,Narendra Prabhakar,Kidnapping,BNS Section 137 - Kidnapping,2026-04-25,Jangaon,Station Ghanpur PS,Officer59,Under Investigation
+FIR0062,C0062,Shankar Chary,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-28,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0063,C0063,Mahesh Reddem,Vehicle Theft,BNS Section 303 - Theft,2026-04-14,Mahabubnagar,Devarkadra PS,Officer58,Under Investigation
+FIR0064,C0064,Krishna Sharma,Arson,BNS Section 326 - Mischief by Fire,2026-05-16,Hanamkonda,Kazipet PS,Officer103,Open
+FIR0065,C0065,Mohan Mudiraj,Gambling,Telangana Gaming Act - Illegal Gambling,2026-07-09,Kumuram Bheem Asifabad,Sirpur PS,Officer38,Open
+FIR0066,C0066,Mahesh Kiran,Theft,BNS Section 303 - Theft,2025-03-18,Jangaon,Station Ghanpur PS,Officer83,Open
+FIR0067,C0067,Chandra Goud,Arson,BNS Section 326 - Mischief by Fire,2025-12-22,Nagarkurnool,Nagarkurnool Town PS,Officer87,Under Investigation
+FIR0068,C0068,Preethi Babu,Arson,BNS Section 326 - Mischief by Fire,2026-05-08,Yadadri Bhuvanagiri,Alair PS,Officer90,Open
+FIR0069,C0069,Pradeep Sharma,Riot,BNS Section 189 - Rioting,2025-02-12,Jagtial,Metpally PS,Officer68,Closed
+FIR0070,C0070,Prasad Patel,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-03-24,Nalgonda,Miryalaguda PS,Officer83,Under Investigation
+FIR0071,C0071,Kartik Goud,Fraud,BNS Section 318 - Cheating,2026-02-04,Wanaparthy,Wanaparthy Town PS,Officer95,Under Investigation
+FIR0072,C0072,Sai Prabhakar,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-05-23,Nizamabad,Nizamabad Town PS,Officer107,Chargesheet
+FIR0073,C0073,Anitha Saini,Murder,BNS Section 103 - Murder,2025-09-08,Warangal,Mills Colony PS,Officer60,Open
+FIR0074,C0074,Gopal Verma,Fraud,BNS Section 318 - Cheating,2026-02-05,Nizamabad,Bodhan PS,Officer34,Open
+FIR0075,C0075,Krishna Yadav,Vehicle Theft,BNS Section 303 - Theft,2025-12-28,Nalgonda,Nalgonda Town PS,Officer47,Open
+FIR0076,C0076,Bhaskar Goud,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-20,Wanaparthy,Pebbair PS,Officer82,Open
+FIR0077,C0077,Rama Yadav,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-04-28,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0078,C0078,Harish Yadav,Riot,BNS Section 189 - Rioting,2026-01-13,Wanaparthy,Pebbair PS,Officer82,Under Investigation
+FIR0079,C0079,Praveen Verma,Burglary,BNS Section 331 - House-trespass,2026-05-11,Khammam,Sathupally PS,Officer51,Under Investigation
+FIR0080,C0080,Arjun Naidu,Burglary,BNS Section 331 - House-trespass,2026-04-21,Nalgonda,Devarakonda PS,Officer75,Closed
+FIR0081,C0081,Laxman Prabhakar,Vehicle Theft,BNS Section 303 - Theft,2025-10-15,Bhadradri Kothagudem,Kothagudem PS,Officer43,Open
+FIR0082,C0082,Kalyan Mudiraj,Riot,BNS Section 189 - Rioting,2025-08-31,Mahabubabad,Mahabubabad Town PS,Officer67,Open
+FIR0083,C0083,Narendra Patel,Murder,BNS Section 103 - Murder,2026-04-25,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0084,C0084,Naveen Saini,Murder,BNS Section 103 - Murder,2025-06-08,Jangaon,Station Ghanpur PS,Officer102,Chargesheet
+FIR0085,C0085,Kondal Nair,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-05,Nagarkurnool,Nagarkurnool Town PS,Officer104,Open
+FIR0086,C0086,Sekhar Khan,Fraud,BNS Section 318 - Cheating,2025-11-13,Bhadradri Kothagudem,Kothagudem PS,Officer85,Closed
+FIR0087,C0087,Mahesh Bhat,Kidnapping,BNS Section 137 - Kidnapping,2025-09-09,Jangaon,Jangaon Town PS,Officer94,Chargesheet
+FIR0088,C0088,Krishna Bhat,Narcotics,NDPS Act Section 20 - Drug Possession,2026-04-03,Narayanpet,Makthal PS,Officer42,Closed
+FIR0089,C0089,Ramesh Laxmi,Arson,BNS Section 326 - Mischief by Fire,2025-11-25,Adilabad,Utnoor PS,Officer38,Under Investigation
+FIR0090,C0090,Mohan Khan,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-02-20,Hyderabad,Jubilee Hills PS,Officer79,Open
+FIR0091,C0091,Sudhakar Raju,Theft,BNS Section 303 - Theft,2025-09-13,Rajanna Sircilla,Sircilla Town PS,Officer63,Closed
+FIR0092,C0092,Venkatesh Saini,Fraud,BNS Section 318 - Cheating,2025-06-10,Vikarabad,Tandur PS,Officer107,Open
+FIR0093,C0093,Shankar Kalyani,Extortion,BNS Section 308 - Extortion,2025-09-25,Medak,Ramayampet PS,Officer97,Open
+FIR0094,C0094,Shankar Raju,Vehicle Theft,BNS Section 303 - Theft,2025-03-02,Jangaon,Palakurthy PS,Officer33,Chargesheet
+FIR0095,C0095,Vikram Verma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-20,Hyderabad,Jubilee Hills PS,Officer79,Under Investigation
+FIR0096,C0096,Raghav Rao,Theft,BNS Section 303 - Theft,2025-04-26,Suryapet,Kodad PS,Officer108,Open
+FIR0097,C0097,Shankar Joshi,Fraud,BNS Section 318 - Cheating,2026-03-02,Adilabad,Bela PS,Officer100,Open
+FIR0098,C0098,Harish Kuruma,Vehicle Theft,BNS Section 303 - Theft,2025-06-28,Hanamkonda,Kazipet PS,Officer78,Open
+FIR0099,C0099,Arjun Kumar,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-07-13,Nizamabad,Bodhan PS,Officer34,Open
+FIR0100,C0100,Harish Kuruma,Kidnapping,BNS Section 137 - Kidnapping,2026-05-26,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Closed
+FIR0101,C0101,Sekhar Chary,Fraud,BNS Section 318 - Cheating,2025-06-17,Yadadri Bhuvanagiri,Bhongir PS,Officer52,Open
+FIR0102,C0102,Narendra Reddem,Robbery,BNS Section 309 - Robbery,2026-06-23,Rajanna Sircilla,Sircilla Town PS,Officer44,Under Investigation
+FIR0103,C0103,Krishna Dutt,Robbery,BNS Section 309 - Robbery,2025-07-16,Siddipet,Husnabad PS,Officer98,Closed
+FIR0104,C0104,Swapna Naidu,Kidnapping,BNS Section 137 - Kidnapping,2026-03-03,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0105,C0105,Lakshmi Kumar,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-02-26,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0106,C0106,Mohan Kumar,Vehicle Theft,BNS Section 303 - Theft,2025-11-01,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0107,C0107,Lakshmi Laxmi,Domestic Violence,BNS Section 85 - Domestic Violence,2026-03-05,Mancherial,Mancherial Town PS,Officer118,Under Investigation
+FIR0108,C0108,Naveen Nair,Vehicle Theft,BNS Section 303 - Theft,2025-06-29,Rajanna Sircilla,Mustabad PS,Officer104,Open
+FIR0109,C0109,Naveen Rao,Robbery,BNS Section 309 - Robbery,2026-04-21,Nagarkurnool,Nagarkurnool Town PS,Officer83,Open
+FIR0110,C0110,Kiran Babu,Arson,BNS Section 326 - Mischief by Fire,2026-03-22,Sangareddy,Patancheru PS,Officer71,Open
+FIR0111,C0111,Ravi Venkat,Kidnapping,BNS Section 137 - Kidnapping,2025-07-19,Bhadradri Kothagudem,Yellandu PS,Officer87,Under Investigation
+FIR0112,C0112,Sunil Kumar,Public Nuisance,BNS Section 292 - Public Nuisance,2026-03-06,Rangareddy,Rajendranagar PS,Officer52,Closed
+FIR0113,C0113,Harish Khan,Public Nuisance,BNS Section 292 - Public Nuisance,2026-07-06,Hanamkonda,Gopalapuram PS,Officer108,Open
+FIR0114,C0114,Raghav Gupta,Burglary,BNS Section 331 - House-trespass,2025-04-20,Hyderabad,Punjagutta PS,Officer35,Open
+FIR0115,C0115,Jafar Pillai,Domestic Violence,BNS Section 85 - Domestic Violence,2025-02-07,Hyderabad,Jubilee Hills PS,Officer79,Closed
+FIR0116,C0116,Swapna Dutt,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-07-26,Wanaparthy,Kothakota PS,Officer81,Closed
+FIR0117,C0117,Srinivas Verma,Arson,BNS Section 326 - Mischief by Fire,2025-10-05,Hyderabad,Jubilee Hills PS,Officer79,Open
+FIR0118,C0118,Vikram Kuruma,Riot,BNS Section 189 - Rioting,2025-08-27,Jayashankar Bhupalpally,Mahadevpur PS,Officer114,Closed
+FIR0119,C0119,Vijay Laxmi,Vehicle Theft,BNS Section 303 - Theft,2025-10-22,Narayanpet,Kosgi PS,Officer48,Under Investigation
+FIR0120,C0120,Kondal Babu,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-12,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0121,C0121,Krishna Dutt,Vehicle Theft,BNS Section 303 - Theft,2026-06-18,Sangareddy,Patancheru PS,Officer95,Open
+FIR0122,C0122,Harish Patel,Gambling,Telangana Gaming Act - Illegal Gambling,2025-08-14,Jogulamba Gadwal,Dharur PS,Officer37,Chargesheet
+FIR0123,C0123,Ramesh Rao,Vehicle Theft,BNS Section 303 - Theft,2025-09-19,Adilabad,Utnoor PS,Officer120,Under Investigation
+FIR0124,C0124,Harish Khan,Riot,BNS Section 189 - Rioting,2025-10-11,Jangaon,Palakurthy PS,Officer117,Open
+FIR0125,C0125,Bhaskar Kalyani,Riot,BNS Section 189 - Rioting,2026-04-15,Khammam,Sathupally PS,Officer51,Open
+FIR0126,C0126,Mohan Rao,Murder,BNS Section 103 - Murder,2025-07-15,Rajanna Sircilla,Sircilla Town PS,Officer103,Under Investigation
+FIR0127,C0127,Jagan Joshi,Burglary,BNS Section 331 - House-trespass,2025-09-11,Adilabad,Utnoor PS,Officer38,Open
+FIR0128,C0128,Jafar Babu,Assault,BNS Section 115 - Hurt,2026-04-27,Wanaparthy,Pebbair PS,Officer82,Open
+FIR0129,C0129,Anil Babu,Fraud,BNS Section 318 - Cheating,2025-05-31,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Open
+FIR0130,C0130,Venkatesh Rao,Domestic Violence,BNS Section 85 - Domestic Violence,2025-10-06,Narayanpet,Kosgi PS,Officer99,Chargesheet
+FIR0131,C0131,Mohan Mudiraj,Riot,BNS Section 189 - Rioting,2026-03-12,Hanamkonda,Kazipet PS,Officer119,Closed
+FIR0132,C0132,Mahesh Khan,Riot,BNS Section 189 - Rioting,2026-02-09,Warangal,Mills Colony PS,Officer60,Open
+FIR0133,C0133,Srinivas Saini,Theft,BNS Section 303 - Theft,2025-07-08,Peddapalli,Manthani PS,Officer88,Closed
+FIR0134,C0134,Prasad Singh,Gambling,Telangana Gaming Act - Illegal Gambling,2026-01-10,Kamareddy,Yellareddy PS,Officer45,Closed
+FIR0135,C0135,Harish Karan,Riot,BNS Section 189 - Rioting,2025-09-20,Adilabad,Utnoor PS,Officer38,Open
+FIR0136,C0136,Harish Chary,Fraud,BNS Section 318 - Cheating,2025-04-26,Jayashankar Bhupalpally,Mahadevpur PS,Officer114,Closed
+FIR0137,C0137,Krishna Chary,Kidnapping,BNS Section 137 - Kidnapping,2026-06-12,Hyderabad,Banjara Hills PS,Officer103,Under Investigation
+FIR0138,C0138,Sandeep Babu,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-12,Mahabubnagar,Jadcherla PS,Officer44,Under Investigation
+FIR0139,C0139,Lakshmi Saini,Assault,BNS Section 115 - Hurt,2025-06-03,Warangal,Intezargunj PS,Officer50,Open
+FIR0140,C0140,Satish Goud,Public Nuisance,BNS Section 292 - Public Nuisance,2025-01-06,Kamareddy,Yellareddy PS,Officer90,Open
+FIR0141,C0141,Sudhakar Khan,Riot,BNS Section 189 - Rioting,2025-08-19,Peddapalli,Peddapalli Town PS,Officer94,Open
+FIR0142,C0142,Narendra Verma,Domestic Violence,BNS Section 85 - Domestic Violence,2025-02-23,Hanamkonda,Kazipet PS,Officer97,Open
+FIR0143,C0143,Vinay Singh,Assault,BNS Section 115 - Hurt,2025-01-31,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0144,C0144,Kalyan Babu,Vehicle Theft,BNS Section 303 - Theft,2026-04-21,Yadadri Bhuvanagiri,Bhongir PS,Officer53,Closed
+FIR0145,C0145,Raghav Babu,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-21,Jogulamba Gadwal,Alampur PS,Officer35,Open
+FIR0146,C0146,Mohan Pillai,Fraud,BNS Section 318 - Cheating,2026-01-11,Bhadradri Kothagudem,Yellandu PS,Officer87,Chargesheet
+FIR0147,C0147,Radhika Somisetty,Theft,BNS Section 303 - Theft,2025-10-07,Wanaparthy,Kothakota PS,Officer89,Under Investigation
+FIR0148,C0148,Suresh Rao,Public Nuisance,BNS Section 292 - Public Nuisance,2026-01-06,Nirmal,Nirmal Town PS,Officer50,Open
+FIR0149,C0149,Kalyan Kiran,Murder,BNS Section 103 - Murder,2026-03-11,Nirmal,Nirmal Town PS,Officer50,Chargesheet
+FIR0150,C0150,Rama Somisetty,Fraud,BNS Section 318 - Cheating,2025-11-22,Yadadri Bhuvanagiri,Alair PS,Officer110,Under Investigation
+FIR0151,C0151,Raghav Joshi,Assault,BNS Section 115 - Hurt,2026-05-17,Rangareddy,Rajendranagar PS,Officer56,Under Investigation
+FIR0152,C0152,Ramesh Mudiraj,Kidnapping,BNS Section 137 - Kidnapping,2026-02-07,Hanamkonda,Kazipet PS,Officer108,Open
+FIR0153,C0153,Srinivas Choudhary,Domestic Violence,BNS Section 85 - Domestic Violence,2026-07-08,Mahabubabad,Kuravi PS,Officer71,Chargesheet
+FIR0154,C0154,Ramesh Verma,Gambling,Telangana Gaming Act - Illegal Gambling,2026-01-24,Nagarkurnool,Kollapur PS,Officer57,Under Investigation
+FIR0155,C0155,Madhavi Mudiraj,Murder,BNS Section 103 - Murder,2026-04-06,Kamareddy,Yellareddy PS,Officer120,Under Investigation
+FIR0156,C0156,Mahesh Raju,Robbery,BNS Section 309 - Robbery,2025-09-13,Warangal,Mamnoor PS,Officer114,Open
+FIR0157,C0157,Praveen Khan,Domestic Violence,BNS Section 85 - Domestic Violence,2025-01-11,Karimnagar,Karimnagar III Town PS,Officer47,Open
+FIR0158,C0158,Jafar Patel,Riot,BNS Section 189 - Rioting,2025-03-03,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0159,C0159,Jagan Sharma,Murder,BNS Section 103 - Murder,2025-03-06,Nizamabad,Nizamabad Town PS,Officer49,Open
+FIR0160,C0160,Jafar Khan,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-05,Mahabubabad,Kuravi PS,Officer71,Under Investigation
+FIR0161,C0161,Ramesh Kumar,Public Nuisance,BNS Section 292 - Public Nuisance,2025-12-03,Medak,Medak Town PS,Officer116,Under Investigation
+FIR0162,C0162,Preethi Singh,Vehicle Theft,BNS Section 303 - Theft,2026-04-07,Narayanpet,Kosgi PS,Officer48,Closed
+FIR0163,C0163,Mahesh Reddem,Murder,BNS Section 103 - Murder,2025-09-05,Siddipet,Husnabad PS,Officer46,Open
+FIR0164,C0164,Radhika Bhat,Robbery,BNS Section 309 - Robbery,2026-01-27,Peddapalli,Ramagundam PS,Officer56,Open
+FIR0165,C0165,Preethi Karan,Murder,BNS Section 103 - Murder,2025-09-17,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Open
+FIR0166,C0166,Sunil Goud,Assault,BNS Section 115 - Hurt,2025-07-04,Nizamabad,Armoor PS,Officer116,Chargesheet
+FIR0167,C0167,Satish Somisetty,Burglary,BNS Section 331 - House-trespass,2025-12-02,Mulugu,Eturnagaram PS,Officer39,Under Investigation
+FIR0168,C0168,Chandra Goud,Burglary,BNS Section 331 - House-trespass,2025-10-30,Hanamkonda,Hanamkonda PS,Officer49,Under Investigation
+FIR0169,C0169,Naveen Khan,Narcotics,NDPS Act Section 20 - Drug Possession,2025-04-08,Peddapalli,Peddapalli Town PS,Officer54,Open
+FIR0170,C0170,Mahesh Verma,Gambling,Telangana Gaming Act - Illegal Gambling,2025-10-11,Nagarkurnool,Nagarkurnool Town PS,Officer110,Closed
+FIR0171,C0171,Chandra Chary,Public Nuisance,BNS Section 292 - Public Nuisance,2026-01-15,Hyderabad,Charminar PS,Officer115,Open
+FIR0172,C0172,Naveen Verma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-04-02,Warangal,Mamnoor PS,Officer109,Open
+FIR0173,C0173,Sandhya Babu,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-12-21,Rajanna Sircilla,Sircilla Town PS,Officer88,Chargesheet
+FIR0174,C0174,Shankar Kalyani,Kidnapping,BNS Section 137 - Kidnapping,2026-05-18,Rajanna Sircilla,Mustabad PS,Officer104,Chargesheet
+FIR0175,C0175,Gopal Babu,Gambling,Telangana Gaming Act - Illegal Gambling,2025-10-21,Kamareddy,Banswada PS,Officer96,Open
+FIR0176,C0176,Sai Kumar,Public Nuisance,BNS Section 292 - Public Nuisance,2025-08-23,Khammam,Wyra PS,Officer76,Open
+FIR0177,C0177,Ravi Babu,Burglary,BNS Section 331 - House-trespass,2026-02-07,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0178,C0178,Harish Reddem,Gambling,Telangana Gaming Act - Illegal Gambling,2025-03-10,Vikarabad,Tandur PS,Officer114,Chargesheet
+FIR0179,C0179,Anitha Choudhary,Burglary,BNS Section 331 - House-trespass,2025-01-30,Suryapet,Suryapet Town PS,Officer66,Under Investigation
+FIR0180,C0180,Prasad Sharma,Public Nuisance,BNS Section 292 - Public Nuisance,2026-06-28,Jagtial,Jagtial Town PS,Officer98,Closed
+FIR0181,C0181,Kiran Patel,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-24,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Closed
+FIR0182,C0182,Bhaskar Kiran,Arson,BNS Section 326 - Mischief by Fire,2025-02-04,Hanamkonda,Hanamkonda PS,Officer41,Open
+FIR0183,C0183,Sunil Bhat,Kidnapping,BNS Section 137 - Kidnapping,2025-05-17,Narayanpet,Makthal PS,Officer57,Chargesheet
+FIR0184,C0184,Prasad Nair,Burglary,BNS Section 331 - House-trespass,2025-07-05,Hyderabad,Jubilee Hills PS,Officer79,Chargesheet
+FIR0185,C0185,Anitha Sharma,Robbery,BNS Section 309 - Robbery,2025-04-01,Wanaparthy,Pebbair PS,Officer82,Closed
+FIR0186,C0186,Kiran Karan,Extortion,BNS Section 308 - Extortion,2025-01-12,Medak,Medak Town PS,Officer116,Open
+FIR0187,C0187,Sandeep Goud,Theft,BNS Section 303 - Theft,2026-04-11,Yadadri Bhuvanagiri,Choutuppal PS,Officer114,Closed
+FIR0188,C0188,Shankar Singh,Gambling,Telangana Gaming Act - Illegal Gambling,2025-11-10,Vikarabad,Vikarabad Town PS,Officer91,Under Investigation
+FIR0189,C0189,Sunil Babu,Arson,BNS Section 326 - Mischief by Fire,2025-04-08,Mahabubabad,Kuravi PS,Officer71,Open
+FIR0190,C0190,Sandeep Laxmi,Gambling,Telangana Gaming Act - Illegal Gambling,2025-04-28,Medak,Medak Town PS,Officer116,Open
+FIR0191,C0191,Arjun Choudhary,Theft,BNS Section 303 - Theft,2025-01-21,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0192,C0192,Vikram Joshi,Theft,BNS Section 303 - Theft,2026-02-17,Hanamkonda,Kazipet PS,Officer113,Chargesheet
+FIR0193,C0193,Ravi Naidu,Public Nuisance,BNS Section 292 - Public Nuisance,2026-07-02,Peddapalli,Ramagundam PS,Officer54,Closed
+FIR0194,C0194,Anitha Goud,Gambling,Telangana Gaming Act - Illegal Gambling,2025-02-09,Yadadri Bhuvanagiri,Alair PS,Officer67,Closed
+FIR0195,C0195,Rajesh Joshi,Public Nuisance,BNS Section 292 - Public Nuisance,2025-12-26,Karimnagar,Karimnagar II Town PS,Officer78,Open
+FIR0196,C0196,Sekhar Gupta,Domestic Violence,BNS Section 85 - Domestic Violence,2025-12-04,Adilabad,Adilabad Town PS,Officer110,Open
+FIR0197,C0197,Kartik Yadav,Domestic Violence,BNS Section 85 - Domestic Violence,2026-05-31,Hyderabad,Punjagutta PS,Officer45,Open
+FIR0198,C0198,Sai Joshi,Arson,BNS Section 326 - Mischief by Fire,2025-05-18,Wanaparthy,Pebbair PS,Officer82,Chargesheet
+FIR0199,C0199,Suresh Khan,Extortion,BNS Section 308 - Extortion,2025-08-23,Jangaon,Jangaon Town PS,Officer94,Open
+FIR0200,C0200,Suresh Choudhary,Vehicle Theft,BNS Section 303 - Theft,2026-01-13,Mahabubabad,Dornakal PS,Officer49,Open
+FIR0201,C0201,Vamshi Nair,Gambling,Telangana Gaming Act - Illegal Gambling,2026-01-06,Hanamkonda,Kazipet PS,Officer70,Closed
+FIR0202,C0202,Harish Venkat,Robbery,BNS Section 309 - Robbery,2025-04-14,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Open
+FIR0203,C0203,Madhavi Laxmi,Arson,BNS Section 326 - Mischief by Fire,2025-11-02,Narayanpet,Kosgi PS,Officer99,Chargesheet
+FIR0204,C0204,Kiran Pillai,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-09-14,Siddipet,Siddipet Town PS,Officer53,Open
+FIR0205,C0205,Swapna Kuruma,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-05-13,Peddapalli,Ramagundam PS,Officer36,Open
+FIR0206,C0206,Sekhar Kiran,Burglary,BNS Section 331 - House-trespass,2026-03-04,Khammam,Khammam Town PS,Officer70,Open
+FIR0207,C0207,Lakshmi Goud,Kidnapping,BNS Section 137 - Kidnapping,2026-07-03,Wanaparthy,Wanaparthy Town PS,Officer95,Under Investigation
+FIR0208,C0208,Rama Goud,Kidnapping,BNS Section 137 - Kidnapping,2025-04-01,Vikarabad,Vikarabad Town PS,Officer32,Under Investigation
+FIR0209,C0209,Gopal Naidu,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-06-21,Nalgonda,Miryalaguda PS,Officer83,Closed
+FIR0210,C0210,Suresh Mudiraj,Assault,BNS Section 115 - Hurt,2026-04-15,Vikarabad,Pargi PS,Officer109,Chargesheet
+FIR0211,C0211,Praveen Dutt,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-05-28,Nirmal,Bhainsa PS,Officer59,Under Investigation
+FIR0212,C0212,Ravi Pillai,Murder,BNS Section 103 - Murder,2025-11-12,Mulugu,Mulugu Town PS,Officer46,Closed
+FIR0213,C0213,Srinivas Reddem,Burglary,BNS Section 331 - House-trespass,2025-03-27,Medak,Ramayampet PS,Officer72,Open
+FIR0214,C0214,Kiran Laxmi,Narcotics,NDPS Act Section 20 - Drug Possession,2025-09-24,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0215,C0215,Kiran Prabhakar,Murder,BNS Section 103 - Murder,2026-07-15,Siddipet,Husnabad PS,Officer79,Open
+FIR0216,C0216,Rama Verma,Murder,BNS Section 103 - Murder,2025-02-15,Hanamkonda,Hanamkonda PS,Officer57,Chargesheet
+FIR0217,C0217,Anitha Somisetty,Kidnapping,BNS Section 137 - Kidnapping,2025-02-11,Medchal-Malkajgiri,Balanagar PS,Officer63,Closed
+FIR0218,C0218,Raghav Chary,Narcotics,NDPS Act Section 20 - Drug Possession,2025-08-19,Mahabubnagar,Jadcherla PS,Officer44,Under Investigation
+FIR0219,C0219,Bhaskar Saini,Gambling,Telangana Gaming Act - Illegal Gambling,2025-04-20,Vikarabad,Pargi PS,Officer109,Open
+FIR0220,C0220,Ravi Reddem,Assault,BNS Section 115 - Hurt,2025-12-06,Karimnagar,Karimnagar III Town PS,Officer47,Under Investigation
+FIR0221,C0221,Pradeep Goud,Fraud,BNS Section 318 - Cheating,2026-02-23,Jayashankar Bhupalpally,Mahadevpur PS,Officer86,Open
+FIR0222,C0222,Bhaskar Raju,Fraud,BNS Section 318 - Cheating,2025-09-27,Narayanpet,Kosgi PS,Officer99,Closed
+FIR0223,C0223,Anitha Gupta,Kidnapping,BNS Section 137 - Kidnapping,2025-06-07,Karimnagar,Choppadandi PS,Officer93,Under Investigation
+FIR0224,C0224,Naveen Babu,Robbery,BNS Section 309 - Robbery,2025-03-31,Nirmal,Bhainsa PS,Officer32,Under Investigation
+FIR0225,C0225,Chandra Karan,Fraud,BNS Section 318 - Cheating,2026-06-13,Jogulamba Gadwal,Dharur PS,Officer55,Closed
+FIR0226,C0226,Sudhakar Kalyani,Robbery,BNS Section 309 - Robbery,2025-05-04,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Chargesheet
+FIR0227,C0227,Konda Pillai,Kidnapping,BNS Section 137 - Kidnapping,2025-05-09,Mahabubabad,Mahabubabad Town PS,Officer67,Closed
+FIR0228,C0228,Radhika Naidu,Riot,BNS Section 189 - Rioting,2025-11-07,Nirmal,Nirmal Town PS,Officer50,Chargesheet
+FIR0229,C0229,Pradeep Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2025-06-22,Narayanpet,Narayanpet Town PS,Officer62,Closed
+FIR0230,C0230,Vikram Singh,Riot,BNS Section 189 - Rioting,2025-04-13,Narayanpet,Narayanpet Town PS,Officer85,Open
+FIR0231,C0231,Gopal Venkat,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-11-30,Nizamabad,Bodhan PS,Officer34,Open
+FIR0232,C0232,Pradeep Rao,Murder,BNS Section 103 - Murder,2025-05-03,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0233,C0233,Naveen Choudhary,Gambling,Telangana Gaming Act - Illegal Gambling,2025-08-28,Jogulamba Gadwal,Gadwal Town PS,Officer90,Open
+FIR0234,C0234,Pradeep Joshi,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-04-06,Karimnagar,Karimnagar III Town PS,Officer53,Open
+FIR0235,C0235,Vamshi Sharma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-07-10,Nagarkurnool,Kalwakurthy PS,Officer105,Open
+FIR0236,C0236,Anil Prabhakar,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-10-01,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Closed
+FIR0237,C0237,Sudhakar Kuruma,Burglary,BNS Section 331 - House-trespass,2025-10-11,Nizamabad,Nizamabad Town PS,Officer69,Under Investigation
+FIR0238,C0238,Kondal Raju,Riot,BNS Section 189 - Rioting,2026-05-11,Peddapalli,Manthani PS,Officer74,Open
+FIR0239,C0239,Rajesh Bhat,Assault,BNS Section 115 - Hurt,2025-04-14,Narayanpet,Narayanpet Town PS,Officer118,Open
+FIR0240,C0240,Radhika Chary,Extortion,BNS Section 308 - Extortion,2025-04-01,Sangareddy,Sangareddy Town PS,Officer41,Chargesheet
+FIR0241,C0241,Pradeep Karan,Murder,BNS Section 103 - Murder,2026-05-06,Jangaon,Palakurthy PS,Officer47,Open
+FIR0242,C0242,Krishna Reddy,Vehicle Theft,BNS Section 303 - Theft,2025-06-04,Bhadradri Kothagudem,Kothagudem PS,Officer85,Under Investigation
+FIR0243,C0243,Kiran Kuruma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-06-08,Nagarkurnool,Kalwakurthy PS,Officer105,Open
+FIR0244,C0244,Swapna Kumar,Narcotics,NDPS Act Section 20 - Drug Possession,2025-03-17,Vikarabad,Vikarabad Town PS,Officer65,Open
+FIR0245,C0245,Mahesh Kiran,Domestic Violence,BNS Section 85 - Domestic Violence,2025-02-13,Adilabad,Utnoor PS,Officer38,Open
+FIR0246,C0246,Sandhya Karan,Extortion,BNS Section 308 - Extortion,2025-06-07,Rajanna Sircilla,Mustabad PS,Officer104,Chargesheet
+FIR0247,C0247,Sandhya Nair,Narcotics,NDPS Act Section 20 - Drug Possession,2025-12-20,Vikarabad,Pargi PS,Officer109,Closed
+FIR0248,C0248,Mohan Nair,Burglary,BNS Section 331 - House-trespass,2026-06-03,Rangareddy,Rajendranagar PS,Officer34,Open
+FIR0249,C0249,Anil Reddem,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-11-02,Narayanpet,Makthal PS,Officer96,Under Investigation
+FIR0250,C0250,Kartik Goud,Robbery,BNS Section 309 - Robbery,2025-08-09,Narayanpet,Makthal PS,Officer112,Under Investigation
+FIR0251,C0251,Bharathi Joshi,Murder,BNS Section 103 - Murder,2025-01-05,Jangaon,Palakurthy PS,Officer86,Chargesheet
+FIR0252,C0252,Narendra Babu,Gambling,Telangana Gaming Act - Illegal Gambling,2026-01-18,Jangaon,Station Ghanpur PS,Officer66,Open
+FIR0253,C0253,Mahesh Mudiraj,Riot,BNS Section 189 - Rioting,2025-01-02,Karimnagar,Karimnagar II Town PS,Officer57,Open
+FIR0254,C0254,Venkatesh Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-25,Jangaon,Station Ghanpur PS,Officer91,Open
+FIR0255,C0255,Suresh Yadav,Domestic Violence,BNS Section 85 - Domestic Violence,2026-01-12,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0256,C0256,Harish Bhat,Riot,BNS Section 189 - Rioting,2025-07-31,Vikarabad,Tandur PS,Officer44,Open
+FIR0257,C0257,Kiran Yadav,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-15,Nalgonda,Nalgonda Town PS,Officer59,Open
+FIR0258,C0258,Sandhya Verma,Arson,BNS Section 326 - Mischief by Fire,2025-10-30,Adilabad,Adilabad Town PS,Officer110,Under Investigation
+FIR0259,C0259,Laxman Rao,Vehicle Theft,BNS Section 303 - Theft,2025-08-28,Suryapet,Kodad PS,Officer85,Open
+FIR0260,C0260,Sandhya Kumar,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-05-16,Khammam,Khammam Town PS,Officer70,Under Investigation
+FIR0261,C0261,Harish Prabhakar,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-11-14,Adilabad,Adilabad Town PS,Officer110,Chargesheet
+FIR0262,C0262,Krishna Venkat,Riot,BNS Section 189 - Rioting,2025-04-19,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Under Investigation
+FIR0263,C0263,Lakshmi Prabhakar,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-03,Warangal,Intezargunj PS,Officer97,Closed
+FIR0264,C0264,Ravi Karan,Extortion,BNS Section 308 - Extortion,2025-03-09,Rangareddy,Gachibowli PS,Officer58,Open
+FIR0265,C0265,Lakshmi Somisetty,Fraud,BNS Section 318 - Cheating,2026-02-09,Peddapalli,Ramagundam PS,Officer98,Under Investigation
+FIR0266,C0266,Srinivas Chary,Domestic Violence,BNS Section 85 - Domestic Violence,2026-02-10,Peddapalli,Ramagundam PS,Officer112,Open
+FIR0267,C0267,Vamshi Reddy,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-27,Nagarkurnool,Kollapur PS,Officer57,Open
+FIR0268,C0268,Harish Nair,Domestic Violence,BNS Section 85 - Domestic Violence,2026-02-05,Adilabad,Utnoor PS,Officer120,Open
+FIR0269,C0269,Kiran Chary,Theft,BNS Section 303 - Theft,2025-06-03,Yadadri Bhuvanagiri,Bhongir PS,Officer116,Open
+FIR0270,C0270,Prasad Saini,Murder,BNS Section 103 - Murder,2026-04-11,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0271,C0271,Kondal Khan,Narcotics,NDPS Act Section 20 - Drug Possession,2025-09-07,Warangal,Mamnoor PS,Officer69,Open
+FIR0272,C0272,Pradeep Khan,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-02-24,Adilabad,Bela PS,Officer100,Chargesheet
+FIR0273,C0273,Bharathi Babu,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-03-18,Peddapalli,Peddapalli Town PS,Officer61,Open
+FIR0274,C0274,Shankar Mudiraj,Fraud,BNS Section 318 - Cheating,2025-03-14,Jagtial,Korutla PS,Officer42,Open
+FIR0275,C0275,Vikram Kalyani,Kidnapping,BNS Section 137 - Kidnapping,2026-07-11,Mahabubnagar,Mahabubnagar Town PS,Officer88,Chargesheet
+FIR0276,C0276,Vinay Reddy,Public Nuisance,BNS Section 292 - Public Nuisance,2026-01-30,Rangareddy,Rajendranagar PS,Officer56,Open
+FIR0277,C0277,Jafar Goud,Burglary,BNS Section 331 - House-trespass,2025-04-11,Wanaparthy,Wanaparthy Town PS,Officer95,Under Investigation
+FIR0278,C0278,Madhavi Prabhakar,Public Nuisance,BNS Section 292 - Public Nuisance,2026-04-29,Kamareddy,Kamareddy Town PS,Officer95,Under Investigation
+FIR0279,C0279,Chandra Gupta,Riot,BNS Section 189 - Rioting,2025-05-08,Medchal-Malkajgiri,Balanagar PS,Officer63,Closed
+FIR0280,C0280,Mahesh Khan,Public Nuisance,BNS Section 292 - Public Nuisance,2025-10-25,Bhadradri Kothagudem,Yellandu PS,Officer87,Chargesheet
+FIR0281,C0281,Prasad Rao,Murder,BNS Section 103 - Murder,2025-05-30,Mulugu,Mulugu Town PS,Officer80,Open
+FIR0282,C0282,Kondal Prabhakar,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-03-05,Yadadri Bhuvanagiri,Choutuppal PS,Officer52,Open
+FIR0283,C0283,Sekhar Kumar,Vehicle Theft,BNS Section 303 - Theft,2025-09-12,Warangal,Subedari PS,Officer96,Open
+FIR0284,C0284,Sharada Kumar,Kidnapping,BNS Section 137 - Kidnapping,2025-02-13,Warangal,Subedari PS,Officer96,Open
+FIR0285,C0285,Krishna Reddy,Public Nuisance,BNS Section 292 - Public Nuisance,2025-04-12,Kamareddy,Kamareddy Town PS,Officer113,Open
+FIR0286,C0286,Vikram Goud,Gambling,Telangana Gaming Act - Illegal Gambling,2026-04-24,Khammam,Sathupally PS,Officer42,Under Investigation
+FIR0287,C0287,Naveen Prabhakar,Burglary,BNS Section 331 - House-trespass,2025-07-06,Jangaon,Jangaon Town PS,Officer94,Under Investigation
+FIR0288,C0288,Chandra Nair,Gambling,Telangana Gaming Act - Illegal Gambling,2025-08-18,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Under Investigation
+FIR0289,C0289,Sudhakar Patel,Robbery,BNS Section 309 - Robbery,2025-11-04,Rangareddy,Gachibowli PS,Officer35,Open
+FIR0290,C0290,Ravi Verma,Vehicle Theft,BNS Section 303 - Theft,2026-01-07,Kumuram Bheem Asifabad,Sirpur PS,Officer84,Chargesheet
+FIR0291,C0291,Sekhar Raju,Burglary,BNS Section 331 - House-trespass,2025-02-24,Nalgonda,Devarakonda PS,Officer39,Under Investigation
+FIR0292,C0292,Anitha Singh,Arson,BNS Section 326 - Mischief by Fire,2025-12-05,Jangaon,Palakurthy PS,Officer71,Open
+FIR0293,C0293,Vikram Pillai,Gambling,Telangana Gaming Act - Illegal Gambling,2026-07-05,Bhadradri Kothagudem,Yellandu PS,Officer87,Open
+FIR0294,C0294,Rama Mudiraj,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-21,Nalgonda,Devarakonda PS,Officer105,Under Investigation
+FIR0295,C0295,Srinivas Prabhakar,Burglary,BNS Section 331 - House-trespass,2025-06-04,Jagtial,Korutla PS,Officer58,Open
+FIR0296,C0296,Anil Rao,Domestic Violence,BNS Section 85 - Domestic Violence,2025-02-07,Rajanna Sircilla,Sircilla Town PS,Officer71,Under Investigation
+FIR0297,C0297,Sandhya Rao,Kidnapping,BNS Section 137 - Kidnapping,2025-10-23,Khammam,Khammam Town PS,Officer70,Open
+FIR0298,C0298,Sunil Gupta,Narcotics,NDPS Act Section 20 - Drug Possession,2025-09-07,Siddipet,Siddipet Town PS,Officer74,Open
+FIR0299,C0299,Venkatesh Babu,Gambling,Telangana Gaming Act - Illegal Gambling,2025-01-16,Adilabad,Bela PS,Officer100,Closed
+FIR0300,C0300,Rajesh Sharma,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-12-11,Sangareddy,Patancheru PS,Officer75,Open
+FIR0301,C0301,Bhaskar Kuruma,Kidnapping,BNS Section 137 - Kidnapping,2026-05-31,Jayashankar Bhupalpally,Mahadevpur PS,Officer114,Under Investigation
+FIR0302,C0302,Vinay Goud,Theft,BNS Section 303 - Theft,2025-09-12,Mahabubabad,Kuravi PS,Officer71,Under Investigation
+FIR0303,C0303,Anil Mudiraj,Fraud,BNS Section 318 - Cheating,2025-02-03,Hanamkonda,Kazipet PS,Officer75,Closed
+FIR0304,C0304,Suresh Prabhakar,Fraud,BNS Section 318 - Cheating,2025-06-30,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0305,C0305,Raghav Chary,Assault,BNS Section 115 - Hurt,2026-04-28,Khammam,Sathupally PS,Officer42,Open
+FIR0306,C0306,Rama Khan,Riot,BNS Section 189 - Rioting,2025-01-16,Sangareddy,Patancheru PS,Officer116,Open
+FIR0307,C0307,Naveen Bhat,Assault,BNS Section 115 - Hurt,2025-08-15,Sangareddy,Patancheru PS,Officer51,Open
+FIR0308,C0308,Swapna Raju,Murder,BNS Section 103 - Murder,2025-05-25,Wanaparthy,Pebbair PS,Officer82,Chargesheet
+FIR0309,C0309,Venkatesh Nair,Robbery,BNS Section 309 - Robbery,2025-02-12,Hyderabad,Charminar PS,Officer115,Open
+FIR0310,C0310,Sunil Joshi,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-09,Narayanpet,Kosgi PS,Officer99,Open
+FIR0311,C0311,Arjun Pillai,Extortion,BNS Section 308 - Extortion,2025-10-21,Nizamabad,Armoor PS,Officer42,Under Investigation
+FIR0312,C0312,Mahesh Babu,Extortion,BNS Section 308 - Extortion,2025-09-13,Kumuram Bheem Asifabad,Sirpur PS,Officer87,Open
+FIR0313,C0313,Sunil Saini,Vehicle Theft,BNS Section 303 - Theft,2025-02-24,Medak,Medak Town PS,Officer116,Open
+FIR0314,C0314,Sunil Babu,Murder,BNS Section 103 - Murder,2025-08-19,Karimnagar,Karimnagar I Town PS,Officer39,Open
+FIR0315,C0315,Sandeep Somisetty,Fraud,BNS Section 318 - Cheating,2025-04-19,Mancherial,Mancherial Town PS,Officer118,Open
+FIR0316,C0316,Narendra Chary,Arson,BNS Section 326 - Mischief by Fire,2025-04-30,Adilabad,Adilabad Town PS,Officer106,Closed
+FIR0317,C0317,Radhika Singh,Robbery,BNS Section 309 - Robbery,2025-09-25,Medak,Medak Town PS,Officer116,Open
+FIR0318,C0318,Kalyan Prabhakar,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-01-23,Kamareddy,Banswada PS,Officer53,Chargesheet
+FIR0319,C0319,Satish Chary,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-07-03,Siddipet,Siddipet Town PS,Officer42,Open
+FIR0320,C0320,Mahesh Venkat,Assault,BNS Section 115 - Hurt,2025-02-11,Jogulamba Gadwal,Gadwal Town PS,Officer90,Closed
+FIR0321,C0321,Vikram Yadav,Arson,BNS Section 326 - Mischief by Fire,2025-05-11,Jayashankar Bhupalpally,Kataram PS,Officer56,Open
+FIR0322,C0322,Rama Venkat,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-08-22,Medchal-Malkajgiri,Balanagar PS,Officer63,Closed
+FIR0323,C0323,Sai Chary,Fraud,BNS Section 318 - Cheating,2025-10-31,Jagtial,Jagtial Town PS,Officer80,Closed
+FIR0324,C0324,Jagan Nair,Vehicle Theft,BNS Section 303 - Theft,2026-02-02,Warangal,Mamnoor PS,Officer73,Open
+FIR0325,C0325,Ramesh Kalyani,Arson,BNS Section 326 - Mischief by Fire,2025-05-28,Wanaparthy,Kothakota PS,Officer89,Under Investigation
+FIR0326,C0326,Pradeep Mudiraj,Burglary,BNS Section 331 - House-trespass,2026-01-31,Rangareddy,Sherilingampally PS,Officer102,Under Investigation
+FIR0327,C0327,Shankar Khan,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-07-15,Bhadradri Kothagudem,Kothagudem PS,Officer59,Under Investigation
+FIR0328,C0328,Kondal Mudiraj,Theft,BNS Section 303 - Theft,2025-05-05,Vikarabad,Pargi PS,Officer109,Open
+FIR0329,C0329,Preethi Saini,Robbery,BNS Section 309 - Robbery,2025-06-29,Jangaon,Jangaon Town PS,Officer94,Under Investigation
+FIR0330,C0330,Madhavi Goud,Kidnapping,BNS Section 137 - Kidnapping,2026-04-05,Jagtial,Metpally PS,Officer68,Chargesheet
+FIR0331,C0331,Kondal Kalyani,Riot,BNS Section 189 - Rioting,2026-02-04,Jogulamba Gadwal,Dharur PS,Officer55,Open
+FIR0332,C0332,Swapna Verma,Riot,BNS Section 189 - Rioting,2026-05-15,Hanamkonda,Gopalapuram PS,Officer47,Under Investigation
+FIR0333,C0333,Swapna Kumar,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-07-17,Karimnagar,Karimnagar III Town PS,Officer47,Chargesheet
+FIR0334,C0334,Kartik Babu,Burglary,BNS Section 331 - House-trespass,2025-05-01,Warangal,Subedari PS,Officer96,Open
+FIR0335,C0335,Sudhakar Gupta,Extortion,BNS Section 308 - Extortion,2025-06-07,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Open
+FIR0336,C0336,Laxman Verma,Public Nuisance,BNS Section 292 - Public Nuisance,2025-08-01,Wanaparthy,Pebbair PS,Officer82,Open
+FIR0337,C0337,Radhika Pillai,Theft,BNS Section 303 - Theft,2026-04-28,Narayanpet,Narayanpet Town PS,Officer107,Under Investigation
+FIR0338,C0338,Venkatesh Prabhakar,Burglary,BNS Section 331 - House-trespass,2025-05-18,Vikarabad,Vikarabad Town PS,Officer91,Under Investigation
+FIR0339,C0339,Sudhakar Reddem,Robbery,BNS Section 309 - Robbery,2026-05-29,Sangareddy,Patancheru PS,Officer37,Under Investigation
+FIR0340,C0340,Sharada Pillai,Theft,BNS Section 303 - Theft,2025-12-16,Narayanpet,Makthal PS,Officer35,Open
+FIR0341,C0341,Kalyan Mudiraj,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-06,Jogulamba Gadwal,Dharur PS,Officer37,Open
+FIR0342,C0342,Kiran Choudhary,Kidnapping,BNS Section 137 - Kidnapping,2026-03-06,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Chargesheet
+FIR0343,C0343,Laxman Pillai,Robbery,BNS Section 309 - Robbery,2025-08-26,Rajanna Sircilla,Sircilla Town PS,Officer95,Open
+FIR0344,C0344,Madhavi Babu,Robbery,BNS Section 309 - Robbery,2026-01-01,Warangal,Mamnoor PS,Officer106,Open
+FIR0345,C0345,Naveen Reddy,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-05-29,Nizamabad,Bodhan PS,Officer34,Under Investigation
+FIR0346,C0346,Vikram Reddy,Public Nuisance,BNS Section 292 - Public Nuisance,2025-08-01,Medak,Ramayampet PS,Officer69,Open
+FIR0347,C0347,Kiran Kalyani,Theft,BNS Section 303 - Theft,2026-05-04,Yadadri Bhuvanagiri,Bhongir PS,Officer109,Under Investigation
+FIR0348,C0348,Radhika Kuruma,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-05-22,Warangal,Mamnoor PS,Officer47,Chargesheet
+FIR0349,C0349,Sunil Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2026-05-02,Kumuram Bheem Asifabad,Sirpur PS,Officer84,Under Investigation
+FIR0350,C0350,Bhaskar Reddem,Domestic Violence,BNS Section 85 - Domestic Violence,2025-11-01,Bhadradri Kothagudem,Yellandu PS,Officer87,Under Investigation
+FIR0351,C0351,Vinay Khan,Vehicle Theft,BNS Section 303 - Theft,2025-05-05,Yadadri Bhuvanagiri,Bhongir PS,Officer38,Open
+FIR0352,C0352,Preethi Rao,Public Nuisance,BNS Section 292 - Public Nuisance,2025-03-13,Jogulamba Gadwal,Alampur PS,Officer35,Under Investigation
+FIR0353,C0353,Sai Saini,Burglary,BNS Section 331 - House-trespass,2025-06-14,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0354,C0354,Gopal Naidu,Arson,BNS Section 326 - Mischief by Fire,2026-01-16,Warangal,Intezargunj PS,Officer86,Open
+FIR0355,C0355,Sudhakar Yadav,Extortion,BNS Section 308 - Extortion,2026-03-09,Yadadri Bhuvanagiri,Choutuppal PS,Officer59,Closed
+FIR0356,C0356,Vinay Reddy,Narcotics,NDPS Act Section 20 - Drug Possession,2025-02-25,Karimnagar,Karimnagar III Town PS,Officer53,Open
+FIR0357,C0357,Kiran Pillai,Burglary,BNS Section 331 - House-trespass,2025-01-24,Siddipet,Gajwel PS,Officer69,Under Investigation
+FIR0358,C0358,Jafar Kumar,Extortion,BNS Section 308 - Extortion,2025-08-17,Medak,Narsapur PS,Officer116,Closed
+FIR0359,C0359,Satish Rao,Domestic Violence,BNS Section 85 - Domestic Violence,2025-05-16,Medchal-Malkajgiri,Alwal PS,Officer46,Open
+FIR0360,C0360,Narendra Pillai,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-05-31,Mulugu,Venkatapuram PS,Officer88,Chargesheet
+FIR0361,C0361,Anitha Saini,Extortion,BNS Section 308 - Extortion,2025-03-29,Yadadri Bhuvanagiri,Bhongir PS,Officer35,Under Investigation
+FIR0362,C0362,Kiran Kalyani,Robbery,BNS Section 309 - Robbery,2026-01-04,Hyderabad,Banjara Hills PS,Officer103,Closed
+FIR0363,C0363,Krishna Chary,Riot,BNS Section 189 - Rioting,2025-08-23,Rajanna Sircilla,Vemulawada PS,Officer84,Closed
+FIR0364,C0364,Rajesh Kalyani,Murder,BNS Section 103 - Murder,2026-05-27,Suryapet,Kodad PS,Officer75,Under Investigation
+FIR0365,C0365,Preethi Pillai,Kidnapping,BNS Section 137 - Kidnapping,2026-04-24,Wanaparthy,Pebbair PS,Officer82,Closed
+FIR0366,C0366,Madhavi Mudiraj,Arson,BNS Section 326 - Mischief by Fire,2025-12-17,Mancherial,Bellampally PS,Officer73,Closed
+FIR0367,C0367,Vinay Khan,Vehicle Theft,BNS Section 303 - Theft,2025-11-14,Suryapet,Suryapet Town PS,Officer66,Closed
+FIR0368,C0368,Jafar Sharma,Theft,BNS Section 303 - Theft,2026-07-11,Narayanpet,Kosgi PS,Officer48,Open
+FIR0369,C0369,Satish Karan,Theft,BNS Section 303 - Theft,2025-10-28,Rajanna Sircilla,Sircilla Town PS,Officer42,Closed
+FIR0370,C0370,Sharada Goud,Fraud,BNS Section 318 - Cheating,2025-06-20,Bhadradri Kothagudem,Yellandu PS,Officer87,Open
+FIR0371,C0371,Mahesh Sharma,Assault,BNS Section 115 - Hurt,2025-11-09,Jayashankar Bhupalpally,Kataram PS,Officer56,Under Investigation
+FIR0372,C0372,Naveen Nair,Vehicle Theft,BNS Section 303 - Theft,2026-06-11,Medchal-Malkajgiri,Alwal PS,Officer55,Under Investigation
+FIR0373,C0373,Naveen Kiran,Theft,BNS Section 303 - Theft,2025-03-20,Hyderabad,Jubilee Hills PS,Officer79,Open
+FIR0374,C0374,Rajesh Kiran,Vehicle Theft,BNS Section 303 - Theft,2025-04-10,Mancherial,Bellampally PS,Officer64,Closed
+FIR0375,C0375,Prasad Rao,Arson,BNS Section 326 - Mischief by Fire,2025-11-30,Hanamkonda,Hanamkonda PS,Officer97,Open
+FIR0376,C0376,Mohan Naidu,Gambling,Telangana Gaming Act - Illegal Gambling,2026-04-02,Mahabubabad,Kuravi PS,Officer62,Open
+FIR0377,C0377,Suresh Naidu,Riot,BNS Section 189 - Rioting,2025-10-26,Mahabubnagar,Devarkadra PS,Officer58,Closed
+FIR0378,C0378,Vamshi Rao,Vehicle Theft,BNS Section 303 - Theft,2026-05-09,Rajanna Sircilla,Sircilla Town PS,Officer49,Chargesheet
+FIR0379,C0379,Swapna Mudiraj,Burglary,BNS Section 331 - House-trespass,2025-01-22,Jogulamba Gadwal,Alampur PS,Officer93,Open
+FIR0380,C0380,Krishna Goud,Vehicle Theft,BNS Section 303 - Theft,2025-08-11,Rajanna Sircilla,Mustabad PS,Officer104,Open
+FIR0381,C0381,Mohan Chary,Kidnapping,BNS Section 137 - Kidnapping,2026-05-28,Jagtial,Metpally PS,Officer68,Chargesheet
+FIR0382,C0382,Kondal Sharma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-06-02,Vikarabad,Vikarabad Town PS,Officer65,Open
+FIR0383,C0383,Vijay Verma,Fraud,BNS Section 318 - Cheating,2025-01-31,Jangaon,Palakurthy PS,Officer52,Under Investigation
+FIR0384,C0384,Swapna Karan,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-01-28,Nagarkurnool,Kollapur PS,Officer57,Open
+FIR0385,C0385,Lakshmi Gupta,Robbery,BNS Section 309 - Robbery,2026-04-17,Jagtial,Metpally PS,Officer68,Under Investigation
+FIR0386,C0386,Laxman Reddy,Vehicle Theft,BNS Section 303 - Theft,2025-12-30,Siddipet,Siddipet Town PS,Officer70,Open
+FIR0387,C0387,Bhaskar Khan,Arson,BNS Section 326 - Mischief by Fire,2025-03-16,Vikarabad,Tandur PS,Officer34,Chargesheet
+FIR0388,C0388,Shankar Prabhakar,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-10-31,Nirmal,Nirmal Town PS,Officer50,Open
+FIR0389,C0389,Rajesh Kiran,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-01-29,Nagarkurnool,Nagarkurnool Town PS,Officer107,Open
+FIR0390,C0390,Lakshmi Verma,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-04-18,Mahabubabad,Dornakal PS,Officer46,Open
+FIR0391,C0391,Kalyan Kalyani,Murder,BNS Section 103 - Murder,2025-09-12,Wanaparthy,Wanaparthy Town PS,Officer95,Open
+FIR0392,C0392,Mohan Kalyani,Narcotics,NDPS Act Section 20 - Drug Possession,2026-03-15,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0393,C0393,Vikram Karan,Theft,BNS Section 303 - Theft,2025-11-08,Warangal,Intezargunj PS,Officer108,Chargesheet
+FIR0394,C0394,Bhaskar Yadav,Gambling,Telangana Gaming Act - Illegal Gambling,2025-03-25,Kumuram Bheem Asifabad,Sirpur PS,Officer43,Under Investigation
+FIR0395,C0395,Vijay Rao,Theft,BNS Section 303 - Theft,2025-02-27,Nirmal,Khanapur PS,Officer113,Under Investigation
+FIR0396,C0396,Sekhar Raju,Public Nuisance,BNS Section 292 - Public Nuisance,2025-12-20,Khammam,Wyra PS,Officer76,Open
+FIR0397,C0397,Prasad Reddy,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-03-14,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0398,C0398,Radhika Prabhakar,Vehicle Theft,BNS Section 303 - Theft,2025-09-09,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0399,C0399,Rajesh Saini,Narcotics,NDPS Act Section 20 - Drug Possession,2025-09-13,Hyderabad,Charminar PS,Officer115,Under Investigation
+FIR0400,C0400,Rama Verma,Assault,BNS Section 115 - Hurt,2025-03-31,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0401,C0401,Gopal Dutt,Fraud,BNS Section 318 - Cheating,2026-03-29,Kamareddy,Yellareddy PS,Officer73,Open
+FIR0402,C0402,Kalyan Reddy,Assault,BNS Section 115 - Hurt,2025-09-06,Hanamkonda,Gopalapuram PS,Officer54,Under Investigation
+FIR0403,C0403,Ramesh Reddy,Robbery,BNS Section 309 - Robbery,2026-03-20,Nirmal,Bhainsa PS,Officer106,Under Investigation
+FIR0404,C0404,Laxman Naidu,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-01-17,Mahabubnagar,Mahabubnagar Town PS,Officer120,Open
+FIR0405,C0405,Vinay Somisetty,Extortion,BNS Section 308 - Extortion,2026-06-14,Mahabubnagar,Devarkadra PS,Officer58,Under Investigation
+FIR0406,C0406,Gopal Patel,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-03-12,Kamareddy,Banswada PS,Officer111,Open
+FIR0407,C0407,Kondal Rao,Theft,BNS Section 303 - Theft,2025-07-17,Hanamkonda,Gopalapuram PS,Officer114,Open
+FIR0408,C0408,Sekhar Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2026-03-25,Warangal,Intezargunj PS,Officer107,Open
+FIR0409,C0409,Madhavi Verma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-05-12,Bhadradri Kothagudem,Yellandu PS,Officer87,Chargesheet
+FIR0410,C0410,Anil Khan,Assault,BNS Section 115 - Hurt,2025-06-12,Adilabad,Adilabad Town PS,Officer110,Chargesheet
+FIR0411,C0411,Radhika Nair,Extortion,BNS Section 308 - Extortion,2025-04-09,Mahabubabad,Kuravi PS,Officer71,Open
+FIR0412,C0412,Mohan Karan,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-06-13,Jogulamba Gadwal,Alampur PS,Officer35,Open
+FIR0413,C0413,Bharathi Reddy,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-04-27,Suryapet,Suryapet Town PS,Officer66,Under Investigation
+FIR0414,C0414,Krishna Raju,Murder,BNS Section 103 - Murder,2025-09-25,Hyderabad,Banjara Hills PS,Officer92,Open
+FIR0415,C0415,Shankar Kalyani,Vehicle Theft,BNS Section 303 - Theft,2026-04-04,Yadadri Bhuvanagiri,Alair PS,Officer103,Open
+FIR0416,C0416,Mohan Sharma,Extortion,BNS Section 308 - Extortion,2026-04-01,Karimnagar,Choppadandi PS,Officer34,Under Investigation
+FIR0417,C0417,Sunil Choudhary,Narcotics,NDPS Act Section 20 - Drug Possession,2025-05-05,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Open
+FIR0418,C0418,Sekhar Raju,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-05-08,Hanamkonda,Hanamkonda PS,Officer47,Open
+FIR0419,C0419,Konda Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-06-16,Nalgonda,Nalgonda Town PS,Officer59,Chargesheet
+FIR0420,C0420,Vamshi Choudhary,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-06-28,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Open
+FIR0421,C0421,Venkatesh Goud,Burglary,BNS Section 331 - House-trespass,2025-06-09,Yadadri Bhuvanagiri,Choutuppal PS,Officer99,Open
+FIR0422,C0422,Krishna Reddem,Vehicle Theft,BNS Section 303 - Theft,2026-03-16,Medak,Medak Town PS,Officer116,Closed
+FIR0423,C0423,Bhaskar Babu,Vehicle Theft,BNS Section 303 - Theft,2025-03-11,Jagtial,Jagtial Town PS,Officer56,Closed
+FIR0424,C0424,Sandhya Mudiraj,Gambling,Telangana Gaming Act - Illegal Gambling,2025-12-05,Hanamkonda,Gopalapuram PS,Officer35,Closed
+FIR0425,C0425,Rama Reddy,Robbery,BNS Section 309 - Robbery,2026-04-04,Kumuram Bheem Asifabad,Kagaznagar PS,Officer109,Closed
+FIR0426,C0426,Gopal Pillai,Assault,BNS Section 115 - Hurt,2025-07-20,Medchal-Malkajgiri,Balanagar PS,Officer63,Under Investigation
+FIR0427,C0427,Vinay Raju,Assault,BNS Section 115 - Hurt,2025-03-13,Hanamkonda,Hanamkonda PS,Officer50,Under Investigation
+FIR0428,C0428,Vijay Dutt,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-07-16,Narayanpet,Makthal PS,Officer57,Closed
+FIR0429,C0429,Kiran Reddy,Robbery,BNS Section 309 - Robbery,2025-08-14,Jagtial,Jagtial Town PS,Officer99,Open
+FIR0430,C0430,Laxman Dutt,Robbery,BNS Section 309 - Robbery,2026-04-13,Khammam,Sathupally PS,Officer42,Closed
+FIR0431,C0431,Jafar Kiran,Narcotics,NDPS Act Section 20 - Drug Possession,2025-12-08,Adilabad,Utnoor PS,Officer38,Under Investigation
+FIR0432,C0432,Preethi Patel,Theft,BNS Section 303 - Theft,2026-06-12,Peddapalli,Peddapalli Town PS,Officer36,Open
+FIR0433,C0433,Vinay Choudhary,Assault,BNS Section 115 - Hurt,2026-06-11,Kamareddy,Yellareddy PS,Officer58,Under Investigation
+FIR0434,C0434,Laxman Choudhary,Assault,BNS Section 115 - Hurt,2026-01-12,Mulugu,Eturnagaram PS,Officer39,Closed
+FIR0435,C0435,Suresh Mudiraj,Assault,BNS Section 115 - Hurt,2026-06-10,Wanaparthy,Kothakota PS,Officer89,Open
+FIR0436,C0436,Konda Prabhakar,Gambling,Telangana Gaming Act - Illegal Gambling,2025-01-08,Mancherial,Chennur PS,Officer102,Open
+FIR0437,C0437,Srinivas Laxmi,Riot,BNS Section 189 - Rioting,2025-06-01,Hanamkonda,Gopalapuram PS,Officer37,Open
+FIR0438,C0438,Raghav Goud,Murder,BNS Section 103 - Murder,2025-06-09,Nagarkurnool,Kollapur PS,Officer57,Closed
+FIR0439,C0439,Kalyan Chary,Domestic Violence,BNS Section 85 - Domestic Violence,2025-02-22,Peddapalli,Manthani PS,Officer45,Closed
+FIR0440,C0440,Sudhakar Kumar,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-05-24,Vikarabad,Tandur PS,Officer107,Open
+FIR0441,C0441,Swapna Kiran,Burglary,BNS Section 331 - House-trespass,2025-09-20,Nagarkurnool,Kollapur PS,Officer57,Closed
+FIR0442,C0442,Radhika Verma,Gambling,Telangana Gaming Act - Illegal Gambling,2025-12-12,Hyderabad,Charminar PS,Officer115,Open
+FIR0443,C0443,Bhaskar Nair,Extortion,BNS Section 308 - Extortion,2026-06-18,Siddipet,Gajwel PS,Officer73,Closed
+FIR0444,C0444,Gopal Laxmi,Domestic Violence,BNS Section 85 - Domestic Violence,2025-12-23,Adilabad,Utnoor PS,Officer120,Open
+FIR0445,C0445,Sandhya Kumar,Vehicle Theft,BNS Section 303 - Theft,2025-01-11,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Under Investigation
+FIR0446,C0446,Konda Kalyani,Theft,BNS Section 303 - Theft,2025-04-12,Nirmal,Khanapur PS,Officer117,Under Investigation
+FIR0447,C0447,Kartik Babu,Theft,BNS Section 303 - Theft,2025-02-20,Mahabubabad,Kuravi PS,Officer71,Under Investigation
+FIR0448,C0448,Anil Dutt,Burglary,BNS Section 331 - House-trespass,2026-05-27,Karimnagar,Karimnagar II Town PS,Officer43,Closed
+FIR0449,C0449,Satish Khan,Robbery,BNS Section 309 - Robbery,2026-04-10,Medchal-Malkajgiri,Alwal PS,Officer35,Open
+FIR0450,C0450,Srinivas Kiran,Kidnapping,BNS Section 137 - Kidnapping,2025-11-29,Mahabubabad,Mahabubabad Town PS,Officer67,Closed
+FIR0451,C0451,Sunil Kiran,Kidnapping,BNS Section 137 - Kidnapping,2026-02-23,Jangaon,Jangaon Town PS,Officer94,Open
+FIR0452,C0452,Kondal Somisetty,Burglary,BNS Section 331 - House-trespass,2025-03-12,Nizamabad,Armoor PS,Officer95,Open
+FIR0453,C0453,Srinivas Patel,Murder,BNS Section 103 - Murder,2026-06-23,Wanaparthy,Kothakota PS,Officer89,Under Investigation
+FIR0454,C0454,Sudhakar Goud,Burglary,BNS Section 331 - House-trespass,2025-10-10,Siddipet,Gajwel PS,Officer94,Chargesheet
+FIR0455,C0455,Lakshmi Patel,Assault,BNS Section 115 - Hurt,2025-01-14,Adilabad,Utnoor PS,Officer38,Open
+FIR0456,C0456,Chandra Kuruma,Assault,BNS Section 115 - Hurt,2026-04-01,Jagtial,Jagtial Town PS,Officer47,Closed
+FIR0457,C0457,Vamshi Babu,Narcotics,NDPS Act Section 20 - Drug Possession,2025-12-19,Mahabubabad,Kuravi PS,Officer71,Under Investigation
+FIR0458,C0458,Raghav Joshi,Domestic Violence,BNS Section 85 - Domestic Violence,2026-05-12,Medchal-Malkajgiri,Balanagar PS,Officer63,Under Investigation
+FIR0459,C0459,Swapna Nair,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-11-13,Nagarkurnool,Kalwakurthy PS,Officer105,Open
+FIR0460,C0460,Ramesh Kiran,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-04-01,Narayanpet,Kosgi PS,Officer48,Under Investigation
+FIR0461,C0461,Mahesh Kiran,Assault,BNS Section 115 - Hurt,2025-12-29,Rajanna Sircilla,Vemulawada PS,Officer84,Open
+FIR0462,C0462,Raghav Joshi,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-05-18,Peddapalli,Peddapalli Town PS,Officer63,Open
+FIR0463,C0463,Shankar Mudiraj,Domestic Violence,BNS Section 85 - Domestic Violence,2025-05-12,Nalgonda,Nalgonda Town PS,Officer42,Open
+FIR0464,C0464,Ramesh Kuruma,Arson,BNS Section 326 - Mischief by Fire,2025-03-18,Medchal-Malkajgiri,Balanagar PS,Officer63,Under Investigation
+FIR0465,C0465,Konda Kumar,Kidnapping,BNS Section 137 - Kidnapping,2025-03-23,Adilabad,Utnoor PS,Officer38,Open
+FIR0466,C0466,Swapna Mudiraj,Kidnapping,BNS Section 137 - Kidnapping,2025-03-07,Jagtial,Korutla PS,Officer55,Open
+FIR0467,C0467,Krishna Chary,Public Nuisance,BNS Section 292 - Public Nuisance,2025-11-04,Nalgonda,Miryalaguda PS,Officer83,Under Investigation
+FIR0468,C0468,Naveen Nair,Vehicle Theft,BNS Section 303 - Theft,2025-10-28,Sangareddy,Zaheerabad PS,Officer77,Open
+FIR0469,C0469,Krishna Kumar,Extortion,BNS Section 308 - Extortion,2025-01-17,Mancherial,Mancherial Town PS,Officer118,Open
+FIR0470,C0470,Preethi Choudhary,Arson,BNS Section 326 - Mischief by Fire,2025-07-21,Kamareddy,Kamareddy Town PS,Officer39,Open
+FIR0471,C0471,Jagan Babu,Fraud,BNS Section 318 - Cheating,2025-10-18,Mancherial,Mancherial Town PS,Officer118,Under Investigation
+FIR0472,C0472,Naveen Nair,Robbery,BNS Section 309 - Robbery,2026-04-30,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0473,C0473,Preethi Raju,Assault,BNS Section 115 - Hurt,2025-07-08,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0474,C0474,Mahesh Sharma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-05-18,Nizamabad,Bodhan PS,Officer34,Closed
+FIR0475,C0475,Kalyan Mudiraj,Vehicle Theft,BNS Section 303 - Theft,2026-03-12,Kumuram Bheem Asifabad,Asifabad PS,Officer33,Under Investigation
+FIR0476,C0476,Mahesh Naidu,Domestic Violence,BNS Section 85 - Domestic Violence,2026-01-19,Jagtial,Korutla PS,Officer45,Open
+FIR0477,C0477,Swapna Dutt,Burglary,BNS Section 331 - House-trespass,2025-01-12,Hyderabad,Punjagutta PS,Officer100,Open
+FIR0478,C0478,Vikram Kalyani,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-24,Peddapalli,Ramagundam PS,Officer70,Open
+FIR0479,C0479,Narendra Dutt,Riot,BNS Section 189 - Rioting,2025-07-30,Karimnagar,Karimnagar I Town PS,Officer33,Chargesheet
+FIR0480,C0480,Vikram Kiran,Fraud,BNS Section 318 - Cheating,2026-05-23,Peddapalli,Ramagundam PS,Officer102,Open
+FIR0481,C0481,Gopal Patel,Gambling,Telangana Gaming Act - Illegal Gambling,2025-02-05,Jogulamba Gadwal,Alampur PS,Officer35,Under Investigation
+FIR0482,C0482,Kartik Yadav,Narcotics,NDPS Act Section 20 - Drug Possession,2025-12-16,Jangaon,Station Ghanpur PS,Officer79,Open
+FIR0483,C0483,Laxman Kalyani,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-05-10,Adilabad,Utnoor PS,Officer38,Open
+FIR0484,C0484,Gopal Pillai,Narcotics,NDPS Act Section 20 - Drug Possession,2025-03-24,Siddipet,Gajwel PS,Officer105,Open
+FIR0485,C0485,Chandra Sharma,Extortion,BNS Section 308 - Extortion,2025-12-02,Rajanna Sircilla,Mustabad PS,Officer104,Open
+FIR0486,C0486,Vijay Babu,Domestic Violence,BNS Section 85 - Domestic Violence,2025-12-17,Hyderabad,Punjagutta PS,Officer108,Under Investigation
+FIR0487,C0487,Arjun Singh,Assault,BNS Section 115 - Hurt,2026-06-07,Jangaon,Station Ghanpur PS,Officer34,Open
+FIR0488,C0488,Radhika Joshi,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-03-08,Warangal,Intezargunj PS,Officer74,Under Investigation
+FIR0489,C0489,Kondal Mudiraj,Narcotics,NDPS Act Section 20 - Drug Possession,2025-08-13,Mahabubabad,Kuravi PS,Officer62,Open
+FIR0490,C0490,Kondal Gupta,Robbery,BNS Section 309 - Robbery,2025-04-01,Mancherial,Chennur PS,Officer49,Under Investigation
+FIR0491,C0491,Satish Babu,Murder,BNS Section 103 - Murder,2025-08-04,Peddapalli,Ramagundam PS,Officer70,Open
+FIR0492,C0492,Prasad Venkat,Robbery,BNS Section 309 - Robbery,2026-04-17,Vikarabad,Pargi PS,Officer109,Open
+FIR0493,C0493,Sandeep Kuruma,Public Nuisance,BNS Section 292 - Public Nuisance,2025-11-11,Yadadri Bhuvanagiri,Alair PS,Officer84,Open
+FIR0494,C0494,Swapna Pillai,Assault,BNS Section 115 - Hurt,2025-04-17,Suryapet,Suryapet Town PS,Officer66,Under Investigation
+FIR0495,C0495,Rama Venkat,Robbery,BNS Section 309 - Robbery,2026-03-08,Narayanpet,Narayanpet Town PS,Officer54,Open
+FIR0496,C0496,Ramesh Khan,Fraud,BNS Section 318 - Cheating,2025-03-23,Bhadradri Kothagudem,Yellandu PS,Officer87,Under Investigation
+FIR0497,C0497,Pradeep Bhat,Fraud,BNS Section 318 - Cheating,2025-09-23,Jayashankar Bhupalpally,Mahadevpur PS,Officer114,Open
+FIR0498,C0498,Kiran Karan,Extortion,BNS Section 308 - Extortion,2025-12-10,Wanaparthy,Pebbair PS,Officer82,Open
+FIR0499,C0499,Ravi Naidu,Arson,BNS Section 326 - Mischief by Fire,2025-09-05,Kumuram Bheem Asifabad,Kagaznagar PS,Officer109,Open
+FIR0500,C0500,Sandhya Pillai,Murder,BNS Section 103 - Murder,2025-02-28,Hyderabad,Punjagutta PS,Officer78,Chargesheet
+FIR0501,C0501,Gopal Khan,Vehicle Theft,BNS Section 303 - Theft,2025-08-26,Yadadri Bhuvanagiri,Choutuppal PS,Officer69,Under Investigation
+FIR0502,C0502,Kiran Babu,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-10-13,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0503,C0503,Gopal Choudhary,Theft,BNS Section 303 - Theft,2025-05-16,Mahabubnagar,Mahabubnagar Town PS,Officer78,Open
+FIR0504,C0504,Gopal Venkat,Kidnapping,BNS Section 137 - Kidnapping,2026-04-13,Peddapalli,Manthani PS,Officer78,Chargesheet
+FIR0505,C0505,Sai Verma,Arson,BNS Section 326 - Mischief by Fire,2026-03-07,Jayashankar Bhupalpally,Kataram PS,Officer111,Open
+FIR0506,C0506,Rama Chary,Fraud,BNS Section 318 - Cheating,2026-05-31,Mahabubabad,Dornakal PS,Officer119,Chargesheet
+FIR0507,C0507,Vikram Joshi,Murder,BNS Section 103 - Murder,2026-04-06,Rajanna Sircilla,Sircilla Town PS,Officer113,Under Investigation
+FIR0508,C0508,Kiran Mudiraj,Murder,BNS Section 103 - Murder,2025-09-01,Jagtial,Jagtial Town PS,Officer113,Under Investigation
+FIR0509,C0509,Preethi Singh,Arson,BNS Section 326 - Mischief by Fire,2025-10-02,Karimnagar,Karimnagar III Town PS,Officer53,Open
+FIR0510,C0510,Kiran Naidu,Robbery,BNS Section 309 - Robbery,2025-05-28,Karimnagar,Karimnagar II Town PS,Officer101,Open
+FIR0511,C0511,Sunil Pillai,Theft,BNS Section 303 - Theft,2025-07-26,Sangareddy,Zaheerabad PS,Officer40,Open
+FIR0512,C0512,Lakshmi Naidu,Domestic Violence,BNS Section 85 - Domestic Violence,2025-06-11,Jangaon,Station Ghanpur PS,Officer36,Open
+FIR0513,C0513,Vamshi Kuruma,Murder,BNS Section 103 - Murder,2025-03-20,Nalgonda,Nalgonda Town PS,Officer41,Under Investigation
+FIR0514,C0514,Bharathi Yadav,Narcotics,NDPS Act Section 20 - Drug Possession,2025-04-30,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0515,C0515,Rajesh Singh,Extortion,BNS Section 308 - Extortion,2026-05-07,Jangaon,Palakurthy PS,Officer70,Open
+FIR0516,C0516,Swapna Prabhakar,Narcotics,NDPS Act Section 20 - Drug Possession,2025-02-06,Kamareddy,Kamareddy Town PS,Officer49,Closed
+FIR0517,C0517,Sharada Chary,Theft,BNS Section 303 - Theft,2025-04-16,Warangal,Mills Colony PS,Officer60,Chargesheet
+FIR0518,C0518,Radhika Goud,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-02-02,Wanaparthy,Wanaparthy Town PS,Officer95,Open
+FIR0519,C0519,Sai Goud,Robbery,BNS Section 309 - Robbery,2025-09-27,Nagarkurnool,Nagarkurnool Town PS,Officer52,Under Investigation
+FIR0520,C0520,Ramesh Nair,Vehicle Theft,BNS Section 303 - Theft,2025-01-01,Kumuram Bheem Asifabad,Kagaznagar PS,Officer109,Chargesheet
+FIR0521,C0521,Chandra Kalyani,Theft,BNS Section 303 - Theft,2026-06-23,Jogulamba Gadwal,Dharur PS,Officer112,Open
+FIR0522,C0522,Sandeep Rao,Domestic Violence,BNS Section 85 - Domestic Violence,2026-04-01,Wanaparthy,Wanaparthy Town PS,Officer95,Closed
+FIR0523,C0523,Satish Joshi,Vehicle Theft,BNS Section 303 - Theft,2026-01-16,Rangareddy,Rajendranagar PS,Officer98,Open
+FIR0524,C0524,Sai Laxmi,Riot,BNS Section 189 - Rioting,2025-01-17,Nalgonda,Miryalaguda PS,Officer83,Open
+FIR0525,C0525,Prasad Pillai,Assault,BNS Section 115 - Hurt,2025-11-25,Mahabubabad,Mahabubabad Town PS,Officer67,Open
+FIR0526,C0526,Chandra Patel,Public Nuisance,BNS Section 292 - Public Nuisance,2026-05-28,Siddipet,Gajwel PS,Officer110,Closed
+FIR0527,C0527,Vamshi Yadav,Robbery,BNS Section 309 - Robbery,2026-05-18,Nizamabad,Bodhan PS,Officer34,Open
+FIR0528,C0528,Ravi Sharma,Fraud,BNS Section 318 - Cheating,2025-05-20,Vikarabad,Vikarabad Town PS,Officer32,Open
+FIR0529,C0529,Vamshi Sharma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-04-13,Nagarkurnool,Nagarkurnool Town PS,Officer33,Open
+FIR0530,C0530,Sekhar Sharma,Fraud,BNS Section 318 - Cheating,2025-08-02,Jayashankar Bhupalpally,Kataram PS,Officer56,Closed
+FIR0531,C0531,Sudhakar Reddy,Kidnapping,BNS Section 137 - Kidnapping,2025-11-13,Wanaparthy,Kothakota PS,Officer81,Open
+FIR0532,C0532,Anil Mudiraj,Kidnapping,BNS Section 137 - Kidnapping,2025-11-26,Nizamabad,Armoor PS,Officer117,Open
+FIR0533,C0533,Vinay Venkat,Arson,BNS Section 326 - Mischief by Fire,2025-11-04,Siddipet,Gajwel PS,Officer89,Chargesheet
+FIR0534,C0534,Praveen Rao,Gambling,Telangana Gaming Act - Illegal Gambling,2025-09-26,Jangaon,Jangaon Town PS,Officer94,Closed
+FIR0535,C0535,Madhavi Bhat,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-11-23,Adilabad,Bela PS,Officer100,Under Investigation
+FIR0536,C0536,Anil Sharma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-01-04,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0537,C0537,Narendra Kiran,Arson,BNS Section 326 - Mischief by Fire,2025-08-17,Jangaon,Station Ghanpur PS,Officer53,Closed
+FIR0538,C0538,Vikram Yadav,Extortion,BNS Section 308 - Extortion,2026-02-22,Adilabad,Utnoor PS,Officer120,Closed
+FIR0539,C0539,Sandhya Patel,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-05-02,Narayanpet,Kosgi PS,Officer99,Chargesheet
+FIR0540,C0540,Venkatesh Reddem,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-09,Mahabubnagar,Devarkadra PS,Officer58,Chargesheet
+FIR0541,C0541,Kiran Chary,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-07-09,Suryapet,Huzurnagar PS,Officer101,Chargesheet
+FIR0542,C0542,Jafar Gupta,Public Nuisance,BNS Section 292 - Public Nuisance,2026-04-19,Sangareddy,Sangareddy Town PS,Officer41,Under Investigation
+FIR0543,C0543,Jafar Goud,Robbery,BNS Section 309 - Robbery,2026-03-16,Warangal,Subedari PS,Officer96,Open
+FIR0544,C0544,Jagan Goud,Kidnapping,BNS Section 137 - Kidnapping,2025-08-10,Mahabubabad,Mahabubabad Town PS,Officer67,Open
+FIR0545,C0545,Lakshmi Joshi,Robbery,BNS Section 309 - Robbery,2025-11-26,Mahabubabad,Mahabubabad Town PS,Officer67,Open
+FIR0546,C0546,Jafar Rao,Burglary,BNS Section 331 - House-trespass,2026-06-29,Mahabubabad,Dornakal PS,Officer94,Chargesheet
+FIR0547,C0547,Mohan Singh,Arson,BNS Section 326 - Mischief by Fire,2026-06-10,Hyderabad,Jubilee Hills PS,Officer79,Open
+FIR0548,C0548,Narendra Goud,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-05-30,Yadadri Bhuvanagiri,Bhongir PS,Officer79,Open
+FIR0549,C0549,Gopal Patel,Assault,BNS Section 115 - Hurt,2025-05-17,Jangaon,Station Ghanpur PS,Officer103,Open
+FIR0550,C0550,Kiran Singh,Extortion,BNS Section 308 - Extortion,2025-05-22,Nizamabad,Armoor PS,Officer37,Chargesheet
+FIR0551,C0551,Sharada Rao,Riot,BNS Section 189 - Rioting,2025-12-25,Kumuram Bheem Asifabad,Sirpur PS,Officer50,Open
+FIR0552,C0552,Preethi Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-03-27,Warangal,Intezargunj PS,Officer114,Open
+FIR0553,C0553,Anitha Somisetty,Public Nuisance,BNS Section 292 - Public Nuisance,2025-11-30,Khammam,Sathupally PS,Officer51,Chargesheet
+FIR0554,C0554,Sharada Babu,Vehicle Theft,BNS Section 303 - Theft,2026-02-07,Mahabubabad,Mahabubabad Town PS,Officer67,Under Investigation
+FIR0555,C0555,Jagan Patel,Domestic Violence,BNS Section 85 - Domestic Violence,2025-07-22,Kumuram Bheem Asifabad,Kagaznagar PS,Officer64,Closed
+FIR0556,C0556,Sai Dutt,Assault,BNS Section 115 - Hurt,2026-07-02,Jagtial,Korutla PS,Officer68,Open
+FIR0557,C0557,Venkatesh Mudiraj,Kidnapping,BNS Section 137 - Kidnapping,2026-02-07,Adilabad,Adilabad Town PS,Officer106,Under Investigation
+FIR0558,C0558,Sharada Kuruma,Robbery,BNS Section 309 - Robbery,2025-09-29,Hanamkonda,Gopalapuram PS,Officer45,Under Investigation
+FIR0559,C0559,Kalyan Patel,Vehicle Theft,BNS Section 303 - Theft,2025-01-18,Kamareddy,Kamareddy Town PS,Officer110,Open
+FIR0560,C0560,Vijay Laxmi,Domestic Violence,BNS Section 85 - Domestic Violence,2025-10-01,Warangal,Mills Colony PS,Officer60,Open
+FIR0561,C0561,Lakshmi Rao,Robbery,BNS Section 309 - Robbery,2026-03-28,Medak,Narsapur PS,Officer84,Under Investigation
+FIR0562,C0562,Radhika Bhat,Murder,BNS Section 103 - Murder,2025-07-01,Warangal,Subedari PS,Officer96,Chargesheet
+FIR0563,C0563,Anitha Sharma,Riot,BNS Section 189 - Rioting,2025-04-13,Warangal,Subedari PS,Officer96,Chargesheet
+FIR0564,C0564,Sandhya Pillai,Extortion,BNS Section 308 - Extortion,2026-01-04,Rajanna Sircilla,Mustabad PS,Officer104,Closed
+FIR0565,C0565,Kalyan Nair,Public Nuisance,BNS Section 292 - Public Nuisance,2025-08-12,Narayanpet,Kosgi PS,Officer48,Open
+FIR0566,C0566,Laxman Khan,Arson,BNS Section 326 - Mischief by Fire,2025-01-04,Sangareddy,Zaheerabad PS,Officer77,Open
+FIR0567,C0567,Raghav Khan,Gambling,Telangana Gaming Act - Illegal Gambling,2025-07-17,Yadadri Bhuvanagiri,Choutuppal PS,Officer56,Under Investigation
+FIR0568,C0568,Bharathi Verma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-01-23,Jagtial,Jagtial Town PS,Officer73,Closed
+FIR0569,C0569,Anitha Singh,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-05-18,Sangareddy,Zaheerabad PS,Officer40,Open
+FIR0570,C0570,Satish Dutt,Fraud,BNS Section 318 - Cheating,2025-06-01,Jangaon,Station Ghanpur PS,Officer70,Under Investigation
+FIR0571,C0571,Kondal Naidu,Theft,BNS Section 303 - Theft,2026-04-15,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0572,C0572,Rama Prabhakar,Gambling,Telangana Gaming Act - Illegal Gambling,2026-04-10,Nizamabad,Bodhan PS,Officer34,Open
+FIR0573,C0573,Krishna Babu,Kidnapping,BNS Section 137 - Kidnapping,2025-05-23,Rajanna Sircilla,Sircilla Town PS,Officer44,Under Investigation
+FIR0574,C0574,Bharathi Chary,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-05-01,Siddipet,Husnabad PS,Officer83,Open
+FIR0575,C0575,Bhaskar Somisetty,Assault,BNS Section 115 - Hurt,2025-12-20,Karimnagar,Karimnagar III Town PS,Officer47,Under Investigation
+FIR0576,C0576,Kiran Reddem,Public Nuisance,BNS Section 292 - Public Nuisance,2025-11-01,Vikarabad,Pargi PS,Officer109,Under Investigation
+FIR0577,C0577,Rajesh Bhat,Vehicle Theft,BNS Section 303 - Theft,2026-07-15,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0578,C0578,Praveen Choudhary,Murder,BNS Section 103 - Murder,2025-02-20,Warangal,Intezargunj PS,Officer102,Chargesheet
+FIR0579,C0579,Ravi Choudhary,Extortion,BNS Section 308 - Extortion,2025-09-03,Rajanna Sircilla,Mustabad PS,Officer104,Open
+FIR0580,C0580,Konda Choudhary,Domestic Violence,BNS Section 85 - Domestic Violence,2025-09-08,Peddapalli,Ramagundam PS,Officer64,Open
+FIR0581,C0581,Laxman Nair,Fraud,BNS Section 318 - Cheating,2025-06-18,Jangaon,Jangaon Town PS,Officer94,Under Investigation
+FIR0582,C0582,Konda Kalyani,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-08-05,Vikarabad,Tandur PS,Officer44,Open
+FIR0583,C0583,Kartik Verma,Vehicle Theft,BNS Section 303 - Theft,2026-02-21,Mahabubabad,Kuravi PS,Officer71,Open
+FIR0584,C0584,Jagan Joshi,Public Nuisance,BNS Section 292 - Public Nuisance,2025-05-02,Kumuram Bheem Asifabad,Kagaznagar PS,Officer58,Under Investigation
+FIR0585,C0585,Prasad Venkat,Burglary,BNS Section 331 - House-trespass,2026-06-28,Jangaon,Station Ghanpur PS,Officer115,Open
+FIR0586,C0586,Shankar Naidu,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-01-17,Adilabad,Adilabad Town PS,Officer106,Open
+FIR0587,C0587,Pradeep Yadav,Domestic Violence,BNS Section 85 - Domestic Violence,2025-03-03,Jangaon,Station Ghanpur PS,Officer39,Open
+FIR0588,C0588,Vamshi Reddy,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-06-16,Rangareddy,Gachibowli PS,Officer47,Open
+FIR0589,C0589,Rama Chary,Fraud,BNS Section 318 - Cheating,2025-03-11,Kumuram Bheem Asifabad,Sirpur PS,Officer113,Under Investigation
+FIR0590,C0590,Kondal Reddy,Assault,BNS Section 115 - Hurt,2025-01-13,Mahabubnagar,Mahabubnagar Town PS,Officer104,Chargesheet
+FIR0591,C0591,Srinivas Karan,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-04,Yadadri Bhuvanagiri,Bhongir PS,Officer110,Open
+FIR0592,C0592,Sandeep Yadav,Vehicle Theft,BNS Section 303 - Theft,2025-06-10,Mahabubabad,Dornakal PS,Officer105,Closed
+FIR0593,C0593,Bharathi Rao,Kidnapping,BNS Section 137 - Kidnapping,2026-03-18,Mahabubnagar,Jadcherla PS,Officer44,Under Investigation
+FIR0594,C0594,Ravi Naidu,Vehicle Theft,BNS Section 303 - Theft,2026-03-11,Yadadri Bhuvanagiri,Choutuppal PS,Officer56,Chargesheet
+FIR0595,C0595,Kalyan Chary,Public Nuisance,BNS Section 292 - Public Nuisance,2026-06-14,Nizamabad,Armoor PS,Officer67,Open
+FIR0596,C0596,Preethi Kuruma,Riot,BNS Section 189 - Rioting,2026-05-03,Nalgonda,Nalgonda Town PS,Officer63,Under Investigation
+FIR0597,C0597,Prasad Laxmi,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-08-04,Mahabubnagar,Mahabubnagar Town PS,Officer100,Closed
+FIR0598,C0598,Narendra Somisetty,Murder,BNS Section 103 - Murder,2026-05-18,Jogulamba Gadwal,Alampur PS,Officer35,Open
+FIR0599,C0599,Srinivas Naidu,Kidnapping,BNS Section 137 - Kidnapping,2026-01-05,Peddapalli,Manthani PS,Officer64,Closed
+FIR0600,C0600,Satish Laxmi,Fraud,BNS Section 318 - Cheating,2025-07-31,Adilabad,Adilabad Town PS,Officer106,Open
+FIR0601,C0601,Pradeep Patel,Burglary,BNS Section 331 - House-trespass,2025-07-16,Narayanpet,Kosgi PS,Officer99,Open
+FIR0602,C0602,Vinay Yadav,Kidnapping,BNS Section 137 - Kidnapping,2026-04-21,Mahabubnagar,Devarkadra PS,Officer113,Chargesheet
+FIR0603,C0603,Chandra Naidu,Kidnapping,BNS Section 137 - Kidnapping,2026-01-17,Wanaparthy,Wanaparthy Town PS,Officer95,Under Investigation
+FIR0604,C0604,Bhaskar Prabhakar,Gambling,Telangana Gaming Act - Illegal Gambling,2025-08-22,Karimnagar,Choppadandi PS,Officer88,Open
+FIR0605,C0605,Kalyan Reddy,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-04-30,Jangaon,Station Ghanpur PS,Officer80,Open
+FIR0606,C0606,Harish Laxmi,Vehicle Theft,BNS Section 303 - Theft,2026-03-29,Narayanpet,Narayanpet Town PS,Officer59,Open
+FIR0607,C0607,Kartik Nair,Extortion,BNS Section 308 - Extortion,2026-02-13,Mulugu,Mulugu Town PS,Officer72,Under Investigation
+FIR0608,C0608,Swapna Venkat,Public Nuisance,BNS Section 292 - Public Nuisance,2025-12-18,Medak,Narsapur PS,Officer52,Under Investigation
+FIR0609,C0609,Bharathi Karan,Robbery,BNS Section 309 - Robbery,2025-09-10,Yadadri Bhuvanagiri,Bhongir PS,Officer68,Under Investigation
+FIR0610,C0610,Naveen Reddem,Theft,BNS Section 303 - Theft,2025-03-18,Medchal-Malkajgiri,Balanagar PS,Officer63,Chargesheet
+FIR0611,C0611,Harish Dutt,Murder,BNS Section 103 - Murder,2026-01-08,Kumuram Bheem Asifabad,Kagaznagar PS,Officer101,Under Investigation
+FIR0612,C0612,Ramesh Sharma,Murder,BNS Section 103 - Murder,2026-06-08,Siddipet,Husnabad PS,Officer66,Open
+FIR0613,C0613,Kiran Mudiraj,Burglary,BNS Section 331 - House-trespass,2026-05-01,Wanaparthy,Wanaparthy Town PS,Officer95,Under Investigation
+FIR0614,C0614,Krishna Kumar,Arson,BNS Section 326 - Mischief by Fire,2025-01-26,Adilabad,Utnoor PS,Officer120,Open
+FIR0615,C0615,Vamshi Rao,Public Nuisance,BNS Section 292 - Public Nuisance,2026-02-07,Mancherial,Chennur PS,Officer38,Open
+FIR0616,C0616,Vijay Choudhary,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-08-22,Karimnagar,Karimnagar II Town PS,Officer111,Open
+FIR0617,C0617,Sandeep Mudiraj,Burglary,BNS Section 331 - House-trespass,2025-03-22,Mahabubabad,Dornakal PS,Officer59,Closed
+FIR0618,C0618,Radhika Reddy,Murder,BNS Section 103 - Murder,2025-06-12,Mulugu,Venkatapuram PS,Officer88,Under Investigation
+FIR0619,C0619,Mahesh Chary,Arson,BNS Section 326 - Mischief by Fire,2025-05-30,Karimnagar,Karimnagar II Town PS,Officer57,Open
+FIR0620,C0620,Vikram Sharma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-28,Jogulamba Gadwal,Dharur PS,Officer119,Open
+FIR0621,C0621,Krishna Somisetty,Assault,BNS Section 115 - Hurt,2025-11-11,Rajanna Sircilla,Vemulawada PS,Officer84,Open
+FIR0622,C0622,Bhaskar Goud,Robbery,BNS Section 309 - Robbery,2025-08-02,Kamareddy,Kamareddy Town PS,Officer49,Under Investigation
+FIR0623,C0623,Sharada Kalyani,Murder,BNS Section 103 - Murder,2025-01-11,Mulugu,Eturnagaram PS,Officer39,Under Investigation
+FIR0624,C0624,Pradeep Bhat,Extortion,BNS Section 308 - Extortion,2026-04-02,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Under Investigation
+FIR0625,C0625,Praveen Prabhakar,Narcotics,NDPS Act Section 20 - Drug Possession,2026-06-28,Hyderabad,Punjagutta PS,Officer113,Open
+FIR0626,C0626,Praveen Pillai,Gambling,Telangana Gaming Act - Illegal Gambling,2025-12-25,Adilabad,Utnoor PS,Officer38,Open
+FIR0627,C0627,Radhika Kiran,Riot,BNS Section 189 - Rioting,2025-11-27,Siddipet,Gajwel PS,Officer48,Closed
+FIR0628,C0628,Kondal Reddy,Fraud,BNS Section 318 - Cheating,2026-01-02,Jangaon,Palakurthy PS,Officer56,Under Investigation
+FIR0629,C0629,Sai Goud,Riot,BNS Section 189 - Rioting,2025-09-13,Jogulamba Gadwal,Dharur PS,Officer112,Open
+FIR0630,C0630,Gopal Kumar,Arson,BNS Section 326 - Mischief by Fire,2026-02-23,Siddipet,Husnabad PS,Officer54,Under Investigation
+FIR0631,C0631,Harish Kiran,Theft,BNS Section 303 - Theft,2026-05-04,Nizamabad,Armoor PS,Officer108,Closed
+FIR0632,C0632,Harish Singh,Murder,BNS Section 103 - Murder,2026-07-05,Hanamkonda,Gopalapuram PS,Officer50,Chargesheet
+FIR0633,C0633,Ramesh Dutt,Robbery,BNS Section 309 - Robbery,2025-10-30,Jogulamba Gadwal,Gadwal Town PS,Officer90,Closed
+FIR0634,C0634,Laxman Raju,Domestic Violence,BNS Section 85 - Domestic Violence,2025-05-10,Nagarkurnool,Kollapur PS,Officer57,Under Investigation
+FIR0635,C0635,Sandeep Mudiraj,Riot,BNS Section 189 - Rioting,2025-10-02,Hyderabad,Banjara Hills PS,Officer92,Open
+FIR0636,C0636,Preethi Dutt,Extortion,BNS Section 308 - Extortion,2025-10-04,Jagtial,Korutla PS,Officer116,Open
+FIR0637,C0637,Preethi Venkat,Assault,BNS Section 115 - Hurt,2026-06-11,Rangareddy,Rajendranagar PS,Officer45,Open
+FIR0638,C0638,Swapna Pillai,Domestic Violence,BNS Section 85 - Domestic Violence,2026-04-14,Khammam,Sathupally PS,Officer42,Open
+FIR0639,C0639,Bharathi Chary,Riot,BNS Section 189 - Rioting,2026-03-20,Peddapalli,Peddapalli Town PS,Officer93,Open
+FIR0640,C0640,Krishna Babu,Arson,BNS Section 326 - Mischief by Fire,2025-07-31,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Chargesheet
+FIR0641,C0641,Sharada Goud,Vehicle Theft,BNS Section 303 - Theft,2025-01-13,Nalgonda,Nalgonda Town PS,Officer79,Under Investigation
+FIR0642,C0642,Laxman Nair,Narcotics,NDPS Act Section 20 - Drug Possession,2025-11-06,Adilabad,Utnoor PS,Officer120,Closed
+FIR0643,C0643,Satish Goud,Arson,BNS Section 326 - Mischief by Fire,2025-03-31,Nagarkurnool,Kalwakurthy PS,Officer105,Closed
+FIR0644,C0644,Ramesh Chary,Fraud,BNS Section 318 - Cheating,2025-05-27,Karimnagar,Karimnagar I Town PS,Officer86,Open
+FIR0645,C0645,Preethi Mudiraj,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-10-02,Khammam,Wyra PS,Officer75,Closed
+FIR0646,C0646,Kartik Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2025-08-30,Mahabubnagar,Jadcherla PS,Officer44,Chargesheet
+FIR0647,C0647,Pradeep Yadav,Gambling,Telangana Gaming Act - Illegal Gambling,2026-02-24,Vikarabad,Tandur PS,Officer94,Open
+FIR0648,C0648,Kiran Verma,Narcotics,NDPS Act Section 20 - Drug Possession,2026-03-18,Kumuram Bheem Asifabad,Sirpur PS,Officer119,Under Investigation
+FIR0649,C0649,Bhaskar Naidu,Narcotics,NDPS Act Section 20 - Drug Possession,2025-08-26,Khammam,Khammam Town PS,Officer70,Open
+FIR0650,C0650,Jafar Joshi,Vehicle Theft,BNS Section 303 - Theft,2026-04-26,Vikarabad,Pargi PS,Officer109,Open
+FIR0651,C0651,Narendra Bhat,Gambling,Telangana Gaming Act - Illegal Gambling,2025-02-24,Adilabad,Bela PS,Officer100,Under Investigation
+FIR0652,C0652,Praveen Prabhakar,Robbery,BNS Section 309 - Robbery,2025-11-08,Siddipet,Siddipet Town PS,Officer105,Open
+FIR0653,C0653,Vijay Dutt,Extortion,BNS Section 308 - Extortion,2026-06-29,Narayanpet,Narayanpet Town PS,Officer104,Open
+FIR0654,C0654,Madhavi Joshi,Public Nuisance,BNS Section 292 - Public Nuisance,2026-02-28,Hyderabad,Jubilee Hills PS,Officer79,Under Investigation
+FIR0655,C0655,Radhika Sharma,Narcotics,NDPS Act Section 20 - Drug Possession,2026-05-05,Kumuram Bheem Asifabad,Sirpur PS,Officer61,Open
+FIR0656,C0656,Anil Somisetty,Gambling,Telangana Gaming Act - Illegal Gambling,2025-03-25,Rangareddy,Gachibowli PS,Officer106,Under Investigation
+FIR0657,C0657,Naveen Pillai,Domestic Violence,BNS Section 85 - Domestic Violence,2025-09-15,Karimnagar,Karimnagar II Town PS,Officer97,Open
+FIR0658,C0658,Vinay Rao,Murder,BNS Section 103 - Murder,2026-03-13,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0659,C0659,Mohan Yadav,Murder,BNS Section 103 - Murder,2026-07-04,Mahabubnagar,Mahabubnagar Town PS,Officer57,Under Investigation
+FIR0660,C0660,Bharathi Yadav,Extortion,BNS Section 308 - Extortion,2025-04-07,Nalgonda,Nalgonda Town PS,Officer73,Open
+FIR0661,C0661,Vamshi Bhat,Murder,BNS Section 103 - Murder,2026-03-16,Mahabubabad,Dornakal PS,Officer40,Chargesheet
+FIR0662,C0662,Chandra Reddem,Riot,BNS Section 189 - Rioting,2026-06-18,Suryapet,Huzurnagar PS,Officer101,Closed
+FIR0663,C0663,Anil Somisetty,Robbery,BNS Section 309 - Robbery,2026-01-05,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0664,C0664,Gopal Patel,Narcotics,NDPS Act Section 20 - Drug Possession,2026-02-13,Rajanna Sircilla,Vemulawada PS,Officer84,Open
+FIR0665,C0665,Venkatesh Chary,Vehicle Theft,BNS Section 303 - Theft,2026-06-13,Rajanna Sircilla,Vemulawada PS,Officer84,Chargesheet
+FIR0666,C0666,Vikram Kalyani,Arson,BNS Section 326 - Mischief by Fire,2025-02-23,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Under Investigation
+FIR0667,C0667,Praveen Venkat,Assault,BNS Section 115 - Hurt,2025-09-05,Adilabad,Adilabad Town PS,Officer110,Open
+FIR0668,C0668,Ravi Kumar,Robbery,BNS Section 309 - Robbery,2026-02-04,Jogulamba Gadwal,Dharur PS,Officer55,Open
+FIR0669,C0669,Sunil Sharma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-10-01,Narayanpet,Narayanpet Town PS,Officer107,Open
+FIR0670,C0670,Konda Babu,Public Nuisance,BNS Section 292 - Public Nuisance,2026-03-11,Khammam,Sathupally PS,Officer42,Open
+FIR0671,C0671,Gopal Reddem,Domestic Violence,BNS Section 85 - Domestic Violence,2026-05-01,Yadadri Bhuvanagiri,Choutuppal PS,Officer42,Open
+FIR0672,C0672,Narendra Verma,Riot,BNS Section 189 - Rioting,2025-03-28,Narayanpet,Narayanpet Town PS,Officer61,Closed
+FIR0673,C0673,Shankar Khan,Assault,BNS Section 115 - Hurt,2026-02-24,Warangal,Subedari PS,Officer96,Open
+FIR0674,C0674,Vijay Nair,Burglary,BNS Section 331 - House-trespass,2026-01-23,Yadadri Bhuvanagiri,Alair PS,Officer118,Open
+FIR0675,C0675,Swapna Saini,Fraud,BNS Section 318 - Cheating,2026-02-05,Mahabubnagar,Mahabubnagar Town PS,Officer80,Under Investigation
+FIR0676,C0676,Bhaskar Joshi,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-06-03,Medak,Ramayampet PS,Officer104,Open
+FIR0677,C0677,Mohan Reddem,Burglary,BNS Section 331 - House-trespass,2025-09-26,Warangal,Mamnoor PS,Officer112,Closed
+FIR0678,C0678,Vinay Patel,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-12-04,Nirmal,Khanapur PS,Officer119,Open
+FIR0679,C0679,Kiran Khan,Gambling,Telangana Gaming Act - Illegal Gambling,2025-04-12,Adilabad,Utnoor PS,Officer38,Under Investigation
+FIR0680,C0680,Rajesh Reddem,Riot,BNS Section 189 - Rioting,2025-04-26,Adilabad,Bela PS,Officer100,Under Investigation
+FIR0681,C0681,Vikram Karan,Domestic Violence,BNS Section 85 - Domestic Violence,2025-01-10,Kamareddy,Yellareddy PS,Officer91,Closed
+FIR0682,C0682,Sudhakar Singh,Narcotics,NDPS Act Section 20 - Drug Possession,2026-01-30,Rangareddy,Rajendranagar PS,Officer37,Open
+FIR0683,C0683,Ramesh Kuruma,Riot,BNS Section 189 - Rioting,2025-04-21,Narayanpet,Kosgi PS,Officer99,Chargesheet
+FIR0684,C0684,Vamshi Nair,Arson,BNS Section 326 - Mischief by Fire,2025-05-06,Peddapalli,Ramagundam PS,Officer82,Open
+FIR0685,C0685,Lakshmi Saini,Narcotics,NDPS Act Section 20 - Drug Possession,2025-04-01,Hanamkonda,Gopalapuram PS,Officer47,Under Investigation
+FIR0686,C0686,Sudhakar Sharma,Extortion,BNS Section 308 - Extortion,2026-06-14,Kumuram Bheem Asifabad,Asifabad PS,Officer33,Under Investigation
+FIR0687,C0687,Vikram Babu,Fraud,BNS Section 318 - Cheating,2025-05-10,Mahabubabad,Mahabubabad Town PS,Officer67,Under Investigation
+FIR0688,C0688,Vijay Khan,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-03-15,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Open
+FIR0689,C0689,Sunil Saini,Arson,BNS Section 326 - Mischief by Fire,2025-04-20,Hyderabad,Punjagutta PS,Officer99,Chargesheet
+FIR0690,C0690,Swapna Khan,Assault,BNS Section 115 - Hurt,2026-03-02,Medak,Narsapur PS,Officer50,Closed
+FIR0691,C0691,Jafar Kuruma,Public Nuisance,BNS Section 292 - Public Nuisance,2025-03-27,Medchal-Malkajgiri,Alwal PS,Officer66,Chargesheet
+FIR0692,C0692,Bharathi Naidu,Assault,BNS Section 115 - Hurt,2025-07-27,Karimnagar,Choppadandi PS,Officer39,Open
+FIR0693,C0693,Kondal Mudiraj,Narcotics,NDPS Act Section 20 - Drug Possession,2025-10-22,Mulugu,Venkatapuram PS,Officer88,Open
+FIR0694,C0694,Kartik Naidu,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-06-21,Mahabubabad,Dornakal PS,Officer88,Under Investigation
+FIR0695,C0695,Venkatesh Nair,Assault,BNS Section 115 - Hurt,2025-09-13,Vikarabad,Tandur PS,Officer80,Open
+FIR0696,C0696,Vinay Gupta,Narcotics,NDPS Act Section 20 - Drug Possession,2025-02-25,Jogulamba Gadwal,Gadwal Town PS,Officer98,Closed
+FIR0697,C0697,Naveen Reddy,Robbery,BNS Section 309 - Robbery,2026-07-11,Rajanna Sircilla,Vemulawada PS,Officer84,Open
+FIR0698,C0698,Kalyan Singh,Public Nuisance,BNS Section 292 - Public Nuisance,2025-12-09,Bhadradri Kothagudem,Kothagudem PS,Officer85,Open
+FIR0699,C0699,Harish Reddy,Arson,BNS Section 326 - Mischief by Fire,2025-12-25,Mahabubabad,Kuravi PS,Officer71,Open
+FIR0700,C0700,Kartik Reddem,Riot,BNS Section 189 - Rioting,2025-10-02,Mancherial,Chennur PS,Officer94,Chargesheet
+FIR0701,C0701,Gopal Kiran,Public Nuisance,BNS Section 292 - Public Nuisance,2025-11-27,Nizamabad,Bodhan PS,Officer34,Open
+FIR0702,C0702,Vamshi Singh,Arson,BNS Section 326 - Mischief by Fire,2025-03-14,Nalgonda,Nalgonda Town PS,Officer46,Chargesheet
+FIR0703,C0703,Sudhakar Reddy,Narcotics,NDPS Act Section 20 - Drug Possession,2026-05-16,Jangaon,Jangaon Town PS,Officer94,Under Investigation
+FIR0704,C0704,Praveen Babu,Extortion,BNS Section 308 - Extortion,2025-01-02,Rajanna Sircilla,Mustabad PS,Officer104,Under Investigation
+FIR0705,C0705,Shankar Reddy,Kidnapping,BNS Section 137 - Kidnapping,2026-04-30,Siddipet,Siddipet Town PS,Officer81,Open
+FIR0706,C0706,Arjun Choudhary,Riot,BNS Section 189 - Rioting,2025-07-10,Hanamkonda,Hanamkonda PS,Officer62,Open
+FIR0707,C0707,Suresh Somisetty,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-03-25,Mahabubabad,Mahabubabad Town PS,Officer67,Open
+FIR0708,C0708,Satish Raju,Narcotics,NDPS Act Section 20 - Drug Possession,2025-07-10,Jogulamba Gadwal,Dharur PS,Officer112,Open
+FIR0709,C0709,Madhavi Somisetty,Gambling,Telangana Gaming Act - Illegal Gambling,2026-03-07,Jogulamba Gadwal,Alampur PS,Officer35,Open
+FIR0710,C0710,Sharada Babu,Fraud,BNS Section 318 - Cheating,2025-04-25,Hyderabad,Punjagutta PS,Officer72,Open
+FIR0711,C0711,Venkatesh Reddy,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-11-18,Suryapet,Suryapet Town PS,Officer66,Under Investigation
+FIR0712,C0712,Venkatesh Patel,Gambling,Telangana Gaming Act - Illegal Gambling,2025-05-30,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Open
+FIR0713,C0713,Krishna Babu,Vehicle Theft,BNS Section 303 - Theft,2025-04-13,Mahabubnagar,Mahabubnagar Town PS,Officer77,Open
+FIR0714,C0714,Gopal Rao,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-05-13,Bhadradri Kothagudem,Yellandu PS,Officer87,Under Investigation
+FIR0715,C0715,Suresh Gupta,Burglary,BNS Section 331 - House-trespass,2026-07-07,Warangal,Mamnoor PS,Officer117,Chargesheet
+FIR0716,C0716,Radhika Raju,Robbery,BNS Section 309 - Robbery,2025-07-08,Narayanpet,Narayanpet Town PS,Officer91,Open
+FIR0717,C0717,Jafar Yadav,Public Nuisance,BNS Section 292 - Public Nuisance,2025-05-19,Mancherial,Mancherial Town PS,Officer118,Open
+FIR0718,C0718,Suresh Singh,Riot,BNS Section 189 - Rioting,2026-01-01,Warangal,Subedari PS,Officer96,Open
+FIR0719,C0719,Srinivas Mudiraj,Domestic Violence,BNS Section 85 - Domestic Violence,2025-03-10,Nizamabad,Armoor PS,Officer96,Open
+FIR0720,C0720,Radhika Yadav,Gambling,Telangana Gaming Act - Illegal Gambling,2025-09-10,Hanamkonda,Kazipet PS,Officer64,Open
+FIR0721,C0721,Jagan Mudiraj,Domestic Violence,BNS Section 85 - Domestic Violence,2026-04-07,Suryapet,Kodad PS,Officer100,Open
+FIR0722,C0722,Bhaskar Karan,Extortion,BNS Section 308 - Extortion,2025-03-14,Kamareddy,Banswada PS,Officer61,Open
+FIR0723,C0723,Kartik Reddy,Narcotics,NDPS Act Section 20 - Drug Possession,2025-07-07,Nagarkurnool,Kollapur PS,Officer57,Closed
+FIR0724,C0724,Kondal Rao,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-07-18,Nizamabad,Armoor PS,Officer63,Under Investigation
+FIR0725,C0725,Prasad Kalyani,Murder,BNS Section 103 - Murder,2026-01-21,Nirmal,Khanapur PS,Officer56,Open
+FIR0726,C0726,Shankar Yadav,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-02-02,Kamareddy,Banswada PS,Officer115,Open
+FIR0727,C0727,Vinay Rao,Fraud,BNS Section 318 - Cheating,2026-05-23,Mahabubabad,Mahabubabad Town PS,Officer67,Under Investigation
+FIR0728,C0728,Jagan Mudiraj,Narcotics,NDPS Act Section 20 - Drug Possession,2025-01-29,Mancherial,Bellampally PS,Officer64,Closed
+FIR0729,C0729,Radhika Kuruma,Murder,BNS Section 103 - Murder,2025-07-16,Hyderabad,Banjara Hills PS,Officer103,Under Investigation
+FIR0730,C0730,Krishna Sharma,Domestic Violence,BNS Section 85 - Domestic Violence,2025-03-01,Mahabubabad,Dornakal PS,Officer113,Under Investigation
+FIR0731,C0731,Swapna Kuruma,Theft,BNS Section 303 - Theft,2025-02-24,Wanaparthy,Kothakota PS,Officer81,Chargesheet
+FIR0732,C0732,Kartik Nair,Narcotics,NDPS Act Section 20 - Drug Possession,2026-02-20,Kamareddy,Yellareddy PS,Officer92,Open
+FIR0733,C0733,Arjun Patel,Kidnapping,BNS Section 137 - Kidnapping,2025-06-08,Nalgonda,Nalgonda Town PS,Officer114,Open
+FIR0734,C0734,Narendra Joshi,Arson,BNS Section 326 - Mischief by Fire,2025-01-16,Siddipet,Siddipet Town PS,Officer115,Open
+FIR0735,C0735,Bharathi Yadav,Kidnapping,BNS Section 137 - Kidnapping,2025-03-11,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0736,C0736,Vinay Pillai,Riot,BNS Section 189 - Rioting,2025-04-13,Peddapalli,Manthani PS,Officer117,Open
+FIR0737,C0737,Vijay Kumar,Fraud,BNS Section 318 - Cheating,2026-03-20,Nirmal,Khanapur PS,Officer72,Open
+FIR0738,C0738,Jagan Yadav,Fraud,BNS Section 318 - Cheating,2025-05-10,Mulugu,Eturnagaram PS,Officer39,Under Investigation
+FIR0739,C0739,Sandhya Rao,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-05-30,Nalgonda,Miryalaguda PS,Officer83,Chargesheet
+FIR0740,C0740,Kartik Reddy,Arson,BNS Section 326 - Mischief by Fire,2025-10-28,Nirmal,Nirmal Town PS,Officer50,Closed
+FIR0741,C0741,Preethi Dutt,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-02-25,Karimnagar,Karimnagar II Town PS,Officer93,Closed
+FIR0742,C0742,Radhika Sharma,Vehicle Theft,BNS Section 303 - Theft,2025-11-27,Mancherial,Bellampally PS,Officer64,Under Investigation
+FIR0743,C0743,Sai Gupta,Narcotics,NDPS Act Section 20 - Drug Possession,2025-04-11,Mancherial,Bellampally PS,Officer73,Open
+FIR0744,C0744,Mahesh Laxmi,Domestic Violence,BNS Section 85 - Domestic Violence,2025-03-02,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Under Investigation
+FIR0745,C0745,Rama Patel,Theft,BNS Section 303 - Theft,2025-10-22,Hyderabad,Punjagutta PS,Officer110,Chargesheet
+FIR0746,C0746,Praveen Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-03-05,Warangal,Intezargunj PS,Officer78,Chargesheet
+FIR0747,C0747,Gopal Naidu,Public Nuisance,BNS Section 292 - Public Nuisance,2026-04-19,Wanaparthy,Kothakota PS,Officer81,Under Investigation
+FIR0748,C0748,Vijay Sharma,Assault,BNS Section 115 - Hurt,2025-11-28,Kumuram Bheem Asifabad,Sirpur PS,Officer74,Under Investigation
+FIR0749,C0749,Prasad Mudiraj,Narcotics,NDPS Act Section 20 - Drug Possession,2025-11-11,Khammam,Khammam Town PS,Officer70,Open
+FIR0750,C0750,Kalyan Karan,Burglary,BNS Section 331 - House-trespass,2026-06-26,Hanamkonda,Hanamkonda PS,Officer67,Open
+FIR0751,C0751,Raghav Reddem,Riot,BNS Section 189 - Rioting,2025-03-15,Siddipet,Husnabad PS,Officer58,Closed
+FIR0752,C0752,Narendra Verma,Theft,BNS Section 303 - Theft,2026-04-22,Medchal-Malkajgiri,Balanagar PS,Officer63,Closed
+FIR0753,C0753,Chandra Dutt,Theft,BNS Section 303 - Theft,2025-12-28,Jangaon,Station Ghanpur PS,Officer87,Closed
+FIR0754,C0754,Jafar Joshi,Narcotics,NDPS Act Section 20 - Drug Possession,2025-12-09,Khammam,Wyra PS,Officer75,Under Investigation
+FIR0755,C0755,Krishna Babu,Fraud,BNS Section 318 - Cheating,2025-06-06,Karimnagar,Karimnagar I Town PS,Officer85,Chargesheet
+FIR0756,C0756,Swapna Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-05-10,Jayashankar Bhupalpally,Mahadevpur PS,Officer86,Open
+FIR0757,C0757,Preethi Reddy,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-05-08,Adilabad,Bela PS,Officer100,Open
+FIR0758,C0758,Narendra Pillai,Murder,BNS Section 103 - Murder,2025-05-02,Kamareddy,Yellareddy PS,Officer83,Under Investigation
+FIR0759,C0759,Jagan Kuruma,Riot,BNS Section 189 - Rioting,2025-04-07,Warangal,Intezargunj PS,Officer49,Open
+FIR0760,C0760,Sudhakar Kumar,Burglary,BNS Section 331 - House-trespass,2026-05-26,Medak,Ramayampet PS,Officer118,Open
+FIR0761,C0761,Praveen Verma,Kidnapping,BNS Section 137 - Kidnapping,2026-03-26,Wanaparthy,Pebbair PS,Officer82,Open
+FIR0762,C0762,Vamshi Chary,Riot,BNS Section 189 - Rioting,2026-01-22,Vikarabad,Tandur PS,Officer89,Open
+FIR0763,C0763,Bhaskar Sharma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-07-17,Rajanna Sircilla,Sircilla Town PS,Officer119,Open
+FIR0764,C0764,Lakshmi Karan,Assault,BNS Section 115 - Hurt,2025-05-15,Warangal,Subedari PS,Officer96,Open
+FIR0765,C0765,Kiran Nair,Arson,BNS Section 326 - Mischief by Fire,2025-06-07,Kamareddy,Banswada PS,Officer107,Open
+FIR0766,C0766,Vijay Naidu,Robbery,BNS Section 309 - Robbery,2025-08-02,Jogulamba Gadwal,Alampur PS,Officer93,Under Investigation
+FIR0767,C0767,Lakshmi Venkat,Arson,BNS Section 326 - Mischief by Fire,2025-03-17,Jagtial,Metpally PS,Officer68,Under Investigation
+FIR0768,C0768,Radhika Babu,Public Nuisance,BNS Section 292 - Public Nuisance,2025-09-30,Warangal,Intezargunj PS,Officer118,Open
+FIR0769,C0769,Ravi Verma,Murder,BNS Section 103 - Murder,2025-09-23,Sangareddy,Patancheru PS,Officer111,Chargesheet
+FIR0770,C0770,Sandhya Sharma,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-11-30,Hyderabad,Jubilee Hills PS,Officer79,Closed
+FIR0771,C0771,Swapna Dutt,Domestic Violence,BNS Section 85 - Domestic Violence,2026-05-16,Adilabad,Bela PS,Officer100,Closed
+FIR0772,C0772,Naveen Singh,Robbery,BNS Section 309 - Robbery,2025-10-06,Hyderabad,Banjara Hills PS,Officer103,Closed
+FIR0773,C0773,Mohan Patel,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-01-13,Hanamkonda,Hanamkonda PS,Officer57,Open
+FIR0774,C0774,Vinay Goud,Theft,BNS Section 303 - Theft,2026-02-13,Nizamabad,Armoor PS,Officer79,Under Investigation
+FIR0775,C0775,Suresh Kiran,Narcotics,NDPS Act Section 20 - Drug Possession,2025-11-10,Mahabubnagar,Mahabubnagar Town PS,Officer59,Open
+FIR0776,C0776,Radhika Saini,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-15,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0777,C0777,Jagan Khan,Fraud,BNS Section 318 - Cheating,2025-12-31,Jagtial,Jagtial Town PS,Officer102,Open
+FIR0778,C0778,Rama Karan,Robbery,BNS Section 309 - Robbery,2025-08-12,Medak,Ramayampet PS,Officer42,Open
+FIR0779,C0779,Rajesh Joshi,Gambling,Telangana Gaming Act - Illegal Gambling,2026-05-03,Hyderabad,Charminar PS,Officer115,Under Investigation
+FIR0780,C0780,Laxman Rao,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-02-17,Wanaparthy,Kothakota PS,Officer89,Open
+FIR0781,C0781,Arjun Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2025-07-14,Kamareddy,Banswada PS,Officer117,Under Investigation
+FIR0782,C0782,Rama Nair,Extortion,BNS Section 308 - Extortion,2025-03-11,Hyderabad,Punjagutta PS,Officer95,Closed
+FIR0783,C0783,Suresh Verma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-01-01,Hanamkonda,Kazipet PS,Officer82,Closed
+FIR0784,C0784,Vamshi Joshi,Riot,BNS Section 189 - Rioting,2025-07-08,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0785,C0785,Swapna Karan,Vehicle Theft,BNS Section 303 - Theft,2025-12-01,Sangareddy,Patancheru PS,Officer82,Open
+FIR0786,C0786,Sudhakar Joshi,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-01-23,Mulugu,Eturnagaram PS,Officer39,Under Investigation
+FIR0787,C0787,Gopal Sharma,Narcotics,NDPS Act Section 20 - Drug Possession,2026-06-09,Mahabubnagar,Devarkadra PS,Officer113,Open
+FIR0788,C0788,Pradeep Chary,Burglary,BNS Section 331 - House-trespass,2025-06-03,Nalgonda,Nalgonda Town PS,Officer74,Closed
+FIR0789,C0789,Vinay Saini,Burglary,BNS Section 331 - House-trespass,2025-08-05,Yadadri Bhuvanagiri,Choutuppal PS,Officer96,Closed
+FIR0790,C0790,Radhika Goud,Extortion,BNS Section 308 - Extortion,2026-03-24,Peddapalli,Manthani PS,Officer60,Open
+FIR0791,C0791,Bhaskar Mudiraj,Kidnapping,BNS Section 137 - Kidnapping,2025-12-15,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0792,C0792,Jafar Chary,Narcotics,NDPS Act Section 20 - Drug Possession,2026-03-12,Wanaparthy,Kothakota PS,Officer81,Open
+FIR0793,C0793,Madhavi Reddem,Robbery,BNS Section 309 - Robbery,2025-04-04,Jagtial,Korutla PS,Officer90,Under Investigation
+FIR0794,C0794,Sudhakar Kumar,Gambling,Telangana Gaming Act - Illegal Gambling,2025-04-30,Jogulamba Gadwal,Alampur PS,Officer35,Open
+FIR0795,C0795,Sudhakar Kumar,Murder,BNS Section 103 - Murder,2026-03-27,Adilabad,Adilabad Town PS,Officer110,Under Investigation
+FIR0796,C0796,Sai Reddy,Fraud,BNS Section 318 - Cheating,2025-03-25,Rangareddy,Rajendranagar PS,Officer71,Open
+FIR0797,C0797,Laxman Nair,Assault,BNS Section 115 - Hurt,2025-02-21,Sangareddy,Patancheru PS,Officer74,Open
+FIR0798,C0798,Vikram Venkat,Theft,BNS Section 303 - Theft,2026-03-20,Jogulamba Gadwal,Alampur PS,Officer35,Chargesheet
+FIR0799,C0799,Prasad Chary,Extortion,BNS Section 308 - Extortion,2025-05-30,Bhadradri Kothagudem,Yellandu PS,Officer87,Open
+FIR0800,C0800,Sandhya Dutt,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-06-22,Peddapalli,Manthani PS,Officer93,Chargesheet
+FIR0801,C0801,Sudhakar Goud,Vehicle Theft,BNS Section 303 - Theft,2025-06-06,Medchal-Malkajgiri,Alwal PS,Officer39,Closed
+FIR0802,C0802,Bhaskar Kiran,Robbery,BNS Section 309 - Robbery,2026-06-23,Kumuram Bheem Asifabad,Sirpur PS,Officer67,Open
+FIR0803,C0803,Kartik Somisetty,Kidnapping,BNS Section 137 - Kidnapping,2025-04-14,Rajanna Sircilla,Mustabad PS,Officer104,Closed
+FIR0804,C0804,Sandeep Kuruma,Burglary,BNS Section 331 - House-trespass,2025-10-04,Sangareddy,Patancheru PS,Officer36,Chargesheet
+FIR0805,C0805,Arjun Verma,Gambling,Telangana Gaming Act - Illegal Gambling,2025-06-03,Siddipet,Husnabad PS,Officer73,Open
+FIR0806,C0806,Ravi Naidu,Murder,BNS Section 103 - Murder,2026-04-11,Hanamkonda,Gopalapuram PS,Officer39,Open
+FIR0807,C0807,Sudhakar Bhat,Gambling,Telangana Gaming Act - Illegal Gambling,2025-08-26,Rangareddy,Gachibowli PS,Officer44,Open
+FIR0808,C0808,Narendra Naidu,Arson,BNS Section 326 - Mischief by Fire,2026-05-17,Yadadri Bhuvanagiri,Alair PS,Officer116,Chargesheet
+FIR0809,C0809,Sudhakar Mudiraj,Narcotics,NDPS Act Section 20 - Drug Possession,2026-05-29,Nizamabad,Bodhan PS,Officer34,Closed
+FIR0810,C0810,Sai Saini,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-12-09,Suryapet,Suryapet Town PS,Officer66,Chargesheet
+FIR0811,C0811,Vamshi Choudhary,Assault,BNS Section 115 - Hurt,2025-06-28,Mulugu,Eturnagaram PS,Officer39,Open
+FIR0812,C0812,Vijay Pillai,Burglary,BNS Section 331 - House-trespass,2026-03-18,Kumuram Bheem Asifabad,Kagaznagar PS,Officer67,Closed
+FIR0813,C0813,Vamshi Kiran,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-05-20,Sangareddy,Zaheerabad PS,Officer45,Closed
+FIR0814,C0814,Anil Laxmi,Murder,BNS Section 103 - Murder,2026-05-10,Karimnagar,Karimnagar II Town PS,Officer102,Under Investigation
+FIR0815,C0815,Rajesh Babu,Assault,BNS Section 115 - Hurt,2026-06-06,Mahabubnagar,Devarkadra PS,Officer113,Under Investigation
+FIR0816,C0816,Sai Bhat,Murder,BNS Section 103 - Murder,2026-03-26,Warangal,Intezargunj PS,Officer40,Open
+FIR0817,C0817,Krishna Kuruma,Murder,BNS Section 103 - Murder,2026-06-24,Jayashankar Bhupalpally,Kataram PS,Officer56,Under Investigation
+FIR0818,C0818,Harish Reddem,Assault,BNS Section 115 - Hurt,2026-07-01,Kumuram Bheem Asifabad,Kagaznagar PS,Officer97,Open
+FIR0819,C0819,Gopal Kumar,Robbery,BNS Section 309 - Robbery,2025-11-13,Khammam,Khammam Town PS,Officer70,Open
+FIR0820,C0820,Naveen Kalyani,Kidnapping,BNS Section 137 - Kidnapping,2025-06-27,Nagarkurnool,Kalwakurthy PS,Officer105,Closed
+FIR0821,C0821,Rajesh Singh,Fraud,BNS Section 318 - Cheating,2025-04-08,Medchal-Malkajgiri,Balanagar PS,Officer63,Open
+FIR0822,C0822,Ravi Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2025-10-14,Rajanna Sircilla,Mustabad PS,Officer104,Open
+FIR0823,C0823,Sekhar Rao,Theft,BNS Section 303 - Theft,2025-03-06,Karimnagar,Karimnagar II Town PS,Officer73,Closed
+FIR0824,C0824,Jagan Kumar,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-04-29,Nalgonda,Miryalaguda PS,Officer83,Open
+FIR0825,C0825,Anil Kuruma,Public Nuisance,BNS Section 292 - Public Nuisance,2025-05-22,Khammam,Wyra PS,Officer76,Chargesheet
+FIR0826,C0826,Raghav Mudiraj,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-02,Rangareddy,Sherilingampally PS,Officer102,Open
+FIR0827,C0827,Kartik Babu,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-07-31,Hyderabad,Jubilee Hills PS,Officer79,Open
+FIR0828,C0828,Sandeep Karan,Kidnapping,BNS Section 137 - Kidnapping,2025-02-03,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Under Investigation
+FIR0829,C0829,Vinay Bhat,Murder,BNS Section 103 - Murder,2025-12-21,Karimnagar,Karimnagar II Town PS,Officer101,Chargesheet
+FIR0830,C0830,Kalyan Pillai,Kidnapping,BNS Section 137 - Kidnapping,2026-01-27,Nizamabad,Nizamabad Town PS,Officer49,Under Investigation
+FIR0831,C0831,Jagan Mudiraj,Theft,BNS Section 303 - Theft,2025-03-15,Nalgonda,Miryalaguda PS,Officer83,Closed
+FIR0832,C0832,Laxman Kuruma,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-09-19,Karimnagar,Karimnagar II Town PS,Officer35,Under Investigation
+FIR0833,C0833,Swapna Yadav,Extortion,BNS Section 308 - Extortion,2026-01-02,Nagarkurnool,Kollapur PS,Officer57,Under Investigation
+FIR0834,C0834,Rajesh Bhat,Kidnapping,BNS Section 137 - Kidnapping,2025-04-15,Sangareddy,Zaheerabad PS,Officer77,Open
+FIR0835,C0835,Praveen Karan,Narcotics,NDPS Act Section 20 - Drug Possession,2026-04-08,Hyderabad,Punjagutta PS,Officer83,Open
+FIR0836,C0836,Suresh Nair,Vehicle Theft,BNS Section 303 - Theft,2025-12-03,Mancherial,Bellampally PS,Officer73,Open
+FIR0837,C0837,Preethi Choudhary,Arson,BNS Section 326 - Mischief by Fire,2025-03-31,Yadadri Bhuvanagiri,Choutuppal PS,Officer73,Open
+FIR0838,C0838,Praveen Khan,Kidnapping,BNS Section 137 - Kidnapping,2025-02-19,Khammam,Sathupally PS,Officer51,Under Investigation
+FIR0839,C0839,Srinivas Choudhary,Riot,BNS Section 189 - Rioting,2025-12-23,Kumuram Bheem Asifabad,Kagaznagar PS,Officer105,Open
+FIR0840,C0840,Radhika Naidu,Burglary,BNS Section 331 - House-trespass,2026-05-31,Siddipet,Gajwel PS,Officer93,Under Investigation
+FIR0841,C0841,Bharathi Kuruma,Theft,BNS Section 303 - Theft,2026-06-28,Hanamkonda,Gopalapuram PS,Officer75,Open
+FIR0842,C0842,Vikram Choudhary,Assault,BNS Section 115 - Hurt,2026-01-19,Vikarabad,Tandur PS,Officer98,Under Investigation
+FIR0843,C0843,Rajesh Naidu,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-11-29,Suryapet,Huzurnagar PS,Officer97,Chargesheet
+FIR0844,C0844,Jafar Saini,Assault,BNS Section 115 - Hurt,2025-03-13,Peddapalli,Ramagundam PS,Officer102,Chargesheet
+FIR0845,C0845,Kartik Pillai,Fraud,BNS Section 318 - Cheating,2025-05-19,Mahabubabad,Kuravi PS,Officer62,Closed
+FIR0846,C0846,Krishna Reddem,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-10-12,Vikarabad,Vikarabad Town PS,Officer91,Open
+FIR0847,C0847,Arjun Pillai,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-07-10,Suryapet,Kodad PS,Officer95,Open
+FIR0848,C0848,Swapna Pillai,Gambling,Telangana Gaming Act - Illegal Gambling,2025-06-13,Peddapalli,Ramagundam PS,Officer54,Open
+FIR0849,C0849,Arjun Reddy,Kidnapping,BNS Section 137 - Kidnapping,2026-04-13,Peddapalli,Manthani PS,Officer112,Open
+FIR0850,C0850,Naveen Bhat,Burglary,BNS Section 331 - House-trespass,2025-11-25,Jogulamba Gadwal,Dharur PS,Officer112,Under Investigation
+FIR0851,C0851,Sunil Yadav,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-02-10,Hyderabad,Punjagutta PS,Officer94,Open
+FIR0852,C0852,Radhika Khan,Vehicle Theft,BNS Section 303 - Theft,2026-06-29,Jangaon,Jangaon Town PS,Officer94,Open
+FIR0853,C0853,Kalyan Babu,Burglary,BNS Section 331 - House-trespass,2025-08-05,Medak,Ramayampet PS,Officer68,Chargesheet
+FIR0854,C0854,Preethi Mudiraj,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-07-25,Jangaon,Palakurthy PS,Officer87,Open
+FIR0855,C0855,Sudhakar Singh,Robbery,BNS Section 309 - Robbery,2026-06-17,Nalgonda,Miryalaguda PS,Officer83,Chargesheet
+FIR0856,C0856,Vinay Kuruma,Arson,BNS Section 326 - Mischief by Fire,2025-11-19,Jayashankar Bhupalpally,Kataram PS,Officer56,Under Investigation
+FIR0857,C0857,Venkatesh Kiran,Extortion,BNS Section 308 - Extortion,2025-07-15,Wanaparthy,Kothakota PS,Officer81,Open
+FIR0858,C0858,Shankar Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-08-12,Adilabad,Bela PS,Officer100,Open
+FIR0859,C0859,Raghav Choudhary,Gambling,Telangana Gaming Act - Illegal Gambling,2025-10-15,Bhadradri Kothagudem,Yellandu PS,Officer87,Under Investigation
+FIR0860,C0860,Sandeep Kuruma,Vehicle Theft,BNS Section 303 - Theft,2026-05-21,Nalgonda,Devarakonda PS,Officer109,Chargesheet
+FIR0861,C0861,Kiran Kalyani,Robbery,BNS Section 309 - Robbery,2025-03-23,Mulugu,Mulugu Town PS,Officer80,Open
+FIR0862,C0862,Ravi Babu,Murder,BNS Section 103 - Murder,2026-04-24,Kamareddy,Banswada PS,Officer52,Open
+FIR0863,C0863,Lakshmi Choudhary,Murder,BNS Section 103 - Murder,2025-01-01,Nagarkurnool,Kollapur PS,Officer57,Open
+FIR0864,C0864,Anil Joshi,Assault,BNS Section 115 - Hurt,2025-01-02,Jagtial,Korutla PS,Officer117,Open
+FIR0865,C0865,Bharathi Mudiraj,Robbery,BNS Section 309 - Robbery,2026-03-01,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Closed
+FIR0866,C0866,Venkatesh Joshi,Extortion,BNS Section 308 - Extortion,2025-07-31,Jayashankar Bhupalpally,Kataram PS,Officer111,Open
+FIR0867,C0867,Swapna Kumar,Arson,BNS Section 326 - Mischief by Fire,2025-08-24,Jagtial,Korutla PS,Officer94,Under Investigation
+FIR0868,C0868,Jagan Naidu,Fraud,BNS Section 318 - Cheating,2025-03-28,Jogulamba Gadwal,Gadwal Town PS,Officer98,Open
+FIR0869,C0869,Anil Pillai,Vehicle Theft,BNS Section 303 - Theft,2025-05-03,Rangareddy,Rajendranagar PS,Officer49,Open
+FIR0870,C0870,Praveen Kalyani,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-04-07,Nirmal,Bhainsa PS,Officer112,Closed
+FIR0871,C0871,Radhika Karan,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-03-14,Yadadri Bhuvanagiri,Choutuppal PS,Officer94,Open
+FIR0872,C0872,Lakshmi Patel,Kidnapping,BNS Section 137 - Kidnapping,2026-02-28,Peddapalli,Manthani PS,Officer33,Closed
+FIR0873,C0873,Preethi Choudhary,Domestic Violence,BNS Section 85 - Domestic Violence,2026-06-14,Karimnagar,Choppadandi PS,Officer59,Closed
+FIR0874,C0874,Mahesh Patel,Public Nuisance,BNS Section 292 - Public Nuisance,2026-05-23,Warangal,Mamnoor PS,Officer113,Open
+FIR0875,C0875,Sunil Joshi,Vehicle Theft,BNS Section 303 - Theft,2026-02-09,Vikarabad,Pargi PS,Officer109,Under Investigation
+FIR0876,C0876,Lakshmi Pillai,Fraud,BNS Section 318 - Cheating,2026-01-01,Kumuram Bheem Asifabad,Kagaznagar PS,Officer33,Chargesheet
+FIR0877,C0877,Ravi Bhat,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-01-13,Hanamkonda,Hanamkonda PS,Officer47,Closed
+FIR0878,C0878,Konda Patel,Arson,BNS Section 326 - Mischief by Fire,2025-04-21,Medak,Ramayampet PS,Officer120,Closed
+FIR0879,C0879,Sudhakar Reddy,Burglary,BNS Section 331 - House-trespass,2025-10-16,Vikarabad,Vikarabad Town PS,Officer65,Closed
+FIR0880,C0880,Gopal Naidu,Kidnapping,BNS Section 137 - Kidnapping,2025-08-22,Nizamabad,Bodhan PS,Officer34,Chargesheet
+FIR0881,C0881,Konda Naidu,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-09-07,Bhadradri Kothagudem,Kothagudem PS,Officer59,Open
+FIR0882,C0882,Vikram Kiran,Murder,BNS Section 103 - Murder,2026-04-14,Jayashankar Bhupalpally,Mahadevpur PS,Officer114,Under Investigation
+FIR0883,C0883,Sharada Dutt,Domestic Violence,BNS Section 85 - Domestic Violence,2025-03-11,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Under Investigation
+FIR0884,C0884,Gopal Singh,Kidnapping,BNS Section 137 - Kidnapping,2026-05-14,Sangareddy,Patancheru PS,Officer108,Open
+FIR0885,C0885,Rama Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2025-08-30,Jagtial,Korutla PS,Officer112,Under Investigation
+FIR0886,C0886,Sekhar Karan,Gambling,Telangana Gaming Act - Illegal Gambling,2025-12-18,Nalgonda,Miryalaguda PS,Officer83,Under Investigation
+FIR0887,C0887,Laxman Nair,Riot,BNS Section 189 - Rioting,2026-03-27,Karimnagar,Karimnagar II Town PS,Officer64,Open
+FIR0888,C0888,Arjun Kumar,Vehicle Theft,BNS Section 303 - Theft,2025-07-23,Kumuram Bheem Asifabad,Sirpur PS,Officer78,Open
+FIR0889,C0889,Bhaskar Goud,Public Nuisance,BNS Section 292 - Public Nuisance,2026-03-17,Suryapet,Huzurnagar PS,Officer101,Open
+FIR0890,C0890,Kartik Venkat,Riot,BNS Section 189 - Rioting,2026-05-03,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0891,C0891,Jagan Mudiraj,Domestic Violence,BNS Section 85 - Domestic Violence,2026-07-01,Karimnagar,Karimnagar I Town PS,Officer77,Open
+FIR0892,C0892,Anitha Singh,Extortion,BNS Section 308 - Extortion,2025-03-03,Nagarkurnool,Kalwakurthy PS,Officer105,Closed
+FIR0893,C0893,Ravi Joshi,Murder,BNS Section 103 - Murder,2026-02-12,Mulugu,Eturnagaram PS,Officer39,Closed
+FIR0894,C0894,Sudhakar Venkat,Arson,BNS Section 326 - Mischief by Fire,2025-08-03,Sangareddy,Sangareddy Town PS,Officer41,Open
+FIR0895,C0895,Suresh Mudiraj,Sexual Harassment,BNS Section 74 - Outraging Modesty,2026-06-29,Suryapet,Suryapet Town PS,Officer66,Chargesheet
+FIR0896,C0896,Madhavi Kalyani,Fraud,BNS Section 318 - Cheating,2026-02-16,Jagtial,Metpally PS,Officer68,Open
+FIR0897,C0897,Arjun Prabhakar,Murder,BNS Section 103 - Murder,2025-11-11,Rangareddy,Gachibowli PS,Officer67,Open
+FIR0898,C0898,Vijay Kalyani,Kidnapping,BNS Section 137 - Kidnapping,2025-01-31,Warangal,Mamnoor PS,Officer87,Open
+FIR0899,C0899,Vijay Verma,Narcotics,NDPS Act Section 20 - Drug Possession,2025-06-17,Jangaon,Jangaon Town PS,Officer94,Open
+FIR0900,C0900,Konda Singh,Theft,BNS Section 303 - Theft,2026-02-28,Adilabad,Adilabad Town PS,Officer110,Open
+FIR0901,C0901,Kartik Raju,Narcotics,NDPS Act Section 20 - Drug Possession,2026-05-17,Warangal,Intezargunj PS,Officer41,Closed
+FIR0902,C0902,Rama Babu,Robbery,BNS Section 309 - Robbery,2025-11-28,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0903,C0903,Mahesh Kuruma,Kidnapping,BNS Section 137 - Kidnapping,2025-07-13,Khammam,Khammam Town PS,Officer70,Under Investigation
+FIR0904,C0904,Venkatesh Verma,Fraud,BNS Section 318 - Cheating,2026-06-09,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Open
+FIR0905,C0905,Sekhar Kumar,Assault,BNS Section 115 - Hurt,2026-01-26,Suryapet,Suryapet Town PS,Officer66,Chargesheet
+FIR0906,C0906,Gopal Somisetty,Domestic Violence,BNS Section 85 - Domestic Violence,2025-05-09,Hyderabad,Jubilee Hills PS,Officer79,Open
+FIR0907,C0907,Mohan Babu,Theft,BNS Section 303 - Theft,2025-05-24,Rajanna Sircilla,Vemulawada PS,Officer84,Open
+FIR0908,C0908,Radhika Bhat,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-10-31,Siddipet,Gajwel PS,Officer77,Open
+FIR0909,C0909,Sekhar Reddy,Robbery,BNS Section 309 - Robbery,2025-09-29,Medak,Narsapur PS,Officer38,Open
+FIR0910,C0910,Prasad Venkat,Gambling,Telangana Gaming Act - Illegal Gambling,2026-01-15,Sangareddy,Sangareddy Town PS,Officer41,Closed
+FIR0911,C0911,Suresh Chary,Arson,BNS Section 326 - Mischief by Fire,2025-08-11,Mancherial,Bellampally PS,Officer73,Open
+FIR0912,C0912,Praveen Nair,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-12-18,Sangareddy,Patancheru PS,Officer42,Open
+FIR0913,C0913,Prasad Khan,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-06-20,Peddapalli,Peddapalli Town PS,Officer91,Open
+FIR0914,C0914,Suresh Goud,Arson,BNS Section 326 - Mischief by Fire,2025-10-04,Nalgonda,Devarakonda PS,Officer41,Closed
+FIR0915,C0915,Sai Prabhakar,Murder,BNS Section 103 - Murder,2025-05-03,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0916,C0916,Mohan Kumar,Domestic Violence,BNS Section 85 - Domestic Violence,2025-04-19,Adilabad,Bela PS,Officer100,Under Investigation
+FIR0917,C0917,Bhaskar Singh,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-05-01,Nagarkurnool,Kalwakurthy PS,Officer105,Under Investigation
+FIR0918,C0918,Bhaskar Goud,Narcotics,NDPS Act Section 20 - Drug Possession,2025-01-28,Mahabubnagar,Jadcherla PS,Officer44,Open
+FIR0919,C0919,Suresh Pillai,Fraud,BNS Section 318 - Cheating,2025-11-03,Nagarkurnool,Kollapur PS,Officer57,Open
+FIR0920,C0920,Arjun Reddem,Burglary,BNS Section 331 - House-trespass,2026-01-29,Warangal,Mills Colony PS,Officer60,Open
+FIR0921,C0921,Preethi Laxmi,Kidnapping,BNS Section 137 - Kidnapping,2025-03-19,Nirmal,Bhainsa PS,Officer94,Open
+FIR0922,C0922,Lakshmi Raju,Kidnapping,BNS Section 137 - Kidnapping,2025-12-03,Jogulamba Gadwal,Alampur PS,Officer93,Open
+FIR0923,C0923,Vinay Sharma,Domestic Violence,BNS Section 85 - Domestic Violence,2025-02-11,Bhadradri Kothagudem,Yellandu PS,Officer87,Open
+FIR0924,C0924,Sai Kalyani,Fraud,BNS Section 318 - Cheating,2025-07-23,Nirmal,Bhainsa PS,Officer41,Open
+FIR0925,C0925,Ravi Dutt,Robbery,BNS Section 309 - Robbery,2025-08-27,Nizamabad,Bodhan PS,Officer34,Open
+FIR0926,C0926,Venkatesh Raju,Kidnapping,BNS Section 137 - Kidnapping,2025-08-29,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Under Investigation
+FIR0927,C0927,Lakshmi Joshi,Burglary,BNS Section 331 - House-trespass,2026-05-25,Vikarabad,Vikarabad Town PS,Officer32,Under Investigation
+FIR0928,C0928,Kondal Kalyani,Assault,BNS Section 115 - Hurt,2026-02-01,Warangal,Mamnoor PS,Officer118,Open
+FIR0929,C0929,Arjun Yadav,Kidnapping,BNS Section 137 - Kidnapping,2025-04-17,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0930,C0930,Narendra Naidu,Robbery,BNS Section 309 - Robbery,2025-08-12,Kumuram Bheem Asifabad,Kagaznagar PS,Officer115,Open
+FIR0931,C0931,Gopal Babu,Narcotics,NDPS Act Section 20 - Drug Possession,2025-11-20,Nizamabad,Nizamabad Town PS,Officer107,Under Investigation
+FIR0932,C0932,Narendra Naidu,Kidnapping,BNS Section 137 - Kidnapping,2025-06-21,Kamareddy,Banswada PS,Officer64,Open
+FIR0933,C0933,Vinay Yadav,Vehicle Theft,BNS Section 303 - Theft,2025-05-14,Yadadri Bhuvanagiri,Alair PS,Officer66,Under Investigation
+FIR0934,C0934,Raghav Karan,Vehicle Theft,BNS Section 303 - Theft,2025-06-14,Rajanna Sircilla,Sircilla Town PS,Officer102,Chargesheet
+FIR0935,C0935,Satish Choudhary,Assault,BNS Section 115 - Hurt,2025-04-29,Suryapet,Huzurnagar PS,Officer97,Open
+FIR0936,C0936,Naveen Laxmi,Narcotics,NDPS Act Section 20 - Drug Possession,2026-06-18,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Chargesheet
+FIR0937,C0937,Ravi Patel,Riot,BNS Section 189 - Rioting,2026-03-12,Vikarabad,Vikarabad Town PS,Officer65,Closed
+FIR0938,C0938,Satish Choudhary,Arson,BNS Section 326 - Mischief by Fire,2025-07-21,Nizamabad,Armoor PS,Officer90,Open
+FIR0939,C0939,Lakshmi Karan,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-06-02,Medchal-Malkajgiri,Alwal PS,Officer70,Under Investigation
+FIR0940,C0940,Naveen Somisetty,Theft,BNS Section 303 - Theft,2026-02-07,Rajanna Sircilla,Vemulawada PS,Officer84,Under Investigation
+FIR0941,C0941,Vikram Bhat,Robbery,BNS Section 309 - Robbery,2025-05-16,Yadadri Bhuvanagiri,Choutuppal PS,Officer61,Closed
+FIR0942,C0942,Gopal Gupta,Arson,BNS Section 326 - Mischief by Fire,2026-03-23,Karimnagar,Choppadandi PS,Officer78,Under Investigation
+FIR0943,C0943,Praveen Bhat,Domestic Violence,BNS Section 85 - Domestic Violence,2025-09-01,Nirmal,Nirmal Town PS,Officer50,Under Investigation
+FIR0944,C0944,Anitha Singh,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-09-10,Warangal,Subedari PS,Officer96,Under Investigation
+FIR0945,C0945,Venkatesh Chary,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-02-07,Nizamabad,Bodhan PS,Officer34,Open
+FIR0946,C0946,Praveen Chary,Cyber Crime,IT Act Section 66D - Computer Cheating,2025-04-30,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Open
+FIR0947,C0947,Jagan Naidu,Assault,BNS Section 115 - Hurt,2025-10-02,Nirmal,Khanapur PS,Officer77,Under Investigation
+FIR0948,C0948,Shankar Pillai,Gambling,Telangana Gaming Act - Illegal Gambling,2025-03-05,Khammam,Khammam Town PS,Officer70,Open
+FIR0949,C0949,Jagan Reddy,Murder,BNS Section 103 - Murder,2025-07-24,Warangal,Mills Colony PS,Officer60,Open
+FIR0950,C0950,Anitha Somisetty,Riot,BNS Section 189 - Rioting,2026-06-28,Nizamabad,Nizamabad Town PS,Officer69,Open
+FIR0951,C0951,Rama Reddy,Murder,BNS Section 103 - Murder,2025-03-21,Rajanna Sircilla,Mustabad PS,Officer104,Under Investigation
+FIR0952,C0952,Swapna Saini,Extortion,BNS Section 308 - Extortion,2025-06-22,Mahabubnagar,Mahabubnagar Town PS,Officer32,Open
+FIR0953,C0953,Ramesh Reddy,Narcotics,NDPS Act Section 20 - Drug Possession,2026-06-15,Jangaon,Jangaon Town PS,Officer94,Chargesheet
+FIR0954,C0954,Mahesh Joshi,Sexual Harassment,BNS Section 74 - Outraging Modesty,2025-02-26,Siddipet,Husnabad PS,Officer53,Open
+FIR0955,C0955,Harish Mudiraj,Fraud,BNS Section 318 - Cheating,2026-04-26,Siddipet,Gajwel PS,Officer95,Open
+FIR0956,C0956,Satish Karan,Extortion,BNS Section 308 - Extortion,2026-01-25,Nagarkurnool,Nagarkurnool Town PS,Officer92,Open
+FIR0957,C0957,Jafar Raju,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-01-28,Bhadradri Kothagudem,Yellandu PS,Officer87,Open
+FIR0958,C0958,Kartik Rao,Public Nuisance,BNS Section 292 - Public Nuisance,2026-03-23,Nirmal,Khanapur PS,Officer113,Open
+FIR0959,C0959,Krishna Laxmi,Narcotics,NDPS Act Section 20 - Drug Possession,2026-06-09,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Closed
+FIR0960,C0960,Shankar Babu,Arson,BNS Section 326 - Mischief by Fire,2026-07-01,Kumuram Bheem Asifabad,Asifabad PS,Officer78,Open
+FIR0961,C0961,Vinay Venkat,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-06-23,Medchal-Malkajgiri,Alwal PS,Officer100,Under Investigation
+FIR0962,C0962,Konda Sharma,Assault,BNS Section 115 - Hurt,2026-05-07,Sangareddy,Patancheru PS,Officer71,Open
+FIR0963,C0963,Laxman Goud,Murder,BNS Section 103 - Murder,2025-05-18,Jangaon,Jangaon Town PS,Officer94,Chargesheet
+FIR0964,C0964,Kondal Prabhakar,Extortion,BNS Section 308 - Extortion,2026-03-28,Narayanpet,Narayanpet Town PS,Officer40,Open
+FIR0965,C0965,Mohan Babu,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-07-14,Suryapet,Suryapet Town PS,Officer66,Open
+FIR0966,C0966,Mahesh Reddy,Burglary,BNS Section 331 - House-trespass,2025-04-30,Jayashankar Bhupalpally,Kataram PS,Officer56,Under Investigation
+FIR0967,C0967,Konda Pillai,Fraud,BNS Section 318 - Cheating,2026-03-31,Bhadradri Kothagudem,Yellandu PS,Officer87,Under Investigation
+FIR0968,C0968,Satish Mudiraj,Public Nuisance,BNS Section 292 - Public Nuisance,2025-03-23,Jagtial,Korutla PS,Officer102,Closed
+FIR0969,C0969,Raghav Kiran,Theft,BNS Section 303 - Theft,2025-02-19,Bhadradri Kothagudem,Bhadrachalam PS,Officer74,Under Investigation
+FIR0970,C0970,Rama Dutt,Kidnapping,BNS Section 137 - Kidnapping,2025-11-02,Rajanna Sircilla,Vemulawada PS,Officer84,Under Investigation
+FIR0971,C0971,Kiran Singh,Domestic Violence,BNS Section 85 - Domestic Violence,2025-11-01,Vikarabad,Pargi PS,Officer109,Open
+FIR0972,C0972,Sekhar Yadav,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-06-14,Wanaparthy,Pebbair PS,Officer82,Open
+FIR0973,C0973,Sharada Joshi,Fraud,BNS Section 318 - Cheating,2025-10-01,Peddapalli,Manthani PS,Officer35,Open
+FIR0974,C0974,Bhaskar Naidu,Theft,BNS Section 303 - Theft,2025-01-12,Jayashankar Bhupalpally,Bhupalpally PS,Officer52,Open
+FIR0975,C0975,Kartik Naidu,Domestic Violence,BNS Section 85 - Domestic Violence,2025-03-29,Nirmal,Khanapur PS,Officer71,Open
+FIR0976,C0976,Bhaskar Verma,Robbery,BNS Section 309 - Robbery,2025-06-19,Kamareddy,Kamareddy Town PS,Officer120,Open
+FIR0977,C0977,Swapna Saini,Theft,BNS Section 303 - Theft,2025-01-12,Khammam,Sathupally PS,Officer51,Open
+FIR0978,C0978,Bhaskar Reddem,Land Grabbing,Telangana Land Grabbing Prohibition Act,2025-08-16,Mahabubnagar,Mahabubnagar Town PS,Officer73,Open
+FIR0979,C0979,Vinay Pillai,Cyber Crime,IT Act Section 66D - Computer Cheating,2026-05-17,Khammam,Sathupally PS,Officer51,Open
+FIR0980,C0980,Suresh Babu,Kidnapping,BNS Section 137 - Kidnapping,2025-12-11,Adilabad,Bela PS,Officer100,Closed
+FIR0981,C0981,Prasad Reddem,Riot,BNS Section 189 - Rioting,2026-06-07,Medak,Narsapur PS,Officer82,Under Investigation
+FIR0982,C0982,Ravi Chary,Murder,BNS Section 103 - Murder,2025-10-14,Warangal,Mills Colony PS,Officer60,Under Investigation
+FIR0983,C0983,Sandeep Kuruma,Fraud,BNS Section 318 - Cheating,2026-03-15,Medak,Narsapur PS,Officer109,Chargesheet
+FIR0984,C0984,Jafar Babu,Gambling,Telangana Gaming Act - Illegal Gambling,2025-06-05,Karimnagar,Choppadandi PS,Officer77,Chargesheet
+FIR0985,C0985,Sharada Verma,Fraud,BNS Section 318 - Cheating,2026-06-06,Suryapet,Kodad PS,Officer118,Open
+FIR0986,C0986,Sandhya Chary,Public Nuisance,BNS Section 292 - Public Nuisance,2025-06-09,Kumuram Bheem Asifabad,Asifabad PS,Officer33,Under Investigation
+FIR0987,C0987,Pradeep Sharma,Arson,BNS Section 326 - Mischief by Fire,2025-01-23,Mahabubabad,Kuravi PS,Officer71,Under Investigation
+FIR0988,C0988,Vikram Goud,Assault,BNS Section 115 - Hurt,2025-12-09,Mahabubabad,Kuravi PS,Officer62,Open
+FIR0989,C0989,Bharathi Sharma,Extortion,BNS Section 308 - Extortion,2025-09-01,Nizamabad,Nizamabad Town PS,Officer49,Open
+FIR0990,C0990,Vamshi Kumar,Gambling,Telangana Gaming Act - Illegal Gambling,2025-10-06,Kumuram Bheem Asifabad,Asifabad PS,Officer33,Open
+FIR0991,C0991,Ravi Patel,Land Grabbing,Telangana Land Grabbing Prohibition Act,2026-07-15,Medchal-Malkajgiri,Malkajgiri PS,Officer54,Chargesheet
+FIR0992,C0992,Sharada Reddem,Theft,BNS Section 303 - Theft,2025-04-11,Mahabubabad,Mahabubabad Town PS,Officer67,Open
+FIR0993,C0993,Vikram Pillai,Vehicle Theft,BNS Section 303 - Theft,2025-02-06,Kumuram Bheem Asifabad,Sirpur PS,Officer41,Open
+FIR0994,C0994,Madhavi Patel,Vehicle Theft,BNS Section 303 - Theft,2025-12-14,Kumuram Bheem Asifabad,Sirpur PS,Officer114,Open
+FIR0995,C0995,Arjun Dutt,Arson,BNS Section 326 - Mischief by Fire,2025-07-29,Mulugu,Venkatapuram PS,Officer88,Open
+FIR0996,C0996,Rajesh Kuruma,Domestic Violence,BNS Section 85 - Domestic Violence,2026-04-23,Adilabad,Bela PS,Officer100,Open
+FIR0997,C0997,Prasad Patel,Domestic Violence,BNS Section 85 - Domestic Violence,2025-08-21,Nagarkurnool,Kalwakurthy PS,Officer105,Open
+FIR0998,C0998,Sudhakar Saini,Vehicle Theft,BNS Section 303 - Theft,2026-05-10,Siddipet,Siddipet Town PS,Officer90,Open
+FIR0999,C0999,Venkatesh Reddy,Murder,BNS Section 103 - Murder,2026-06-12,Rajanna Sircilla,Sircilla Town PS,Officer36,Open
+FIR1000,C1000,Sai Rao,Fraud,BNS Section 318 - Cheating,2025-01-20,Khammam,Khammam Town PS,Officer70,Closed

@@ -1,0 +1,121 @@
+User ID,Name,Badge ID,Email,Password (Hashed),Role,Police Station,District,Phone,Status
+U001,System Admin,ADMIN001,admin@tsp.gov.in,hashed_password,Admin,,,9643895287,Active
+U002,Rajesh Sharma,TG1002,officer2@tsp.gov.in,hashed_password,Station Head,Narsapur PS,Medak,8953310610,Active
+U003,Satish Babu,TG1003,officer3@tsp.gov.in,hashed_password,Station Head,Patancheru PS,Sangareddy,9292479142,Active
+U004,Mahesh Verma,TG1004,officer4@tsp.gov.in,hashed_password,Station Head,Malkajgiri PS,Medchal-Malkajgiri,9988099445,Active
+U005,Swapna Verma,TG1005,officer5@tsp.gov.in,hashed_password,Station Head,Metpally PS,Jagtial,9034585718,Active
+U006,Kartik Rao,TG1006,officer6@tsp.gov.in,hashed_password,Station Head,Nagarkurnool Town PS,Nagarkurnool,9554780483,Active
+U007,Sunil Babu,TG1007,officer7@tsp.gov.in,hashed_password,Station Head,Nizamabad Town PS,Nizamabad,8070668329,Active
+U008,Lakshmi Khan,TG1008,officer8@tsp.gov.in,hashed_password,Station Head,Sircilla Town PS,Rajanna Sircilla,8328215728,Active
+U009,Jagan Mudiraj,TG1009,officer9@tsp.gov.in,hashed_password,Station Head,Banjara Hills PS,Hyderabad,8890939314,Active
+U010,Prasad Verma,TG1010,officer10@tsp.gov.in,hashed_password,Station Head,Kosgi PS,Narayanpet,9387430802,Active
+U011,Sandeep Dutt,TG1011,officer11@tsp.gov.in,hashed_password,Station Head,Karimnagar II Town PS,Karimnagar,9177051742,Active
+U012,Jagan Joshi,TG1012,officer12@tsp.gov.in,hashed_password,Station Head,Huzurnagar PS,Suryapet,8634403996,Active
+U013,Laxman Naidu,TG1013,officer13@tsp.gov.in,hashed_password,Station Head,Jubilee Hills PS,Hyderabad,7224713136,Active
+U014,Kiran Bhat,TG1014,officer14@tsp.gov.in,hashed_password,Station Head,Jagtial Town PS,Jagtial,9375794781,Active
+U015,Jagan Reddem,TG1015,officer15@tsp.gov.in,hashed_password,Station Head,Ramagundam PS,Peddapalli,8951587279,Active
+U016,Gopal Sharma,TG1016,officer16@tsp.gov.in,hashed_password,Station Head,Makthal PS,Narayanpet,7171046330,Active
+U017,Suresh Kiran,TG1017,officer17@tsp.gov.in,hashed_password,Station Head,Sirpur PS,Kumuram Bheem Asifabad,7572705713,Active
+U018,Konda Kuruma,TG1018,officer18@tsp.gov.in,hashed_password,Station Head,Mills Colony PS,Warangal,7563768167,Active
+U019,Sunil Choudhary,TG1019,officer19@tsp.gov.in,hashed_password,Station Head,Medak Town PS,Medak,7451629676,Active
+U020,Sekhar Joshi,TG1020,officer20@tsp.gov.in,hashed_password,Station Head,Dornakal PS,Mahabubabad,8678104314,Active
+U021,Anitha Babu,TG1021,officer21@tsp.gov.in,hashed_password,Station Head,Peddapalli Town PS,Peddapalli,8591497457,Active
+U022,Satish Kuruma,TG1022,officer22@tsp.gov.in,hashed_password,Station Head,Chennur PS,Mancherial,8199383817,Active
+U023,Srinivas Reddem,TG1023,officer23@tsp.gov.in,hashed_password,Station Head,Kothakota PS,Wanaparthy,7235312321,Active
+U024,Prasad Singh,TG1024,officer24@tsp.gov.in,hashed_password,Station Head,Kalwakurthy PS,Nagarkurnool,9233753366,Active
+U025,Satish Babu,TG1025,officer25@tsp.gov.in,hashed_password,Station Head,Eturnagaram PS,Mulugu,7246623273,Active
+U026,Praveen Reddem,TG1026,officer26@tsp.gov.in,hashed_password,Station Head,Kodad PS,Suryapet,7925178050,Active
+U027,Vamshi Saini,TG1027,officer27@tsp.gov.in,hashed_password,Station Head,Kagaznagar PS,Kumuram Bheem Asifabad,7038228282,Active
+U028,Vikram Kumar,TG1028,officer28@tsp.gov.in,hashed_password,Station Head,Suryapet Town PS,Suryapet,7048002492,Active
+U029,Kiran Pillai,TG1029,officer29@tsp.gov.in,hashed_password,Station Head,Karimnagar III Town PS,Karimnagar,8421505808,Active
+U030,Gopal Goud,TG1030,officer30@tsp.gov.in,hashed_password,Station Head,Banswada PS,Kamareddy,8281675138,Active
+U031,Anitha Bhat,TG1031,officer31@tsp.gov.in,hashed_password,Station Head,Gachibowli PS,Rangareddy,9302590811,Active
+U032,Vijay Chary,TG1032,officer32@tsp.gov.in,hashed_password,Officer,Vikarabad Town PS,Vikarabad,8649448518,Active
+U033,Sharada Laxmi,TG1033,officer33@tsp.gov.in,hashed_password,Officer,Asifabad PS,Kumuram Bheem Asifabad,8106265407,Active
+U034,Lakshmi Venkat,TG1034,officer34@tsp.gov.in,hashed_password,Officer,Bodhan PS,Nizamabad,8548823529,Active
+U035,Prasad Kuruma,TG1035,officer35@tsp.gov.in,hashed_password,Officer,Alampur PS,Jogulamba Gadwal,8983614963,Active
+U036,Rajesh Reddem,TG1036,officer36@tsp.gov.in,hashed_password,Officer,Vikarabad Town PS,Vikarabad,8062334174,Active
+U037,Kondal Kalyani,TG1037,officer37@tsp.gov.in,hashed_password,Officer,Dharur PS,Jogulamba Gadwal,8896766367,Active
+U038,Madhavi Raju,TG1038,officer38@tsp.gov.in,hashed_password,Officer,Utnoor PS,Adilabad,8120792987,Active
+U039,Krishna Laxmi,TG1039,officer39@tsp.gov.in,hashed_password,Officer,Eturnagaram PS,Mulugu,9017240459,Active
+U040,Praveen Reddem,TG1040,officer40@tsp.gov.in,hashed_password,Officer,Zaheerabad PS,Sangareddy,9869287139,Active
+U041,Chandra Naidu,TG1041,officer41@tsp.gov.in,hashed_password,Officer,Sangareddy Town PS,Sangareddy,7142882122,Active
+U042,Sandhya Gupta,TG1042,officer42@tsp.gov.in,hashed_password,Officer,Sathupally PS,Khammam,9263047263,Active
+U043,Narendra Babu,TG1043,officer43@tsp.gov.in,hashed_password,Officer,Kothagudem PS,Bhadradri Kothagudem,7305459725,Active
+U044,Lakshmi Gupta,TG1044,officer44@tsp.gov.in,hashed_password,Officer,Jadcherla PS,Mahabubnagar,9623686778,Active
+U045,Konda Laxmi,TG1045,officer45@tsp.gov.in,hashed_password,Officer,Zaheerabad PS,Sangareddy,9694218982,Active
+U046,Kiran Kiran,TG1046,officer46@tsp.gov.in,hashed_password,Officer,Mulugu Town PS,Mulugu,8077531255,Active
+U047,Harish Babu,TG1047,officer47@tsp.gov.in,hashed_password,Officer,Karimnagar III Town PS,Karimnagar,9531947979,Active
+U048,Gopal Reddem,TG1048,officer48@tsp.gov.in,hashed_password,Officer,Kosgi PS,Narayanpet,9995615283,Active
+U049,Chandra Dutt,TG1049,officer49@tsp.gov.in,hashed_password,Officer,Nizamabad Town PS,Nizamabad,7614269604,Active
+U050,Bharathi Saini,TG1050,officer50@tsp.gov.in,hashed_password,Officer,Nirmal Town PS,Nirmal,7538242563,Active
+U051,Kondal Bhat,TG1051,officer51@tsp.gov.in,hashed_password,Officer,Sathupally PS,Khammam,7382650899,Active
+U052,Sharada Bhat,TG1052,officer52@tsp.gov.in,hashed_password,Officer,Bhupalpally PS,Jayashankar Bhupalpally,9257760423,Active
+U053,Naveen Kumar,TG1053,officer53@tsp.gov.in,hashed_password,Officer,Karimnagar III Town PS,Karimnagar,9302790410,Active
+U054,Ravi Karan,TG1054,officer54@tsp.gov.in,hashed_password,Officer,Malkajgiri PS,Medchal-Malkajgiri,8601779475,Active
+U055,Jafar Kumar,TG1055,officer55@tsp.gov.in,hashed_password,Officer,Dharur PS,Jogulamba Gadwal,7359549692,Active
+U056,Bhaskar Singh,TG1056,officer56@tsp.gov.in,hashed_password,Officer,Kataram PS,Jayashankar Bhupalpally,8968041007,Active
+U057,Praveen Naidu,TG1057,officer57@tsp.gov.in,hashed_password,Officer,Kollapur PS,Nagarkurnool,7952522163,Active
+U058,Narendra Rao,TG1058,officer58@tsp.gov.in,hashed_password,Officer,Devarkadra PS,Mahabubnagar,7486635094,Active
+U059,Sai Joshi,TG1059,officer59@tsp.gov.in,hashed_password,Officer,Kothagudem PS,Bhadradri Kothagudem,7918511228,Active
+U060,Kartik Rao,TG1060,officer60@tsp.gov.in,hashed_password,Officer,Mills Colony PS,Warangal,8284318989,Active
+U061,Shankar Bhat,TG1061,officer61@tsp.gov.in,hashed_password,Officer,Dharur PS,Jogulamba Gadwal,8648592820,Active
+U062,Kalyan Bhat,TG1062,officer62@tsp.gov.in,hashed_password,Officer,Kuravi PS,Mahabubabad,8007857566,Active
+U063,Ravi Somisetty,TG1063,officer63@tsp.gov.in,hashed_password,Officer,Balanagar PS,Medchal-Malkajgiri,9975676885,Active
+U064,Rama Joshi,TG1064,officer64@tsp.gov.in,hashed_password,Officer,Bellampally PS,Mancherial,7820981048,Active
+U065,Arjun Chary,TG1065,officer65@tsp.gov.in,hashed_password,Officer,Vikarabad Town PS,Vikarabad,8847095607,Active
+U066,Sharada Babu,TG1066,officer66@tsp.gov.in,hashed_password,Officer,Suryapet Town PS,Suryapet,9787775044,Active
+U067,Swapna Choudhary,TG1067,officer67@tsp.gov.in,hashed_password,Officer,Mahabubabad Town PS,Mahabubabad,9692041659,Active
+U068,Praveen Verma,TG1068,officer68@tsp.gov.in,hashed_password,Officer,Metpally PS,Jagtial,7357239703,Active
+U069,Anitha Sharma,TG1069,officer69@tsp.gov.in,hashed_password,Officer,Nizamabad Town PS,Nizamabad,8911509851,Active
+U070,Kalyan Kuruma,TG1070,officer70@tsp.gov.in,hashed_password,Officer,Khammam Town PS,Khammam,8215860409,Active
+U071,Rajesh Naidu,TG1071,officer71@tsp.gov.in,hashed_password,Officer,Kuravi PS,Mahabubabad,8274422331,Active
+U072,Ramesh Reddy,TG1072,officer72@tsp.gov.in,hashed_password,Officer,Mulugu Town PS,Mulugu,9900474524,Active
+U073,Jagan Goud,TG1073,officer73@tsp.gov.in,hashed_password,Officer,Bellampally PS,Mancherial,8620932094,Active
+U074,Satish Somisetty,TG1074,officer74@tsp.gov.in,hashed_password,Officer,Bhadrachalam PS,Bhadradri Kothagudem,8286776528,Active
+U075,Vinay Choudhary,TG1075,officer75@tsp.gov.in,hashed_password,Officer,Wyra PS,Khammam,7150075726,Active
+U076,Vamshi Raju,TG1076,officer76@tsp.gov.in,hashed_password,Officer,Wyra PS,Khammam,8167298668,Active
+U077,Jafar Patel,TG1077,officer77@tsp.gov.in,hashed_password,Officer,Zaheerabad PS,Sangareddy,7171534497,Active
+U078,Gopal Raju,TG1078,officer78@tsp.gov.in,hashed_password,Officer,Asifabad PS,Kumuram Bheem Asifabad,8174588239,Active
+U079,Krishna Reddy,TG1079,officer79@tsp.gov.in,hashed_password,Officer,Jubilee Hills PS,Hyderabad,7003042679,Active
+U080,Gopal Kuruma,TG1080,officer80@tsp.gov.in,hashed_password,Officer,Mulugu Town PS,Mulugu,7029555347,Active
+U081,Prasad Babu,TG1081,officer81@tsp.gov.in,hashed_password,Officer,Kothakota PS,Wanaparthy,8372779363,Active
+U082,Harish Reddy,TG1082,officer82@tsp.gov.in,hashed_password,Officer,Pebbair PS,Wanaparthy,9251503809,Active
+U083,Swapna Naidu,TG1083,officer83@tsp.gov.in,hashed_password,Officer,Miryalaguda PS,Nalgonda,8305215030,Active
+U084,Radhika Reddy,TG1084,officer84@tsp.gov.in,hashed_password,Officer,Vemulawada PS,Rajanna Sircilla,7971332499,Active
+U085,Pradeep Karan,TG1085,officer85@tsp.gov.in,hashed_password,Officer,Kothagudem PS,Bhadradri Kothagudem,7968886391,Active
+U086,Preethi Choudhary,TG1086,officer86@tsp.gov.in,hashed_password,Officer,Mahadevpur PS,Jayashankar Bhupalpally,9457115955,Active
+U087,Sandeep Prabhakar,TG1087,officer87@tsp.gov.in,hashed_password,Officer,Yellandu PS,Bhadradri Kothagudem,7284754793,Active
+U088,Rama Reddy,TG1088,officer88@tsp.gov.in,hashed_password,Officer,Venkatapuram PS,Mulugu,8742563982,Active
+U089,Naveen Prabhakar,TG1089,officer89@tsp.gov.in,hashed_password,Officer,Kothakota PS,Wanaparthy,9793145971,Active
+U090,Krishna Yadav,TG1090,officer90@tsp.gov.in,hashed_password,Officer,Gadwal Town PS,Jogulamba Gadwal,9894419001,Active
+U091,Venkatesh Yadav,TG1091,officer91@tsp.gov.in,hashed_password,Officer,Vikarabad Town PS,Vikarabad,7278451440,Active
+U092,Sai Venkat,TG1092,officer92@tsp.gov.in,hashed_password,Officer,Banjara Hills PS,Hyderabad,8747589383,Active
+U093,Laxman Yadav,TG1093,officer93@tsp.gov.in,hashed_password,Officer,Alampur PS,Jogulamba Gadwal,8114137405,Active
+U094,Bhaskar Rao,TG1094,officer94@tsp.gov.in,hashed_password,Officer,Jangaon Town PS,Jangaon,8352213608,Active
+U095,Kiran Somisetty,TG1095,officer95@tsp.gov.in,hashed_password,Officer,Wanaparthy Town PS,Wanaparthy,8958661216,Active
+U096,Kartik Kalyani,TG1096,officer96@tsp.gov.in,hashed_password,Officer,Subedari PS,Warangal,9611127717,Active
+U097,Jagan Chary,TG1097,officer97@tsp.gov.in,hashed_password,Officer,Huzurnagar PS,Suryapet,9005224083,Active
+U098,Radhika Verma,TG1098,officer98@tsp.gov.in,hashed_password,Officer,Gadwal Town PS,Jogulamba Gadwal,9412606449,Active
+U099,Kalyan Karan,TG1099,officer99@tsp.gov.in,hashed_password,Officer,Kosgi PS,Narayanpet,7195352054,Active
+U100,Rajesh Kumar,TG1100,officer100@tsp.gov.in,hashed_password,Officer,Bela PS,Adilabad,9367700389,Active
+U101,Bhaskar Rao,TG1101,officer101@tsp.gov.in,hashed_password,Officer,Huzurnagar PS,Suryapet,8624947291,Active
+U102,Sharada Laxmi,TG1102,officer102@tsp.gov.in,hashed_password,Officer,Sherilingampally PS,Rangareddy,8450202489,Active
+U103,Lakshmi Choudhary,TG1103,officer103@tsp.gov.in,hashed_password,Officer,Banjara Hills PS,Hyderabad,7117336921,Active
+U104,Arjun Prabhakar,TG1104,officer104@tsp.gov.in,hashed_password,Officer,Mustabad PS,Rajanna Sircilla,8423106643,Active
+U105,Naveen Joshi,TG1105,officer105@tsp.gov.in,hashed_password,Officer,Kalwakurthy PS,Nagarkurnool,7385346896,Active
+U106,Bhaskar Kalyani,TG1106,officer106@tsp.gov.in,hashed_password,Officer,Adilabad Town PS,Adilabad,8396009218,Active
+U107,Bhaskar Goud,TG1107,officer107@tsp.gov.in,hashed_password,Officer,Nizamabad Town PS,Nizamabad,8325243992,Active
+U108,Harish Chary,TG1108,officer108@tsp.gov.in,hashed_password,Officer,Zaheerabad PS,Sangareddy,8193071087,Active
+U109,Sudhakar Choudhary,TG1109,officer109@tsp.gov.in,hashed_password,Officer,Pargi PS,Vikarabad,9822103540,Active
+U110,Prasad Raju,TG1110,officer110@tsp.gov.in,hashed_password,Officer,Adilabad Town PS,Adilabad,8926743697,Active
+U111,Lakshmi Nair,TG1111,officer111@tsp.gov.in,hashed_password,Officer,Kataram PS,Jayashankar Bhupalpally,7042775792,Active
+U112,Mahesh Kumar,TG1112,officer112@tsp.gov.in,hashed_password,Officer,Dharur PS,Jogulamba Gadwal,9131813144,Active
+U113,Narendra Dutt,TG1113,officer113@tsp.gov.in,hashed_password,Officer,Devarkadra PS,Mahabubnagar,8488381297,Active
+U114,Kiran Singh,TG1114,officer114@tsp.gov.in,hashed_password,Officer,Mahadevpur PS,Jayashankar Bhupalpally,8844870335,Active
+U115,Kiran Patel,TG1115,officer115@tsp.gov.in,hashed_password,Officer,Charminar PS,Hyderabad,7312434839,Active
+U116,Krishna Dutt,TG1116,officer116@tsp.gov.in,hashed_password,Officer,Medak Town PS,Medak,9588959366,Active
+U117,Bhaskar Laxmi,TG1117,officer117@tsp.gov.in,hashed_password,Officer,Zaheerabad PS,Sangareddy,9776214998,Active
+U118,Sunil Somisetty,TG1118,officer118@tsp.gov.in,hashed_password,Officer,Mancherial Town PS,Mancherial,7040057328,Active
+U119,Konda Kalyani,TG1119,officer119@tsp.gov.in,hashed_password,Officer,Dharur PS,Jogulamba Gadwal,9863211086,Active
+U120,Kondal Patel,TG1120,officer120@tsp.gov.in,hashed_password,Officer,Utnoor PS,Adilabad,7775470103,Active

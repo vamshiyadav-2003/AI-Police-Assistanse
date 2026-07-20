@@ -1,0 +1,19 @@
+crime_id,crime_type,law_section,priority,department
+CC001,Theft,BNS Section 303 - Theft,Medium,Local Police
+CC002,Vehicle Theft,BNS Section 303 - Theft,Medium,Local Police
+CC003,Cyber Crime,IT Act Section 66D - Computer Cheating,High,Cyber Crime Cell
+CC004,Fraud,BNS Section 318 - Cheating,High,Economic Offences Wing
+CC005,Assault,BNS Section 115 - Hurt,Medium,Local Police
+CC006,Murder,BNS Section 103 - Murder,Critical,Law & Order
+CC007,Robbery,BNS Section 309 - Robbery,High,Law & Order
+CC008,Burglary,BNS Section 331 - House-trespass,High,Local Police
+CC009,Kidnapping,BNS Section 137 - Kidnapping,Critical,Law & Order
+CC010,Extortion,BNS Section 308 - Extortion,High,Local Police
+CC011,Narcotics,NDPS Act Section 20 - Drug Possession,High,Anti-Narcotics Cell
+CC012,Domestic Violence,BNS Section 85 - Domestic Violence,High,Women Protection Cell
+CC013,Sexual Harassment,BNS Section 74 - Outraging Modesty,High,Women Protection Cell
+CC014,Riot,BNS Section 189 - Rioting,Medium,Law & Order
+CC015,Land Grabbing,Telangana Land Grabbing Prohibition Act,High,Land Grabbing Cell
+CC016,Gambling,Telangana Gaming Act - Illegal Gambling,Low,Local Police
+CC017,Public Nuisance,BNS Section 292 - Public Nuisance,Low,Local Police
+CC018,Arson,BNS Section 326 - Mischief by Fire,High,Law & Order
